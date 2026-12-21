@@ -57,7 +57,7 @@ class Mats(unittest.TestCase):
     def test_history_text_matches_data(self):
         """「話題の重心の動き」の文章に書いた数字がデータと合っているか。"""
         h = json.loads((ROOT / "data/mats_history.json").read_text(encoding="utf-8"))
-        page = (ROOT / "mats.html").read_text(encoding="utf-8")
+        page = (ROOT / "mats-trend.html").read_text(encoding="utf-8")
         w24, s26, s27 = ({t["code"]: t for t in h["terms"]}[c] for c in ("W24", "S26", "S27"))
         x = [f'{t["center"]["x"]:.2f}' for t in (w24, s26, s27)]
         self.assertIn(f"冬2024の{x[0]}から夏2026の{x[1]}、夏2027の{x[2]}へ", page)
@@ -91,12 +91,30 @@ class Mats(unittest.TestCase):
         new = sum(not set(s["mentors"]) & seen for s in core)
         self.assertIn(f"{len(core)}つのうち{new}つは", (ROOT / "mats.html").read_text(encoding="utf-8"))
 
-    def test_toc_links(self):
-        """目次の飛び先がページにあるか（theme-* は mats.js がテーマごとに付ける）。"""
-        page = (ROOT / "mats.html").read_text(encoding="utf-8")
-        ids = re.findall(r'\bid="([^"]+)"', page) + ["theme-" + k for k in ("welfare", "values", "multiagent")]
-        self.assertEqual(len(ids), len(set(ids)))
-        self.assertLessEqual(set(re.findall(r'href="#([^"]+)"', page)), set(ids))
+    def test_links_between_pages(self):
+        """分けたページどうしのリンクと、以前の #… の転送先があるか（theme-* は mats.js が付ける）。"""
+        pages = {p.name: p.read_text(encoding="utf-8") for p in ROOT.glob("mats*.html")}
+        self.assertEqual(len(pages), 5)
+        ids = {n: re.findall(r'\bid="([^"]+)"', s) for n, s in pages.items()}
+        ids["mats-themes.html"] += ["theme-" + k for k in ("welfare", "values", "multiagent")]
+        for n, s in pages.items():
+            self.assertEqual(len(ids[n]), len(set(ids[n])), n)
+            self.assertEqual(s.count('aria-current="page"'), 1, n)
+            for f, anchor in re.findall(r'href="(mats[\w-]*\.html)?(?:#([^"]+))?"', s):
+                self.assertIn(f or n, pages)
+                if anchor:
+                    self.assertIn(anchor, ids[f or n], n)
+        moved = re.findall(r"'?([\w-]+)'?: '(map|trend|themes|mentors)'", pages["mats.html"])
+        self.assertEqual(len(moved), 14)
+        for anchor, page in moved:
+            self.assertIn(anchor, ids[f"mats-{page}.html"])
+
+    def test_unverified_term(self):
+        """回を確かめられていない人が、確かめた名簿と重なっていないか。"""
+        known = json.loads((ROOT / "data/mats_history.json").read_text(encoding="utf-8"))
+        for m in json.loads((ROOT / "data/mats_term_unverified.json").read_text(encoding="utf-8"))["mentors"]:
+            self.assertNotIn(m["slug"], known["people"])
+            self.assertIn(m["term"], [t["code"] for t in known["terms"]])
 
 
 if __name__ == "__main__":

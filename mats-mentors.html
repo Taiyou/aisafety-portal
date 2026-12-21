@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メンター一覧｜MATSの分析</title>
+<meta name="description" content="MATS のメンターを冬2023から夏2027までのタームごとに見られる一覧と、コミュニティビルダーのメンター。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="mats.css">
+</head>
+<body>
+<header id="top">
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>MATSの分析：メンター一覧</h1>
+  <nav class="matsNav" aria-label="MATSの分析のページ">
+    <a href="mats.html">概要</a>
+    <a href="mats-map.html">ストリームの位置</a>
+    <a href="mats-trend.html">話題の重心の動き</a>
+    <a href="mats-themes.html">テーマと研究領域</a>
+    <a href="mats-mentors.html" aria-current="page">メンター一覧</a>
+  </nav>
+  <p class="lead" id="asof"></p>
+  <p class="onpage" id="toc">このページの内容：<a href="#h-mentors">メンター一覧（タームごと）</a>　<a href="#community">コミュニティビルダーのメンター</a></p>
+</header>
+
+<main>
+  <section aria-labelledby="h-mentors">
+    <h2 id="h-mentors">メンター一覧</h2>
+    <p id="diff"></p>
+    <p>回（ターム）を選ぶと、その回のメンターが出ます。年や全体を選んだときは、回ごとの見出しに分けて並べます。見出しを押すと開閉できます。年は MATS の回の名前に合わせています（冬2023 は2022年から2023年にかけての回）。所属と研究領域は2026年12月時点の情報で、「推定」と付いた人は公式一覧に載っていないため当時の情報から補いました。テーマは、AI福祉は本人の研究領域、ほかの2つは担当するストリームから付けています。「初参加」は、確認できた名簿の範囲での判定です。「回は未確認」と付いた人は、公式のメンターページはあるものの、参加した回を公式ページで確かめられていません。人数には入れていません。</p>
+    <div class="chips terms termPicker" id="termPicker" role="group" aria-label="回（ターム）"></div>
+    <p id="periodNote" class="legend"></p>
+    <div class="filters">
+      <input id="q" type="search" aria-label="メンターを検索" placeholder="名前・所属・研究内容で検索" autocomplete="off">
+      <div class="row">
+        <label>テーマ <select id="fTheme"><option value="">すべて</option></select></label>
+        <label>トラック <select id="fTrack"><option value="">すべて</option></select></label>
+        <label>研究領域 <select id="fArea"><option value="">すべて</option></select></label>
+        <label><input type="checkbox" id="fNew"> 初めて参加した人だけ</label>
+      </div>
+      <div class="row summary"><span id="count"></span></div>
+    </div>
+    <div id="mentors"></div>
+  </section>
+
+  <section aria-labelledby="community" >
+    <h2 id="community">コミュニティビルダーのメンター</h2>
+    <p>MATS には、AI safety の人材育成や新しい組織づくりをする人のための「<a href="https://matsprogram.org/tracks/founding-and-field-building">Founding and Field-Building</a>」というトラックがあり、秋2026と冬2027のメンターを確認できました。夏2027のページに並ぶ6つのトラックには入っていません。ただし同じページに「今後1か月でストリームを追加する」とあるので、締切前にもう一度確かめてください。</p>
+    <h3>人材育成・場づくりをしている人</h3>
+    <ul id="ffCommunity" class="items"></ul>
+    <h3>起業・資金の側から支える人</h3>
+    <ul id="ffFounding" class="items"></ul>
+  </section>
+</main>
+<a class="toTop" href="#top">↑ 上へ</a>
+
+<footer>
+  <p><strong>出どころ</strong>：ストリーム、メンターの所属・研究領域、日程は matsprogram.org の公開ページによります。古い回の名簿の一部は、MATS の公開記事で補いました。取得には保存版を含むため、直近の変更が反映されていないことがあります。内容の説明は要約、テーマの割り当てと地図の位置はこのサイトの解釈です。応募の前に必ず公式ページで確かめてください。</p>
+  <p>このページは自動では更新されません。データは <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_summer2027.json">data/mats_summer2027.json</a> と <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_history.csv">data/mats_history.csv</a>（過去の回の名簿と出典）にあります。</p>
+</footer>
+<script src="mats.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>

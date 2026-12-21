@@ -4,53 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MATSプログラムの分析（夏2027のストリームと、冬2023からの推移）</title>
-<meta name="description" content="AI safety の研究フェローシップ MATS の夏2027について、全ストリームを研究テーマの地図に置き、AI福祉・幸福、価値バイアス・多元性、マルチエージェントの研究者がどこにいるかと、冬2023からの話題の重心の動きを示すページ。メンター一覧とコミュニティビルダーの一覧つき。">
+<meta name="description" content="AI safety の研究フェローシップ MATS の夏2027について、全ストリームを研究テーマの地図に置き、AI福祉・幸福、価値バイアス・多元性、マルチエージェントの研究者がどこにいるかと、冬2023からの話題の重心の動きを示す分析の概要。">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="portal.css">
 <link rel="stylesheet" href="mats.css">
+<script>
+  // 1ページだったころの #… 付きのリンクを、分けた先のページへ送る
+  (function () {
+    var id = location.hash.slice(1), to = { 'h-map': 'map', trend: 'trend', 'trend-center': 'trend', 'trend-topics': 'trend', 'trend-themes': 'trend', 'h-themes': 'themes', 'theme-welfare': 'themes',
+      'theme-values': 'themes', 'theme-multiagent': 'themes', 'theme-tracks': 'themes', 'h-areas': 'themes', 'h-papers': 'themes', community: 'mentors', 'h-mentors': 'mentors' };
+    if (Object.prototype.hasOwnProperty.call(to, id)) location.replace('mats-' + to[id] + '.html#' + id);
+  })();
+</script>
 </head>
 <body>
-<header>
+<header id="top">
   <p class="crumb"><a href="./">← AI safety ポータル</a></p>
   <h1>MATSプログラムの分析</h1>
+  <nav class="matsNav" aria-label="MATSの分析のページ">
+    <a href="mats.html" aria-current="page">概要</a>
+    <a href="mats-map.html">ストリームの位置</a>
+    <a href="mats-trend.html">話題の重心の動き</a>
+    <a href="mats-themes.html">テーマと研究領域</a>
+    <a href="mats-mentors.html">メンター一覧</a>
+  </nav>
   <p class="lead">研究フェローシップ <a href="https://www.matsprogram.org/program/summer-2027">MATS の夏2027</a>（2027年6月1日〜8月20日、バークレーとロンドン）で、どのメンターがどんな研究をするのかを整理しました。応募の締切は2027年1月10日（AoE、日本時間では1月11日の20時59分）です。</p>
   <p class="lead" id="asof"></p>
-  <nav id="toc" class="toc" aria-label="このページの目次">
-    <p><a href="#h-summary">わかったこと</a></p>
-    <div>
-      <p>地図と推移</p>
-      <ul>
-        <li><a href="#h-map">ストリームの位置（回ごと）</a></li>
-        <li><a href="#trend">話題の重心の動き（冬2023〜夏2027）</a>
-          <ul>
-            <li><a href="#trend-center">重心だけを拡大</a></li>
-            <li><a href="#trend-topics">増えた話題、減った話題</a></li>
-            <li><a href="#trend-themes">3つのテーマの推移</a></li>
-          </ul></li>
-      </ul>
-    </div>
-    <div>
-      <p>テーマと研究領域</p>
-      <ul>
-        <li><a href="#h-themes">テーマ別のストリーム</a>
-          <ul>
-            <li><a href="#theme-welfare">AI福祉・幸福</a></li>
-            <li><a href="#theme-values">価値バイアス・多元性</a></li>
-            <li><a href="#theme-multiagent">マルチエージェント</a></li>
-            <li><a href="#theme-tracks">テーマとトラックの対応</a></li>
-          </ul></li>
-        <li><a href="#h-areas">メンターの研究領域</a></li>
-        <li><a href="#h-papers">MATS から出た研究での比重</a></li>
-      </ul>
-    </div>
-    <div>
-      <p>人を探す</p>
-      <ul>
-        <li><a href="#community">コミュニティビルダーのメンター</a></li>
-        <li><a href="#h-mentors">メンター一覧（タームごと）</a></li>
-      </ul>
-    </div>
-  </nav>
 </header>
 
 <main>
@@ -60,144 +39,39 @@
       <li><strong>AI福祉・幸福</strong>は3ストリーム、4人です。Eleos の2人とニューヨーク大学の2人で、MATS の研究領域に「AI Welfare」を挙げるのはこの4人だけです。哲学から実証まで選べます。</li>
       <li><strong>価値バイアス</strong>そのものを主題に掲げるストリームは見つかりませんでした。いちばん近いのは、選好の異なる集団をAIがどう代表するかを扱う FOCAL です。ほかは、モデル自身の価値観や規範の問題として部分的に扱っています。</li>
       <li><strong>マルチエージェント</strong>は主題か柱の1つにしているものだけで8ストリームあり、3テーマの中で最も選択肢があります。実験、理論、社会制度と入り口も分かれています。主題か柱にするストリームは夏2026と冬2027が2つずつ、秋2026が0でした。8つのうち5つは、夏2027で初めて名前が載った人のものです。</li>
-      <li><strong>話題の重心</strong>は、モデルの内部・理論から社会・ガバナンスの側へ動いてきました。大きく動いたのは夏2026から秋2026で、その後の3回はほぼ同じ位置です（<a href="#trend">推移</a>）。</li>
-      <li><strong>コミュニティビルダー</strong>向けの枠は、夏2027にはまだ見当たりません。秋2026と冬2027には専用のトラックがありました（<a href="#community">下の一覧</a>）。</li>
+      <li><strong>話題の重心</strong>は、モデルの内部・理論から社会・ガバナンスの側へ動いてきました。大きく動いたのは夏2026から秋2026で、その後の3回はほぼ同じ位置です（<a href="mats-trend.html">推移</a>）。</li>
+      <li><strong>コミュニティビルダー</strong>向けの枠は、夏2027にはまだ見当たりません。秋2026と冬2027には専用のトラックがありました（<a href="mats-mentors.html#community">一覧</a>）。</li>
     </ul>
   </section>
 
-  <section aria-labelledby="h-map">
-    <h2 id="h-map">ストリームの位置（回ごと）</h2>
-    <p>回を選ぶと、その回の地図に切り替わります。点の1つが1ストリームです。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団を扱います。塗りつぶしはそのテーマが主題か柱の1つ、輪郭だけの点は一部で関わるものです。点を選ぶと内容が出ます。</p>
-    <div class="chips terms" id="termChips" role="group" aria-label="回"></div>
-    <p id="termNote" class="legend" aria-live="polite"></p>
-    <div class="row mapctl">
-      <div class="chips" id="themeChips" role="group" aria-label="強調するテーマ"></div>
-      <label>トラック <select id="mapTrack"><option value="">すべて</option></select></label>
+  <section aria-labelledby="h-pages">
+    <h2 id="h-pages">くわしく見る</h2>
+    <div class="cards">
+      <a class="card" href="mats-map.html">
+        <h2>ストリームの位置</h2>
+        <p>研究テーマの2軸の地図。冬2023〜夏2027の11回を切り替えて見られます。</p>
+      </a>
+      <a class="card" href="mats-trend.html">
+        <h2>話題の重心の動き</h2>
+        <p>全メンターの点を回ごとに色分けして重ね、平均の位置と、増えた話題・減った話題を示します。</p>
+      </a>
+      <a class="card" href="mats-themes.html">
+        <h2>テーマと研究領域</h2>
+        <p>AI福祉・幸福、価値バイアス・多元性、マルチエージェントのストリームと、研究領域ごとの人数。</p>
+      </a>
+      <a class="card" href="mats-mentors.html">
+        <h2>メンター一覧</h2>
+        <p>タームごとのメンターと、コミュニティビルダーのメンター。名前・所属・研究内容で検索できます。</p>
+      </a>
     </div>
-    <figure class="mapbox">
-      <div id="map"></div>
-      <div id="tip" class="tip" hidden></div>
-    </figure>
-    <div id="detail" class="detail" aria-live="polite"></div>
-    <p class="note-box">位置は解釈で、MATS が公表しているものではありません。夏2027は、<span id="posnote"></span>夏2026〜冬2027の3回は、各ストリームのメンターの位置を平均したものです（募集文と合わない一部だけ付け直しました）。この3回のテーマは短い紹介文を中心に付けたので、夏2027より見落としが多い可能性があります。点が重なるところは、読めるように少しずらしています。</p>
-  </section>
-
-  <section aria-labelledby="trend">
-    <h2 id="trend">話題の重心の動き（冬2023〜夏2027）</h2>
-    <p>各回のメンター全員を、研究領域から上の地図と同じ2軸に置き、選んだ回を1枚に重ねました。小さい点の1つが1人、縁のある大きい丸がその回の平均（重心）です。色は回ごとに決まっています。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団寄りです。</p>
-    <div class="chips terms" id="overlayChips" role="group" aria-label="重ねる回（いくつでも選べます）"></div>
-    <p class="overlayCtl"><button type="button" id="overlayAll">11回すべて重ねる</button> <button type="button" id="overlayDefault">冬2024・夏2026・夏2027に戻す</button></p>
-    <figure class="mapbox">
-      <div id="people"></div>
-      <div id="peopleTip" class="tip" hidden></div>
-    </figure>
-    <p class="legend">回の名前を押すと、重ねたり外したりできます。回の色は、何回重ねても、下の拡大図でも同じです。11回すべて重ねると似て見える色もあるので、点に触れて回を確かめてください。同じ人が複数の回にいるときは、回ごとに1つずつ点があります。</p>
-    <p id="peopleNote" class="legend" aria-live="polite"></p>
-    <h3 id="trend-center">重心だけを拡大して見る</h3>
-    <p>平均の位置だけを、回の順に結びました。色は上の地図と同じです。見やすいように、上の地図の一部を拡大しています。</p>
-    <figure class="mapbox">
-      <div id="path"></div>
-      <div id="pathTip" class="tip" hidden></div>
-    </figure>
-    <p class="legend"><span class="dotkey"></span>名簿がほぼそろう回・募集中の夏2027　<span class="dotkey open"></span>名簿が一部だけの回、または全体の人数を確認できない回</p>
-    <ul class="findings">
-      <li>右への位置（0〜1）は、冬2024の0.24から夏2026の0.32、夏2027の0.41へ進みました。</li>
-      <li>動かしたのは主に<strong>新しい分野の人の増加</strong>です。実証トラックだけで見ると0.23、0.28、0.29で、あまり動いていません。その実証トラックの割合は、84%、70%、51%と下がりました。</li>
-      <li>夏2026から秋2026の動きは、バイオセキュリティ、創業・分野形成、戦略・予測のメンターが増えた時期と重なります。</li>
-    </ul>
-
-    <h3 id="trend-topics">どの話題が増え、減ったか</h3>
-    <p>上の棒がメンターの研究領域、下の棒が受講者の研究論文です。論文でも、解釈可能性は2024年の47%から2026年の12%に下がり、ガバナンス・戦略・社会は0%から18%に増えました。メンターの名簿とは別の資料でも、社会・ガバナンス側へ寄る変化が出ています。棒の色が薄い回は、名簿が一部だけか、全体の人数を確認できない回です。</p>
-    <div id="panels" class="panels"></div>
-
-    <h3 id="trend-themes">3つのテーマの推移</h3>
-    <ul class="findings">
-      <li><strong>AI福祉・幸福</strong>は、確認できた名簿では夏2025に初めて現れ、その後は毎回3〜4人です。人数は横ばいですが、中心は Anthropic の2人から、Eleos とニューヨーク大学の4人に替わりました。</li>
-      <li><strong>マルチエージェント</strong>の論文は、2024年3件、2025年3件、2026年8件です。割合では7%、4%、8%で、増えているとはまだ言えません。</li>
-      <li><strong>価値バイアス・多元性</strong>の論文は毎年0〜3件で、傾向は読めません。</li>
-    </ul>
-    <p>後の2つは MATS の研究領域に項目がないため、メンターの人数を回ごとに比べられません。</p>
-
-    <details>
-      <summary>回ごとの数字を見る</summary>
-      <div class="scroll"><table id="trendTable"></table></div>
-      <p class="legend">±は、平均のぶれの目安（90%）です。話題の割合は、1人を1票として、挙げた領域に等分しました。AI福祉と創業・分野形成は5つの話題に含めていないため、合計は100%になりません。</p>
-    </details>
-    <div class="note-box">
-      <p><strong>読むときの注意</strong></p>
-      <ul>
-        <li>研究領域は、各メンターの2026年12月時点のものを過去の回にも当てています。この図が示すのはメンターの<strong>顔ぶれの変化</strong>で、同じ人の関心の変化は写りません。</li>
-        <li>夏2024・冬2025・夏2025は、公式の人数の5〜6割しか名簿を確認できていません。この3回の上下は、傾向として読まないでください。</li>
-        <li>冬2023から冬2024には、公式一覧に載っていない人の研究領域を推定で補ったものが含まれます（人数は表にあります）。</li>
-        <li>夏2027は募集中で、ストリームが追加される予定です。</li>
-        <li>領域を2軸のどこに置くかと、論文の分類（題名から言語モデルで推定）は解釈です。</li>
-      </ul>
-    </div>
-  </section>
-
-  <section aria-labelledby="h-themes">
-    <h2 id="h-themes">テーマ別のストリーム</h2>
-    <div id="themes"></div>
-    <h3 id="theme-tracks">テーマとトラックの対応</h3>
-    <p>MATS への応募は、トラックごとに求められる準備が違います。数は、テーマが主題か柱の1つであるストリームと、一部で関わるストリーム（＋の後ろ）です。2つのトラックにまたがるものは両方で数えています。</p>
-    <div class="scroll"><table id="matrix"></table></div>
-  </section>
-
-  <section aria-labelledby="h-areas">
-    <h2 id="h-areas">メンターの研究領域</h2>
-    <p>MATS の各メンターのページにある研究領域を数えたものです（1人が複数を挙げます）。この分類には「マルチエージェント」と「価値」にあたる項目がないため、公式サイトの絞り込みだけでは上のストリームを見つけられません。</p>
-    <div id="areas" class="bars"></div>
-  </section>
-
-  <section aria-labelledby="h-papers">
-    <h2 id="h-papers">MATS から出た研究での比重</h2>
-    <p>これまでの受講者の研究を、arXiv とトップ会議の AI safety 論文と比べた割合です（2024〜26年）。マルチエージェントは MATS のほうがやや多く、価値・多元性は会議のほうがずっと多いという差があります。</p>
-    <div class="scroll"><table>
-      <thead><tr><th scope="col">テーマ</th><th scope="col" class="n">MATS</th><th scope="col" class="n">arXiv</th><th scope="col" class="n">トップ会議</th><th scope="col">MATSの論文</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">マルチエージェント</th><td class="n">5.5%</td><td class="n">2.2%</td><td class="n">2.1%</td><td><a href="explorer.html?collection=mats&amp;tags=MULTIAGENT">一覧を見る</a></td></tr>
-        <tr><th scope="row">価値・多元性</th><td class="n">1.8%</td><td class="n">5.7%</td><td class="n">9.7%</td><td><a href="explorer.html?collection=mats&amp;tags=PLURAL">一覧を見る</a></td></tr>
-      </tbody>
-    </table></div>
-    <p class="note-box">MATS 公式の研究リスト218件と、条件に合う論文から無作為に選んだ arXiv・会議の各300件を、題名だけから言語モデルで分類した推定です（2026年12月17日集計、対象外を除いた割合）。AI福祉は件数が少なく、比較の項目に入れていません。MATS の研究リストで福祉に分類したのは<a href="explorer.html?collection=mats&amp;mcat=WELF">1件</a>です。</p>
-  </section>
-
-  <section aria-labelledby="community" >
-    <h2 id="community">コミュニティビルダーのメンター</h2>
-    <p>MATS には、AI safety の人材育成や新しい組織づくりをする人のための「<a href="https://matsprogram.org/tracks/founding-and-field-building">Founding and Field-Building</a>」というトラックがあり、秋2026と冬2027のメンターを確認できました。夏2027のページに並ぶ6つのトラックには入っていません。ただし同じページに「今後1か月でストリームを追加する」とあるので、締切前にもう一度確かめてください。</p>
-    <h3>人材育成・場づくりをしている人</h3>
-    <ul id="ffCommunity" class="items"></ul>
-    <h3>起業・資金の側から支える人</h3>
-    <ul id="ffFounding" class="items"></ul>
-  </section>
-
-  <section aria-labelledby="h-mentors">
-    <h2 id="h-mentors">メンター一覧</h2>
-    <p id="diff"></p>
-    <p>回（ターム）を選ぶと、その回のメンターが出ます。年や全体を選んだときは、回ごとの見出しに分けて並べます。見出しを押すと開閉できます。年は MATS の回の名前に合わせています（冬2023 は2022年から2023年にかけての回）。所属と研究領域は2026年12月時点の情報で、「推定」と付いた人は公式一覧に載っていないため当時の情報から補いました。テーマは、AI福祉は本人の研究領域、ほかの2つは担当するストリームから付けています。「初参加」は、確認できた名簿の範囲での判定です。</p>
-    <div class="chips terms termPicker" id="termPicker" role="group" aria-label="回（ターム）"></div>
-    <p id="periodNote" class="legend"></p>
-    <div class="filters">
-      <input id="q" type="search" aria-label="メンターを検索" placeholder="名前・所属・研究内容で検索" autocomplete="off">
-      <div class="row">
-        <label>テーマ <select id="fTheme"><option value="">すべて</option></select></label>
-        <label>トラック <select id="fTrack"><option value="">すべて</option></select></label>
-        <label>研究領域 <select id="fArea"><option value="">すべて</option></select></label>
-        <label><input type="checkbox" id="fNew"> 初めて参加した人だけ</label>
-      </div>
-      <div class="row summary"><span id="count"></span></div>
-    </div>
-    <div id="mentors"></div>
   </section>
 </main>
-<a class="toTop" href="#toc">↑ 目次</a>
 
 <footer>
   <p><strong>出どころ</strong>：ストリーム、メンターの所属・研究領域、日程は matsprogram.org の公開ページによります。古い回の名簿の一部は、MATS の公開記事で補いました。取得には保存版を含むため、直近の変更が反映されていないことがあります。内容の説明は要約、テーマの割り当てと地図の位置はこのサイトの解釈です。応募の前に必ず公式ページで確かめてください。</p>
   <p>このページは自動では更新されません。データは <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_summer2027.json">data/mats_summer2027.json</a> と <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_history.csv">data/mats_history.csv</a>（過去の回の名簿と出典）にあります。</p>
 </footer>
 <script src="mats.js"></script>
-<script src="mats_trend.js"></script>
 <script src="analytics.js"></script>
 </body>
 </html>
