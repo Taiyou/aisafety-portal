@@ -1,0 +1,66 @@
+/* MATSのスライド（mats-slides.html）。スライドの中は 1920×1080 の固定座標で、mats-slides.js が枠の幅に合わせて縮小する。
+   ほかのページの部品と名前が重ならないよう、スライドの中のクラスは s- で始める。色は明暗の設定によらず一定。 */
+.deckBar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 0 0 10px; }
+.deckBar[hidden] { display: none; }
+.deckBar button { padding: 8px 14px; }
+.deckBar button:disabled { opacity: .4; cursor: default; }
+.deckBar button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.deckBar label { font-size: 13px; color: var(--muted); }
+#pos { font-variant-numeric: tabular-nums; font-size: 14px; min-width: 4em; text-align: center; }
+#zoom { display: none; }
+.deck { list-style: none; margin: 0; padding: 0; overflow-x: auto; }
+.frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; margin: 0 0 16px; background: #fdfdfc; }
+.js .frame { display: none; margin: 0; }
+.js .frame.on { display: block; }
+.big .frame { width: 960px; }
+#viewer:fullscreen { background: #171717; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+#viewer:fullscreen .deckBar, #viewer:fullscreen #deckHelp { display: none; }
+#viewer:fullscreen .deck { overflow: hidden; width: min(100vw, 177.78vh); }
+#viewer:fullscreen .frame { width: 100%; border: 0; border-radius: 0; }
+@media (max-width: 720px) { #zoom { display: inline-block; } .deckBar label { flex-basis: 100%; } #jump { max-width: calc(100vw - 80px); } }
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  body > header, footer, .deckBar, #deckHelp { display: none !important; }
+  main { max-width: none; padding: 0; }
+  .deck { overflow: visible; }
+  .js .frame, .frame { display: block; width: 1920px; height: 1080px; border: 0; border-radius: 0; margin: 0; break-after: page; }
+  .slide { transform: none !important; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+
+/* スライドの中 */
+.slide { position:absolute; left:0; top:0; width:1920px; height:1080px; transform-origin:0 0; overflow:hidden; background:#FDFDFC; color:#171717; font-family:'Noto Sans JP','Hiragino Sans',Meiryo,sans-serif; font-size:28px; line-height:1.5 }
+.slide p,.slide h3,.slide h4 { margin:0; max-width:none }
+.slide .s-kick { position:absolute; left:128px; top:60px; width:1200px; font-size:24px; font-weight:700; line-height:1.4 }
+.slide .s-pg { position:absolute; left:1592px; top:60px; width:200px; font-size:24px; font-weight:700; line-height:1.4; text-align:right }
+.slide .s-ttl { position:absolute; left:128px; top:112px; width:1664px; font-size:48px; font-weight:700; line-height:1.3 }
+.slide .s-lead { position:absolute; left:128px; top:192px; width:1664px; font-size:28px; line-height:1.5 }
+.slide .s-src { position:absolute; left:128px; top:976px; width:1664px; font-size:24px; line-height:1.4; color:#5E5E5E }
+.slide .s-lb { position:absolute; font-size:24px; line-height:32px; white-space:nowrap }
+.slide .s-side { position:absolute; display:flex; flex-direction:column; gap:28px }
+.slide .s-note { border-top:3px solid #171717; padding-top:12px }
+.slide .s-note h4 { font-size:28px; font-weight:700; line-height:1.4 }
+.slide .s-note p { font-size:24px; line-height:1.55 }
+.slide .s-box { position:absolute; background:#F1F1EE; padding:24px 28px; box-sizing:border-box }
+.slide .s-box h4 { font-size:28px; font-weight:700; line-height:1.4 }
+.slide .s-box p { font-size:24px; line-height:1.5 }
+.slide .s-dark { position:absolute; background:#171717; color:#FDFDFC; padding:24px 28px; box-sizing:border-box }
+.slide .s-dark h4 { font-size:28px; font-weight:700; line-height:1.4; color:#FDFDFC }
+.slide .s-dark p { font-size:24px; line-height:1.5; color:#FDFDFC }
+.slide .s-tw { position:absolute; left:128px; width:1664px }
+.slide .s-tw table { width:1664px; font-size:26px; line-height:1.4 }
+.slide .s-big { font-size:72px; font-weight:700; line-height:1.15 }
+.slide .s-bar { position:absolute }
+.slide .s-ctitle { position:absolute; left:128px; top:400px; width:1664px; font-size:84px; font-weight:700; line-height:1.3; text-align:center }
+.slide .s-csub { position:absolute; left:128px; top:540px; width:1664px; font-size:36px; line-height:1.5; text-align:center }
+.slide .s-cdate { position:absolute; left:128px; top:640px; width:1664px; font-size:28px; line-height:1.6; text-align:center; color:#5E5E5E }
+.slide .s-msgs { position:absolute; left:128px; top:220px; width:1664px; display:flex; flex-direction:column; gap:22px }
+.slide .s-msg { display:flex; gap:32px; border-top:2px solid #171717; padding-top:18px }
+.slide .s-msg .s-n { width:64px; font-size:48px; font-weight:700; line-height:1.2 }
+.slide .s-msg .s-t { width:1560px }
+.slide .s-msg h4 { font-size:32px; font-weight:700; line-height:1.4 }
+.slide .s-msg p { font-size:26px; line-height:1.5 }
+.slide hr { margin: 0; border: 0; }
+.slide table { border-collapse: collapse; table-layout: fixed; min-width: 0; border: 1px solid #e2e2de; }
+.slide th, .slide td { padding: .35em .6em; border-bottom: 1px solid #e2e2de; text-align: left; font-weight: 400; vertical-align: top; }
+.slide tr:first-child > * { background: #f1f1ee; color: #5e5e5e; font-size: inherit; }
+.slide a { color: inherit; }

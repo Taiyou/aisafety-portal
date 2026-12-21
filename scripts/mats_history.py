@@ -48,7 +48,7 @@ def center(people):
     for i, k in enumerate("xy"):
         mean = sum(p[i] for p in pts) / len(pts)
         sd = math.sqrt(sum((p[i] - mean) ** 2 for p in pts) / (len(pts) - 1))
-        out[k], out[k + "_half90"] = round(mean, 3), round(1.645 * sd / math.sqrt(len(pts)), 3)
+        out[k], out[k + "_half90"] = round(mean, 4), round(1.645 * sd / math.sqrt(len(pts)), 3)
     return out
 
 
