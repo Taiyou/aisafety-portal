@@ -1,8 +1,11 @@
 """data/mats_summer2027.json の整合性のテスト（ネットワークを使わない）。"""
-import json, unittest
+import json, sys, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import mats_history
+
 D = json.loads((ROOT / "data/mats_summer2027.json").read_text(encoding="utf-8"))
 TRACKS = {"Empirical", "Theory", "Strategy and Forecasting", "Policy and Governance", "Systems Security", "Biosecurity"}
 
@@ -34,6 +37,35 @@ class Mats(unittest.TestCase):
         self.assertIn(f'だけで{len(core("multiagent"))}ストリーム', page)
         self.assertEqual({m["slug"] for m in D["mentors"] if "AI Welfare" in m["areas"]}, {m for s in w for m in s["mentors"]})
         self.assertIn(f'{len(D["streams"])}ストリーム・メンター{len(D["mentors"])}人', (ROOT / "index.html").read_text(encoding="utf-8"))
+
+    def test_history_is_up_to_date(self):
+        """mats_history.json を作り直し忘れていないか。"""
+        saved = json.loads((ROOT / "data/mats_history.json").read_text(encoding="utf-8"))
+        self.assertEqual(saved["terms"], mats_history.terms())
+
+    def test_history_rosters(self):
+        known = set(mats_history.AREA_XY) | {"AI Welfare"}
+        for term, people in mats_history.rosters().items():
+            slugs = [m["slug"] for m in people]
+            self.assertEqual(len(slugs), len(set(slugs)), term)
+            for m in people:
+                self.assertLessEqual(set(m["areas"]), known, m["slug"])
+
+    def test_history_text_matches_data(self):
+        """「話題の重心の動き」の文章に書いた数字がデータと合っているか。"""
+        h = json.loads((ROOT / "data/mats_history.json").read_text(encoding="utf-8"))
+        page = (ROOT / "mats.html").read_text(encoding="utf-8")
+        w24, s26, s27 = ({t["code"]: t for t in h["terms"]}[c] for c in ("W24", "S26", "S27"))
+        x = [f'{t["center"]["x"]:.2f}' for t in (w24, s26, s27)]
+        self.assertIn(f"冬2024の{x[0]}から夏2026の{x[1]}、夏2027の{x[2]}へ", page)
+        self.assertIn("、".join(f'{t["empirical"]["center"]["x"]:.2f}' for t in (w24, s26, s27)) + "で、", page)
+        self.assertIn("、".join(f'{100 * t["empirical"]["n"] / t["mentors"]:.0f}%' for t in (w24, s26, s27)) + "と下がり", page)
+        p = {y["year"]: y for y in h["papers"]}
+        pct = lambda y, k: f'{100 * p[y][k] / p[y]["n"]:.0f}%'
+        self.assertIn(f'2024年の{pct(2024, "interpretability")}から2026年の{pct(2026, "interpretability")}に下がり', page)
+        self.assertIn(f'{p[2024]["share"]["society"]:.0f}%から{p[2026]["share"]["society"]:.0f}%に増え', page)
+        self.assertIn("、".join(f'{y}年{p[y]["multiagent"]}件' for y in (2024, 2025, 2026)), page)
+        self.assertIn("、".join(pct(y, "multiagent") for y in (2024, 2025, 2026)) + "で、", page)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,112 @@
+/* MATSの分析ページの「話題の重心の動き」。依存なし。データは data/mats_history.json（scripts/mats_history.py が作る）。 */
+(function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const NS = 'http://www.w3.org/2000/svg';
+  const COVERAGE = { full: 'ほぼ全員', partial: '一部のみ', unknown: '全体の人数は不明', open: '募集中' };
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function svg(tag, attrs, text) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+  const solid = t => t.coverage === 'full' || t.coverage === 'open';
+  const roster = t => `${t.mentors}人${t.coverage === 'partial' ? `（公式${t.stated}人のうち）` : ''}`;
+
+  function drawPath(terms) {
+    const W = Math.max(320, Math.round($('path').clientWidth || 940)), narrow = W < 700, H = narrow ? 360 : 420;
+    const L = 40, R = 16, T = 30, B = 46, X0 = .15, X1 = .5, Y0 = .3, Y1 = .5;
+    const X = v => L + (v - X0) / (X1 - X0) * (W - L - R), Y = v => H - B - (v - Y0) / (Y1 - Y0) * (H - T - B);
+    const root = svg('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': '回ごとの話題の重心。数字は下の「回ごとの数字を見る」の表にもあります。' });
+    [.2, .3, .4, .5].forEach(v => {
+      root.appendChild(svg('line', { x1: X(v), x2: X(v), y1: T, y2: H - B, class: 'grid' }));
+      root.appendChild(svg('text', { x: X(v), y: H - B + 15, class: 'ax', 'text-anchor': v === .5 ? 'end' : 'middle' }, v.toFixed(1)));
+    });
+    [.3, .4, .5].forEach(v => {
+      root.appendChild(svg('line', { x1: L, x2: W - R, y1: Y(v), y2: Y(v), class: 'grid' }));
+      root.appendChild(svg('text', { x: L - 6, y: Y(v) + 4, class: 'ax', 'text-anchor': 'end' }, v.toFixed(1)));
+    });
+    root.appendChild(svg('text', { x: L, y: H - 10, class: 'ax' }, '← モデルの内部・理論'));
+    root.appendChild(svg('text', { x: W - R, y: H - 10, class: 'ax', 'text-anchor': 'end' }, '社会・ガバナンス →'));
+    root.appendChild(svg('text', { x: L, y: 18, class: 'ax' }, '↑ 複数のエージェント・集団'));
+    const pts = terms.map(t => ({ t, x: X(t.center.x), y: Y(t.center.y) }));
+    pts.slice(1).forEach((p, i) => root.appendChild(svg('line', { x1: pts[i].x, y1: pts[i].y, x2: p.x, y2: p.y, class: 'step' + (solid(p.t) && solid(pts[i].t) ? '' : ' weak') })));
+
+    // 名前は、点・ほかの名前と重ならない位置に置く
+    const fs = narrow ? 11.5 : 13, boxes = pts.map(p => [p.x - 8, p.y - 8, p.x + 8, p.y + 8]);
+    const crosses = b => pts.slice(1).reduce((n, p, i) => {
+      for (let k = 0; k <= 40; k++) { const x = pts[i].x + (p.x - pts[i].x) * k / 40, y = pts[i].y + (p.y - pts[i].y) * k / 40; if (x > b[0] && x < b[2] && y > b[1] && y < b[3]) return n + 1; }
+      return n;
+    }, 0);
+    pts.forEach(p => {
+      const last = p.t === terms[terms.length - 1], w = fs * 3.4, cand = [];
+      [0, 8, 18].forEach(o => [[1, 0], [0, -1], [0, 1], [-1, 0], [1, -1], [-1, -1], [1, 1], [-1, 1]].forEach(([sx, sy]) => {
+        const cx = p.x + sx * (12 + o), cy = p.y + sy * (17 + o), x0 = sx > 0 ? cx : sx < 0 ? cx - w : cx - w / 2;
+        const b = [x0, cy - fs * .6, x0 + w, cy + fs * .6];
+        if (b[0] > L && b[2] < W - 2 && b[1] > T - 6 && b[3] < H - B && boxes.every(q => b[2] < q[0] || b[0] > q[2] || b[3] < q[1] || b[1] > q[3])) cand.push([crosses(b) * 6 + o, b]);
+      }));
+      cand.sort((a, b) => a[0] - b[0]);
+      if (!cand.length) return;
+      const b = cand[0][1]; boxes.push(b);
+      root.appendChild(svg('text', { x: (b[0] + b[2]) / 2, y: b[3] - fs * .22, 'font-size': fs, 'text-anchor': 'middle', 'font-weight': last ? 700 : 400 }, p.t.label));
+    });
+    pts.forEach(p => {
+      const c = p.t.center, g = svg('g', { class: 'pt', tabindex: 0, role: 'img', 'aria-label': `${p.t.label}、${roster(p.t)}。右への位置${c.x.toFixed(2)}、上への位置${c.y.toFixed(2)}` });
+      g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: 14, class: 'hit' }));
+      g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: 6, class: 'mean' + (solid(p.t) ? '' : ' open') }));
+      g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: 10, class: 'halo' }));
+      const show = () => {
+        const t = $('pathTip'); t.textContent = ''; t.appendChild(el('b', null, `${p.t.label}　${roster(p.t)}`));
+        t.append(`右 ${c.x.toFixed(2)}（±${c.x_half90.toFixed(2)}）、上 ${c.y.toFixed(2)}（±${c.y_half90.toFixed(2)}）`); t.hidden = false;
+        t.style.left = Math.max(4, Math.min(W - t.offsetWidth - 4, p.x + 14)) + 'px';
+        t.style.top = (p.y - t.offsetHeight - 14 > 0 ? p.y - t.offsetHeight - 14 : p.y + 16) + 'px';
+      };
+      const hide = () => { $('pathTip').hidden = true; };
+      g.addEventListener('pointerenter', show); g.addEventListener('focus', show); g.addEventListener('pointerleave', hide); g.addEventListener('blur', hide);
+      root.appendChild(g);
+    });
+    $('path').replaceChildren(root); $('pathTip').hidden = true;
+  }
+
+  // 棒の高さは、全部の図で同じ目盛り（0〜65%）
+  function columns(rows, name) {
+    const box = el('div', 'cols');
+    rows.forEach((r, i) => {
+      const c = el('div', 'col' + (r.weak ? ' weak' : '')); c.title = `${r.title}：${Math.round(r.v)}%`;
+      const track = el('div', 'colbar'), bar = el('i'); bar.style.height = r.v / 65 * 100 + '%';
+      if (i === 0 || i === rows.length - 1 || r.mark) { const n = el('span', null, `${Math.round(r.v)}%`); n.style.bottom = r.v / 65 * 100 + '%'; track.appendChild(n); }
+      track.appendChild(bar); c.append(track, el('small', null, r.tick)); box.appendChild(c);
+    });
+    box.setAttribute('role', 'img');
+    box.setAttribute('aria-label', name + '。' + rows.map(r => `${r.title} ${Math.round(r.v)}%`).join('、'));
+    return box;
+  }
+
+  function table(d) {
+    const t = $('trendTable'), head = el('tr'), body = el('tbody'), th = el('thead');
+    ['回', '名簿', '確認できた人', 'うち領域が推定', '右への位置', '上への位置', '実証の割合', '実証だけの右', ...d.groups.map(g => g.label), 'AI福祉の人'].forEach((x, i) => { const h = el('th', i > 1 ? 'n' : null, x); h.scope = 'col'; head.appendChild(h); });
+    d.terms.forEach(r => {
+      const tr = el('tr'), h = el('th', null, r.label); h.scope = 'row'; tr.appendChild(h);
+      tr.appendChild(el('td', null, COVERAGE[r.coverage] + (r.coverage === 'partial' ? `（公式${r.stated}人）` : '')));
+      [r.mentors, r.estimated || '–', `${r.center.x.toFixed(2)} ±${r.center.x_half90.toFixed(2)}`, `${r.center.y.toFixed(2)} ±${r.center.y_half90.toFixed(2)}`,
+        `${Math.round(100 * r.empirical.n / r.mentors)}%`, r.empirical.center.x.toFixed(2), ...d.groups.map(g => `${Math.round(r.share[g.key])}%`), r.welfare.length || '–']
+        .forEach(v => tr.appendChild(el('td', 'n', v)));
+      body.appendChild(tr);
+    });
+    th.appendChild(head);
+    t.append(th, body);
+  }
+
+  function start(d) {
+    d.groups.forEach(g => {
+      const p = el('div', 'panel'); p.appendChild(el('h4', null, g.label));
+      p.appendChild(el('div', 'meta', 'メンター（回ごと）'));
+      p.appendChild(columns(d.terms.map(t => ({ v: t.share[g.key], title: t.label, tick: t.label.slice(0, 1) + t.label.slice(3), weak: !solid(t), mark: t.code === 'S26' })), g.label + 'のメンターの割合'));
+      p.appendChild(el('div', 'meta', '論文（年ごと）'));
+      p.appendChild(columns(d.papers.map(y => ({ v: y.share[g.key], title: `${y.year}年（${y.n}件）`, tick: String(y.year), mark: true })), g.label + 'の論文の割合'));
+      $('panels').appendChild(p);
+    });
+    table(d); drawPath(d.terms);
+    let last = $('path').clientWidth;
+    window.addEventListener('resize', () => { if ($('path').clientWidth !== last) { last = $('path').clientWidth; drawPath(d.terms); } });
+  }
+
+  fetch('data/mats_history.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start)
+    .catch(e => { console.error(e); $('path').appendChild(el('p', 'empty', '推移のデータを読み込めませんでした。時間をおいて開き直してください。')); });
+})();
