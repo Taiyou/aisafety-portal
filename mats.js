@@ -1,0 +1,218 @@
+/* MATSの分析ページ。依存なし。データは data/mats_summer2027.json。文字列は textContent でだけ入れる。 */
+(function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const NS = 'http://www.w3.org/2000/svg';
+  const THEMES = [['welfare', 'AI福祉・幸福'], ['values', '価値バイアス・多元性'], ['multiagent', 'マルチエージェント']];
+  const TRACK = { 'Empirical': '実証', 'Theory': '理論', 'Strategy and Forecasting': '戦略・予測', 'Policy and Governance': '政策・ガバナンス',
+    'Systems Security': 'システムセキュリティ', 'Biosecurity': 'バイオセキュリティ' };
+  const AREA = { 'AI Control and Monitoring': 'AIの制御・監視', 'Capability and Propensity Evaluations': '能力・性向の評価', 'Misalignment Science': 'ミスアライメント科学',
+    'Alignment Training Methods': 'アライメント訓練', 'Interpretability': '解釈可能性', 'AI Welfare': 'AI福祉', 'Adversarial Robustness and Safeguards': '頑健性・防御',
+    'AI Systems Security': 'AIシステムのセキュリティ', 'Policy and Governance': '政策・ガバナンス', 'Technical AI Governance': '技術的ガバナンス', 'Forecasting and Strategy': '予測・戦略',
+    'Structural Risk and Societal Dynamics': '構造的リスク・社会', 'Biosecurity': 'バイオセキュリティ', 'Agent Foundations': 'エージェント基礎', 'Theoretical Alignment and Formal Methods': '理論・形式手法' };
+  const BASE = 'https://www.matsprogram.org/';
+
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function link(text, href) { const a = el('a', null, text); if (/^https:\/\//.test(href)) { a.href = href; a.target = '_blank'; a.rel = 'noopener'; } return a; }
+  function svg(tag, attrs, text) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+  function joinNodes(box, nodes, sep) { nodes.forEach((n, i) => { if (i) box.append(sep); box.append(n); }); }
+  function option(sel, v, t) { const o = el('option', null, t); o.value = v; sel.appendChild(o); }
+  const date = s => { const m = s.split('-'); return `${+m[0]}年${+m[1]}月${+m[2]}日`; };
+  const short = s => s.name.replace(/\s*\(.*\)$/, '').replace(/ AI Research – Empirical$/, '（実証）').replace(/^CMEP: /, '').replace(/^Foundations of Cooperative AI Lab$/, 'FOCAL')
+    .replace(/^Collective Decision Laboratory$/, 'Collective Decision Lab').replace('Jeff Sebo and Charles Beasley', 'Sebo & Beasley');
+
+  function start(data) {
+    const { streams, mentors, meta } = data;
+    const byMentor = new Map(mentors.map(m => [m.slug, m]));
+    const streamOf = new Map(); streams.forEach(s => s.mentors.forEach(m => streamOf.set(m, s)));
+    const themeOf = s => THEMES.filter(([k]) => s.themes[k]);
+    let theme = '', selected = null;
+
+    $('asof').textContent = `${date(meta.retrieved_on)}時点で ${streams.length} ストリーム、メンター ${mentors.length} 人が載っています。`;
+    const carried = streams.filter(s => s.position === 'carried').length;
+    $('posnote').textContent = `${carried} ストリームはメンターごとに付けた12月17日の値を引き継ぎ、残る ${streams.length - carried} は募集文を読んで今回付けました。`;
+    const added = mentors.filter(m => m.new_since_1217).length;
+    $('diff').textContent = `前回の一覧（${date(meta.previous_snapshot.date)}、${meta.previous_snapshot.mentors}人）から${added}人が増え、${meta.previous_snapshot.removed.map(r => r.name).join('、')}は夏2027の一覧から見えなくなりました。`;
+
+    // ---- 地図 ----
+    const chips = $('themeChips');
+    [['', '3テーマすべて']].concat(THEMES).forEach(([k, t]) => {
+      const b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(k === theme));
+      if (k) b.appendChild(el('span', 'key k-' + k));
+      b.append(t);
+      b.addEventListener('click', () => { theme = k; chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); });
+      chips.appendChild(b);
+    });
+    Object.keys(TRACK).forEach(t => { option($('mapTrack'), t, TRACK[t]); option($('fTrack'), t, TRACK[t]); });
+    $('mapTrack').addEventListener('change', draw);
+
+    function color(s) {
+      const keys = themeOf(s).map(([k]) => k);
+      if (theme) return keys.includes(theme) ? theme : '';
+      return keys.find(k => s.themes[k].level === 'core') || keys[0] || '';
+    }
+    function draw() {
+      const W = Math.max(320, Math.round($('map').clientWidth || 940)), narrow = W < 700, H = narrow ? 460 : 600;
+      const L = 34, R = 14, Tp = 30, B = 34, r = narrow ? 6 : 7;
+      const X = v => L + r + v * (W - L - R - 2 * r), Y = v => H - B - r - v * (H - Tp - B - 2 * r);
+      const root = svg('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': 'ストリームの位置の散布図。同じ内容は下のテーマ別の一覧とメンター一覧にもあります。' });
+      root.appendChild(svg('line', { x1: X(.5), x2: X(.5), y1: Tp, y2: H - B, class: 'grid' }));
+      root.appendChild(svg('line', { x1: L, x2: W - R, y1: Y(.5), y2: Y(.5), class: 'grid' }));
+      root.appendChild(svg('text', { x: L, y: H - 12, class: 'ax' }, '← モデルの内部・理論'));
+      root.appendChild(svg('text', { x: W - R, y: H - 12, class: 'ax', 'text-anchor': 'end' }, '社会・ガバナンス →'));
+      root.appendChild(svg('text', { x: L, y: 18, class: 'ax' }, '↑ 複数のエージェント・集団'));
+      root.appendChild(svg('text', { x: 0, y: 0, class: 'ax', transform: `translate(20 ${H - B}) rotate(-90)` }, '単一のモデル'));
+
+      const tr = $('mapTrack').value;
+      const pts = streams.map(s => ({ s, k: color(s), x: X(s.x), y: Y(s.y), hx: X(s.x), hy: Y(s.y), dim: !!tr && !s.tracks.includes(tr) }));
+      const gap = 2 * r + 3;
+      for (let it = 0; it < 200; it++) {
+        for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+          const a = pts[i], b = pts[j]; let dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy);
+          if (d >= gap) continue;
+          if (d < .01) { const t = (i * 7 + j * 13) % 6.28; dx = Math.cos(t); dy = Math.sin(t); d = 1; }
+          const m = (gap - Math.min(d, gap)) / 2; a.x -= dx / d * m; a.y -= dy / d * m; b.x += dx / d * m; b.y += dy / d * m;
+        }
+        pts.forEach(p => { p.x += (p.hx - p.x) * .02; p.y += (p.hy - p.y) * .02;
+          p.x = Math.min(W - R - r, Math.max(L + r, p.x)); p.y = Math.min(H - B - r, Math.max(Tp + r, p.y)); });
+      }
+      // 名前は強調した点だけ。ほかの点や名前と重ならない位置を選ぶ
+      const fs = narrow ? 11 : 12.5, boxes = pts.map(p => [p.x - r - 1, p.y - r - 1, p.x + r + 1, p.y + r + 1]);
+      const width = t => Array.from(t).reduce((n, c) => n + (c.charCodeAt(0) > 255 ? 1 : .62), 0) * fs;
+      const labels = [];
+      pts.filter(p => p.k && !p.dim).sort((a, b) => (a.s.themes[a.k].level > b.s.themes[b.k].level ? 1 : -1)).forEach(p => {
+        const t = short(p.s), w = width(t), cand = [];
+        [0, 12, 24, 38].forEach(o => [[1, 0], [-1, 0], [1, -1], [1, 1], [-1, -1], [-1, 1], [0, -1], [0, 1]].forEach(([sx, sy]) => {
+          const cx = p.x + sx * (r + 4 + (sy ? o * .5 : o)), cy = p.y + sy * (r + 6 + o);
+          const x0 = sx > 0 ? cx : sx < 0 ? cx - w : cx - w / 2;
+          cand.push([x0, cy - fs * .55, x0 + w, cy + fs * .55, o]);
+        }));
+        const ok = cand.find(b => b[0] > L && b[2] < W - 4 && b[1] > Tp - 6 && b[3] < H - B &&
+          boxes.every(q => b[2] < q[0] || b[0] > q[2] || b[3] < q[1] || b[1] > q[3]));
+        if (ok) { boxes.push(ok); labels.push([p, ok, t]); }
+      });
+      labels.filter(([, b]) => b[4] > 0).forEach(([p, b]) => {
+        root.appendChild(svg('line', { x1: p.x, y1: p.y, x2: Math.min(b[2], Math.max(b[0], p.x)), y2: Math.min(b[3] - 2, Math.max(b[1] + 2, p.y)), class: 'leader' }));
+      });
+      pts.sort((a, b) => (a.k ? 1 : 0) - (b.k ? 1 : 0)).forEach(p => {
+        const g = svg('g', { class: 'pt' + (p.dim ? ' dim' : '') + (selected === p.s ? ' sel' : ''), tabindex: p.dim ? -1 : 0, role: 'button',
+          'aria-label': `${p.s.name}。${themeOf(p.s).map(([, t]) => t).join('、') || '3テーマ以外'}` });
+        const core = p.k && p.s.themes[p.k].level === 'core', c = p.k ? `var(--t-${p.k})` : 'var(--dot)';
+        g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: 12, class: 'hit' }));
+        const dot = svg('circle', { cx: p.x, cy: p.y, r: p.k && !core ? r - 1 : p.k ? r : r - 2 });
+        dot.style.fill = p.k && !core ? 'var(--card)' : c; dot.style.stroke = c; dot.style.strokeWidth = p.k && !core ? 2.5 : 0;
+        g.appendChild(dot);
+        // 別のテーマでも主題のものは、中心にそのテーマの色を置く
+        const other = !theme && core && THEMES.find(([k]) => k !== p.k && p.s.themes[k] && p.s.themes[k].level === 'core');
+        if (other) { const o = svg('circle', { cx: p.x, cy: p.y, r: r * .5 }); o.style.fill = `var(--t-${other[0]})`; o.style.stroke = 'var(--card)'; g.appendChild(o); }
+        g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: r + 3, class: 'halo' }));
+        const pick = () => { selected = p.s; root.querySelectorAll('.sel').forEach(x => x.classList.remove('sel')); g.classList.add('sel'); detail(p.s); };
+        g.addEventListener('click', pick);
+        g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+        const show = () => tip(p, W); const hide = () => { $('tip').hidden = true; };
+        g.addEventListener('pointerenter', show); g.addEventListener('focus', show); g.addEventListener('pointerleave', hide); g.addEventListener('blur', hide);
+        root.appendChild(g);
+      });
+      labels.forEach(([, b, t]) => root.appendChild(svg('text', { x: b[0], y: b[3] - fs * .2, 'font-size': fs, 'pointer-events': 'none' }, t)));
+      $('map').replaceChildren(root); $('tip').hidden = true;
+    }
+    function tip(p, W) {
+      const t = $('tip'); t.textContent = '';
+      t.appendChild(el('b', null, p.s.name)); t.append(p.s.summary); t.hidden = false;
+      t.style.left = Math.max(4, Math.min(W - t.offsetWidth - 4, p.x + 14)) + 'px';
+      t.style.top = (p.y - t.offsetHeight - 14 > 0 ? p.y - t.offsetHeight - 14 : p.y + 16) + 'px';
+    }
+    const mentorLine = s => {
+      const box = el('span');
+      joinNodes(box, s.mentors.map(k => { const m = byMentor.get(k), x = el('span'); x.append(link(m.name, `${BASE}mentor/${m.slug}`), `（${m.affiliation}）`); return x; }), '、');
+      return box;
+    };
+    function detail(s) {
+      const d = $('detail'); d.textContent = '';
+      const h = el('p'); const b = el('strong'); b.appendChild(link(s.name, `${BASE}stream/${s.slug}`)); h.appendChild(b); d.appendChild(h);
+      d.appendChild(el('p', null, s.summary));
+      const m = el('p', 'meta', s.tracks.map(t => TRACK[t]).join('・') + '｜'); m.appendChild(mentorLine(s)); d.appendChild(m);
+      themeOf(s).forEach(([k, t]) => { const p = el('p'); p.append(el('span', 'key k-' + k), ` ${t}：${s.themes[k].reason}`); d.appendChild(p); });
+    }
+
+    // ---- テーマ別 ----
+    THEMES.forEach(([k, t]) => {
+      const h = el('h3', 'themeHead'); h.append(el('span', 'key k-' + k), t); $('themes').appendChild(h);
+      if (k === 'welfare') $('themes').appendChild(el('p', null, '冬2027まで続けてメンターだった Anthropic の Kyle Fish と Sam Bowman（どちらも研究領域に AI Welfare を挙げる）は、夏2027の一覧にはまだ載っていません。'));
+      const ul = el('ul', 'items');
+      streams.filter(s => s.themes[k]).sort((a, b) => (a.themes[k].level === 'core' ? 0 : 1) - (b.themes[k].level === 'core' ? 0 : 1)).forEach(s => {
+        const li = el('li', 'item'), core = s.themes[k].level === 'core';
+        const h3 = el('h3'); h3.appendChild(link(s.name, `${BASE}stream/${s.slug}`)); li.appendChild(h3);
+        const m = el('div', 'meta'); m.append(el('span', 'badge' + (core ? ' core' : ''), core ? '主題・柱' : '一部で関わる'), s.tracks.map(x => TRACK[x]).join('・') + '｜', mentorLine(s)); li.appendChild(m);
+        li.appendChild(el('p', 'why', s.themes[k].reason + '。'));
+        ul.appendChild(li);
+      });
+      $('themes').appendChild(ul);
+    });
+    const mx = $('matrix'), hr = el('tr'); hr.appendChild(el('th', null, 'テーマ'));
+    Object.values(TRACK).forEach(t => hr.appendChild(el('th', 'n', t)));
+    const th = el('thead'); th.appendChild(hr); mx.appendChild(th); const tb = el('tbody');
+    THEMES.forEach(([k, t]) => {
+      const row = el('tr'); const h = el('th', null, t); h.scope = 'row'; row.appendChild(h);
+      Object.keys(TRACK).forEach(tr => {
+        const n = lv => streams.filter(s => s.themes[k] && s.themes[k].level === lv && s.tracks.includes(tr)).length, c = n('core'), q = n('near');
+        row.appendChild(el('td', 'n', c || q ? `${c}${q ? ` ＋${q}` : ''}` : '–'));
+      });
+      tb.appendChild(row);
+    });
+    mx.appendChild(tb);
+
+    // ---- コミュニティビルダー ----
+    data.field_building.forEach(f => {
+      const li = el('li', 'item'), h = el('h3');
+      if (f.stream) h.appendChild(link(f.name, f.stream)); else if (/ \/ /.test(f.name)) h.textContent = f.name; else h.appendChild(link(f.name, `${BASE}mentor/${f.slug}`));
+      li.appendChild(h);
+      li.appendChild(el('div', 'meta', `${f.org}（${f.role}）｜${f.cohorts.join('・')}`));
+      li.appendChild(el('p', 'why', f.note + '。'));
+      $(f.kind === 'community' ? 'ffCommunity' : 'ffFounding').appendChild(li);
+    });
+
+    // ---- 研究領域 ----
+    const counts = Object.keys(AREA).map(a => [a, mentors.filter(m => m.areas.includes(a)).length]).sort((a, b) => b[1] - a[1]);
+    counts.forEach(([a, n]) => {
+      const row = el('div', 'bar' + (a === 'AI Welfare' ? ' on' : '')); row.title = a;
+      const w = el('span'), i = el('i'); i.style.width = n / counts[0][1] * 100 + '%'; w.appendChild(i);
+      row.append(el('span', null, AREA[a]), w, el('span', 'n', n)); $('areas').appendChild(row);
+      option($('fArea'), a, AREA[a]);
+    });
+
+    // ---- メンター一覧 ----
+    THEMES.forEach(([k, t]) => option($('fTheme'), k, t));
+    const sorted = mentors.slice().sort((a, b) => a.name.localeCompare(b.name));
+    function list() {
+      const t = $('fTheme').value, tr = $('fTrack').value, ar = $('fArea').value, nw = $('fNew').checked;
+      const words = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      const shown = sorted.filter(m => {
+        const s = streamOf.get(m.slug);
+        const hay = [m.name, m.affiliation, m.role, m.areas.join(' '), m.areas.map(a => AREA[a]).join(' '), s ? s.name + ' ' + s.summary : ''].join(' ').toLowerCase();
+        return (!t || (s && s.themes[t])) && (!tr || m.track === tr || (s && s.tracks.includes(tr))) && (!ar || m.areas.includes(ar)) && (!nw || m.new_since_1217) && words.every(w => hay.includes(w));
+      });
+      $('count').textContent = `${shown.length} 人 / 全 ${mentors.length} 人`;
+      const ul = $('mentors'); ul.textContent = '';
+      if (!shown.length) { ul.appendChild(el('li', 'empty', '条件に合うメンターがいません。')); return; }
+      shown.forEach(m => {
+        const s = streamOf.get(m.slug), li = el('li', 'item'), h = el('h3');
+        h.appendChild(link(m.name, `${BASE}mentor/${m.slug}`)); li.appendChild(h);
+        const a = el('div', 'meta'); if (m.new_since_1217) a.appendChild(el('span', 'badge', '新しく掲載')); a.append(`${m.affiliation}（${m.role}）`); li.appendChild(a);
+        li.appendChild(el('div', 'meta', `${TRACK[m.track]}｜${m.areas.map(x => AREA[x]).join('・')}`));
+        const p = el('p', 'why');
+        if (s) { themeOf(s).forEach(([k, n]) => { const q = el('span', 'key k-' + k); q.title = n; p.appendChild(q); }); p.append(s.summary); }
+        else p.textContent = '担当するストリームは公式ページで確認できませんでした。';
+        li.appendChild(p); ul.appendChild(li);
+      });
+    }
+    ['fTheme', 'fTrack', 'fArea', 'fNew'].forEach(id => $(id).addEventListener('change', list));
+    let timer; $('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(list, 120); });
+    list(); draw();
+    let last = $('map').clientWidth;
+    window.addEventListener('resize', () => { if ($('map').clientWidth !== last) { last = $('map').clientWidth; draw(); } });
+  }
+
+  fetch('data/mats_summer2027.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start)
+    .catch(e => { console.error(e); $('asof').textContent = 'データを読み込めませんでした。時間をおいて開き直してください。'; });
+})();
