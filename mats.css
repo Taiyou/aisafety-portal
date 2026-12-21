@@ -70,3 +70,18 @@ thead th { color: var(--muted); font-size: 12.5px; }
 details { margin: 14px 0; }
 summary { cursor: pointer; }
 #trendTable { white-space: nowrap; }
+/* 回の切り替えと、全メンターの地図 */
+.terms { margin: 0 0 6px; }
+.chips.terms button { padding: 5px 10px; font-size: 13px; }
+.mini { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(140px, 30%), 1fr)); gap: 8px; margin: 0 0 10px; }
+.mini button { display: block; padding: 6px; text-align: center; font-size: 12.5px; background: var(--card); border-radius: 8px; }
+.mini button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); font-weight: 600; }
+.mini svg { display: block; width: 100%; height: auto; }
+.plot { fill: none; }
+.mini .plot { stroke: var(--line); }
+.mini .grid { stroke: var(--line); }
+.new { fill: var(--t-welfare); } .back { fill: var(--dot); }
+.centerRing { fill: none; stroke: var(--fg); stroke-width: 2; }
+.centerCross { fill: none; stroke: var(--fg); stroke-width: 1.5; }
+.dotkey.new { background: var(--t-welfare); } .dotkey.back { background: var(--dot); border-color: var(--dot); }
+.dotkey.cross { background: none; border-color: var(--fg); }

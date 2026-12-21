@@ -1,4 +1,4 @@
-/* MATSの分析ページ。依存なし。データは data/mats_summer2027.json。文字列は textContent でだけ入れる。 */
+/* MATSの分析ページ。依存なし。データは data/mats_summer2027.json（夏2027）、mats_streams_past.json（夏2026〜冬2027）、mats_history.json（それ以前のメンター）。文字列は textContent でだけ入れる。 */
 (function () {
   'use strict';
   const $ = id => document.getElementById(id);
@@ -6,6 +6,7 @@
   const THEMES = [['welfare', 'AI福祉・幸福'], ['values', '価値バイアス・多元性'], ['multiagent', 'マルチエージェント']];
   const TRACK = { 'Empirical': '実証', 'Theory': '理論', 'Strategy and Forecasting': '戦略・予測', 'Policy and Governance': '政策・ガバナンス',
     'Systems Security': 'システムセキュリティ', 'Biosecurity': 'バイオセキュリティ' };
+  const TRACK_ALL = Object.assign({ 'Founding and Field-Building': '創業・分野形成' }, TRACK);
   const AREA = { 'AI Control and Monitoring': 'AIの制御・監視', 'Capability and Propensity Evaluations': '能力・性向の評価', 'Misalignment Science': 'ミスアライメント科学',
     'Alignment Training Methods': 'アライメント訓練', 'Interpretability': '解釈可能性', 'AI Welfare': 'AI福祉', 'Adversarial Robustness and Safeguards': '頑健性・防御',
     'AI Systems Security': 'AIシステムのセキュリティ', 'Policy and Governance': '政策・ガバナンス', 'Technical AI Governance': '技術的ガバナンス', 'Forecasting and Strategy': '予測・戦略',
@@ -21,8 +22,25 @@
   const short = s => s.name.replace(/\s*\(.*\)$/, '').replace(/ AI Research – Empirical$/, '（実証）').replace(/^CMEP: /, '').replace(/^Foundations of Cooperative AI Lab$/, 'FOCAL')
     .replace(/^Collective Decision Laboratory$/, 'Collective Decision Lab').replace('Jeff Sebo and Charles Beasley', 'Sebo & Beasley');
 
-  function start(data) {
+  // 回 → 地図の点。ストリームの一覧が残っていない回は、メンター1人を1点にする
+  function termPoints(data, past, history) {
+    const current = new Map(data.mentors.map(m => [m.slug, m]));
+    return history.terms.map(t => {
+      if (t.code === 'S27') return { code: t.code, label: t.label, points: data.streams.map(s => Object.assign({}, s, { mentors: s.mentors.map(k => current.get(k)) })) };
+      const points = past.streams.filter(s => s.term === t.code);
+      if (points.length) return { code: t.code, label: t.label, points };
+      const people = t.roster.map(slug => Object.assign({ slug }, history.people[slug])).filter(m => m.x != null);
+      return { code: t.code, label: t.label, missing: t.roster.length - people.length, stated: t.coverage === 'partial' ? t.stated : 0, byMentor: true, points: people.map(m => ({
+        slug: m.slug, name: m.name, tracks: [], mentors: [m], x: m.x, y: m.y, summary: '研究領域：' + m.areas.map(a => AREA[a]).join('・'), isMentor: true,
+        themes: Object.assign(m.areas.includes('AI Welfare') ? { welfare: { level: 'core', reason: '研究領域に AI Welfare を挙げる' } } : {}, past.mentor_themes[m.slug]),
+      })) };
+    });
+  }
+
+  function start([data, past, history]) {
     const { streams, mentors, meta } = data;
+    const terms = termPoints(data, past, history);
+    let term = terms[terms.length - 1];
     const byMentor = new Map(mentors.map(m => [m.slug, m]));
     const streamOf = new Map(); streams.forEach(s => s.mentors.forEach(m => streamOf.set(m, s)));
     const themeOf = s => THEMES.filter(([k]) => s.themes[k]);
@@ -43,7 +61,23 @@
       b.addEventListener('click', () => { theme = k; chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); });
       chips.appendChild(b);
     });
-    Object.keys(TRACK).forEach(t => { option($('mapTrack'), t, TRACK[t]); option($('fTrack'), t, TRACK[t]); });
+    Object.keys(TRACK).forEach(t => option($('fTrack'), t, TRACK[t]));
+    terms.forEach(t => {
+      const b = el('button', null, t.label); b.type = 'button'; b.setAttribute('aria-pressed', String(t === term));
+      b.addEventListener('click', () => { term = t; selected = null; $('detail').textContent = '';
+        $('termChips').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); setTerm(); draw(); });
+      $('termChips').appendChild(b);
+    });
+    function setTerm() {
+      const sel = $('mapTrack'), used = Object.keys(TRACK_ALL).filter(k => term.points.some(p => p.tracks.includes(k)));
+      const keep = used.includes(sel.value) ? sel.value : '';
+      sel.textContent = ''; option(sel, '', 'すべて'); used.forEach(k => option(sel, k, TRACK_ALL[k])); sel.value = keep; sel.disabled = !used.length;
+      const n = k => term.points.filter(p => p.themes[k] && p.themes[k].level === 'core').length;
+      $('termNote').textContent = term.byMentor
+        ? `${term.label}：この回はストリームの一覧が公式ページに残っていないので、メンター${term.points.length}人を1人1点で示しています${term.stated ? `（公式の人数は${term.stated}人）` : ''}。${term.missing ? `研究領域が分からない${term.missing}人は載せていません。` : ''}`
+        : `${term.label}：${term.points.length}ストリーム。主題か柱の1つにしているのは、AI福祉・幸福が${n('welfare')}、価値バイアス・多元性が${n('values')}、マルチエージェントが${n('multiagent')}です。`;
+    }
+    setTerm();
     $('mapTrack').addEventListener('change', draw);
 
     function color(s) {
@@ -55,7 +89,7 @@
       const W = Math.max(320, Math.round($('map').clientWidth || 940)), narrow = W < 700, H = narrow ? 460 : 600;
       const L = 34, R = 14, Tp = 30, B = 34, r = narrow ? 6 : 7;
       const X = v => L + r + v * (W - L - R - 2 * r), Y = v => H - B - r - v * (H - Tp - B - 2 * r);
-      const root = svg('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': 'ストリームの位置の散布図。同じ内容は下のテーマ別の一覧とメンター一覧にもあります。' });
+      const root = svg('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': `${term.label}の${term.byMentor ? 'メンター' : 'ストリーム'}の位置の散布図` });
       root.appendChild(svg('line', { x1: X(.5), x2: X(.5), y1: Tp, y2: H - B, class: 'grid' }));
       root.appendChild(svg('line', { x1: L, x2: W - R, y1: Y(.5), y2: Y(.5), class: 'grid' }));
       root.appendChild(svg('text', { x: L, y: H - 12, class: 'ax' }, '← モデルの内部・理論'));
@@ -64,7 +98,7 @@
       root.appendChild(svg('text', { x: 0, y: 0, class: 'ax', transform: `translate(20 ${H - B}) rotate(-90)` }, '単一のモデル'));
 
       const tr = $('mapTrack').value;
-      const pts = streams.map(s => ({ s, k: color(s), x: X(s.x), y: Y(s.y), hx: X(s.x), hy: Y(s.y), dim: !!tr && !s.tracks.includes(tr) }));
+      const pts = term.points.map(s => ({ s, k: color(s), x: X(s.x), y: Y(s.y), hx: X(s.x), hy: Y(s.y), dim: !!tr && !s.tracks.includes(tr) }));
       const gap = 2 * r + 3;
       for (let it = 0; it < 200; it++) {
         for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
@@ -124,14 +158,17 @@
     }
     const mentorLine = s => {
       const box = el('span');
-      joinNodes(box, s.mentors.map(k => { const m = byMentor.get(k), x = el('span'); x.append(link(m.name, `${BASE}mentor/${m.slug}`), `（${m.affiliation}）`); return x; }), '、');
+      joinNodes(box, s.mentors.map(k => {
+        const m = typeof k === 'string' ? byMentor.get(k) : k, x = el('span');
+        x.append(m.slug.startsWith('old:') ? m.name : link(m.name, `${BASE}mentor/${m.slug}`), m.affiliation ? `（${m.affiliation}）` : ''); return x;
+      }), '、');
       return box;
     };
     function detail(s) {
       const d = $('detail'); d.textContent = '';
-      const h = el('p'); const b = el('strong'); b.appendChild(link(s.name, `${BASE}stream/${s.slug}`)); h.appendChild(b); d.appendChild(h);
+      const h = el('p'); const b = el('strong'); b.append(s.isMentor ? s.name : link(s.name, `${BASE}stream/${s.slug}`)); h.appendChild(b); d.appendChild(h);
       d.appendChild(el('p', null, s.summary));
-      const m = el('p', 'meta', s.tracks.map(t => TRACK[t]).join('・') + '｜'); m.appendChild(mentorLine(s)); d.appendChild(m);
+      const m = el('p', 'meta', s.tracks.length ? s.tracks.map(t => TRACK_ALL[t]).join('・') + (s.mentors.length ? '｜' : '') : ''); m.appendChild(mentorLine(s)); d.appendChild(m);
       themeOf(s).forEach(([k, t]) => { const p = el('p'); p.append(el('span', 'key k-' + k), ` ${t}：${s.themes[k].reason}`); d.appendChild(p); });
     }
 
@@ -213,6 +250,7 @@
     window.addEventListener('resize', () => { if ($('map').clientWidth !== last) { last = $('map').clientWidth; draw(); } });
   }
 
-  fetch('data/mats_summer2027.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start)
+  const load = f => fetch('data/' + f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  Promise.all(['mats_summer2027.json', 'mats_streams_past.json', 'mats_history.json'].map(load)).then(start)
     .catch(e => { console.error(e); $('asof').textContent = 'データを読み込めませんでした。時間をおいて開き直してください。'; });
 })();

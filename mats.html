@@ -23,15 +23,17 @@
     <ul class="findings">
       <li><strong>AI福祉・幸福</strong>は3ストリーム、4人です。Eleos の2人とニューヨーク大学の2人で、MATS の研究領域に「AI Welfare」を挙げるのはこの4人だけです。哲学から実証まで選べます。</li>
       <li><strong>価値バイアス</strong>そのものを主題に掲げるストリームは見つかりませんでした。いちばん近いのは、選好の異なる集団をAIがどう代表するかを扱う FOCAL です。ほかは、モデル自身の価値観や規範の問題として部分的に扱っています。</li>
-      <li><strong>マルチエージェント</strong>は主題か柱の1つにしているものだけで8ストリームあり、3テーマの中で最も選択肢があります。実験、理論、社会制度と入り口も分かれています。</li>
+      <li><strong>マルチエージェント</strong>は主題か柱の1つにしているものだけで8ストリームあり、3テーマの中で最も選択肢があります。実験、理論、社会制度と入り口も分かれています。主題か柱にするストリームは夏2026と冬2027が2つずつ、秋2026が0でした。8つのうち5つは、夏2027で初めて名前が載った人のものです。</li>
       <li><strong>話題の重心</strong>は、モデルの内部・理論から社会・ガバナンスの側へ動いてきました。大きく動いたのは夏2026から秋2026で、その後の3回はほぼ同じ位置です（<a href="#trend">推移</a>）。</li>
       <li><strong>コミュニティビルダー</strong>向けの枠は、夏2027にはまだ見当たりません。秋2026と冬2027には専用のトラックがありました（<a href="#community">下の一覧</a>）。</li>
     </ul>
   </section>
 
   <section aria-labelledby="h-map">
-    <h2 id="h-map">ストリームの位置</h2>
-    <p>点の1つが1ストリームです。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団を扱います。塗りつぶしはそのテーマが主題か柱の1つ、輪郭だけの点は一部で関わるものです。点を選ぶと内容が出ます。</p>
+    <h2 id="h-map">ストリームの位置（回ごと）</h2>
+    <p>回を選ぶと、その回の地図に切り替わります。点の1つが1ストリームです。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団を扱います。塗りつぶしはそのテーマが主題か柱の1つ、輪郭だけの点は一部で関わるものです。点を選ぶと内容が出ます。</p>
+    <div class="chips terms" id="termChips" role="group" aria-label="回"></div>
+    <p id="termNote" class="legend" aria-live="polite"></p>
     <div class="row mapctl">
       <div class="chips" id="themeChips" role="group" aria-label="強調するテーマ"></div>
       <label>トラック <select id="mapTrack"><option value="">すべて</option></select></label>
@@ -41,12 +43,21 @@
       <div id="tip" class="tip" hidden></div>
     </figure>
     <div id="detail" class="detail" aria-live="polite"></div>
-    <p class="note-box">位置は解釈で、MATS が公表しているものではありません。<span id="posnote"></span>点が重なるところは、読めるように少しずらしています。</p>
+    <p class="note-box">位置は解釈で、MATS が公表しているものではありません。夏2027は、<span id="posnote"></span>夏2026〜冬2027の3回は、各ストリームのメンターの位置を平均したものです（募集文と合わない一部だけ付け直しました）。この3回のテーマは短い紹介文を中心に付けたので、夏2027より見落としが多い可能性があります。点が重なるところは、読めるように少しずらしています。</p>
   </section>
 
   <section aria-labelledby="trend">
     <h2 id="trend">話題の重心の動き（冬2023〜夏2027）</h2>
-    <p>各回のメンター全員の研究領域を上の地図と同じ2軸に置き、平均の位置を回の順に結びました。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団寄りです。見やすいように地図の一部を拡大しています。</p>
+    <p>各回のメンター全員を、研究領域から上の地図と同じ2軸に置きました。点の1つが1人で、十字の付いた丸がその回の平均（重心）です。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団寄りです。小さい地図を選ぶと、大きく表示します。</p>
+    <div id="mini" class="mini" role="group" aria-label="回ごとの全メンターの地図"></div>
+    <figure class="mapbox">
+      <div id="people"></div>
+      <div id="peopleTip" class="tip" hidden></div>
+    </figure>
+    <p class="legend"><span class="dotkey new"></span>その回で初めて確認できた人　<span class="dotkey back"></span>それより前の回にもいた人　<span class="dotkey cross"></span>重心</p>
+    <p id="peopleNote" class="legend" aria-live="polite"></p>
+    <h3>重心だけを拡大して見る</h3>
+    <p>平均の位置だけを、回の順に結びました。見やすいように、上の地図の一部を拡大しています。</p>
     <figure class="mapbox">
       <div id="path"></div>
       <div id="pathTip" class="tip" hidden></div>
