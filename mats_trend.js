@@ -28,35 +28,37 @@
       pts.forEach(p => { p.x += (p.hx - p.x) * .03; p.y += (p.hy - p.y) * .03; p.x = Math.min(box[2], Math.max(box[0], p.x)); p.y = Math.min(box[3], Math.max(box[1], p.y)); });
     }
   }
-  function peopleMap(t, W, H, pad, r) {
-    const [L, T, R, B] = pad, X = v => L + r + v * (W - L - R - 2 * r), Y = v => H - B - r - v * (H - T - B - 2 * r);
-    const root = svg('svg', { viewBox: `0 0 ${W} ${H}` });
-    root.appendChild(svg('rect', { x: L, y: T, width: W - L - R, height: H - T - B, class: 'plot' }));
+  const DEFAULT = ['W24', 'S26', 'S27'], SLOTS = 3;
+  // 平均のまわりの散らばり（標準偏差1つ分）の楕円。画面の座標で計算する
+  function ellipse(pts, cx, cy) {
+    const n = pts.length, sum = f => pts.reduce((v, p) => v + f(p), 0) / n;
+    const xx = sum(p => (p.hx - cx) ** 2), yy = sum(p => (p.hy - cy) ** 2), xy = sum(p => (p.hx - cx) * (p.hy - cy));
+    const mid = (xx + yy) / 2, d = Math.hypot((xx - yy) / 2, xy);
+    return { cx, cy, rx: Math.sqrt(mid + d), ry: Math.sqrt(Math.max(0, mid - d)), transform: `rotate(${Math.atan2(2 * xy, xx - yy) * 90 / Math.PI} ${cx} ${cy})` };
+  }
+  // shown: 重ねる回（時間順）、color: 回 → 色
+  function drawPeople(shown, color) {
+    const W = Math.max(320, Math.round($('people').clientWidth || 940)), narrow = W < 700, H = narrow ? 440 : 600, L = 34, T = 30, R = 14, B = 34;
+    const total = shown.reduce((n, t) => n + t.people.length, 0), r = (total <= 130 ? 6 : total <= 260 ? 5 : total <= 400 ? 4 : 3.3) * (narrow ? .68 : 1);
+    const X = v => L + r + v * (W - L - R - 2 * r), Y = v => H - B - r - v * (H - T - B - 2 * r);
+    const root = svg('svg', { viewBox: `0 0 ${W} ${H}`, role: 'group', 'aria-label': `${shown.map(t => t.label).join('、')}の全メンターを重ねた地図` });
     root.appendChild(svg('line', { x1: X(.5), x2: X(.5), y1: T, y2: H - B, class: 'grid' }));
     root.appendChild(svg('line', { x1: L, x2: W - R, y1: Y(.5), y2: Y(.5), class: 'grid' }));
-    const pts = t.people.map(m => ({ m, x: X(m.x), y: Y(m.y), hx: X(m.x), hy: Y(m.y) }));
-    spread(pts, 2 * r + 1, [L + r, T + r, W - R - r, H - B - r]);
-    return { root, pts, X, Y };
-  }
-  function center(root, x, y, r) {
-    root.appendChild(svg('circle', { cx: x, cy: y, r: r, class: 'centerRing' }));
-    root.appendChild(svg('path', { d: `M${x - r * 1.7} ${y}H${x + r * 1.7}M${x} ${y - r * 1.7}V${y + r * 1.7}`, class: 'centerCross' }));
-  }
-  function drawPeople(t) {
-    const W = Math.max(320, Math.round($('people').clientWidth || 940)), narrow = W < 700, H = narrow ? 420 : 560, r = narrow ? 4.5 : 6;
-    const { root, pts, X, Y } = peopleMap(t, W, H, [34, 30, 14, 34], r);
-    root.setAttribute('role', 'group'); root.setAttribute('aria-label', `${t.label}の全メンターの地図`);
-    root.appendChild(svg('text', { x: 34, y: H - 12, class: 'ax' }, '← モデルの内部・理論'));
-    root.appendChild(svg('text', { x: W - 14, y: H - 12, class: 'ax', 'text-anchor': 'end' }, '社会・ガバナンス →'));
-    root.appendChild(svg('text', { x: 34, y: 18, class: 'ax' }, '↑ 複数のエージェント・集団'));
-    root.appendChild(svg('text', { x: 0, y: 0, class: 'ax', transform: `translate(20 ${H - 34}) rotate(-90)` }, '単一のモデル'));
+    root.appendChild(svg('text', { x: L, y: H - 12, class: 'ax' }, '← モデルの内部・理論'));
+    root.appendChild(svg('text', { x: W - R, y: H - 12, class: 'ax', 'text-anchor': 'end' }, '社会・ガバナンス →'));
+    root.appendChild(svg('text', { x: L, y: 18, class: 'ax' }, '↑ 複数のエージェント・集団'));
+    root.appendChild(svg('text', { x: 0, y: 0, class: 'ax', transform: `translate(20 ${H - B}) rotate(-90)` }, '単一のモデル'));
+
+    const pts = shown.flatMap(t => t.people.map(m => ({ t, m, x: X(m.x), y: Y(m.y), hx: X(m.x), hy: Y(m.y) })));
+    spread(pts, 2 * r + .8, [L + r, T + r, W - R - r, H - B - r]);
     pts.forEach(p => {
-      const g = svg('g', { class: 'pt', tabindex: 0, role: 'img', 'aria-label': `${p.m.name}。${p.m.areas.map(a => AREA[a]).join('、')}` });
-      g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: r + 2, class: 'hit' }));
-      g.appendChild(svg('circle', { cx: p.x, cy: p.y, r, class: p.m.first === t.code ? 'new' : 'back' }));
+      const g = svg('g', { class: 'pt', tabindex: 0, role: 'img', 'aria-label': `${p.t.label}、${p.m.name}。${p.m.areas.map(a => AREA[a]).join('、')}` });
+      g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: r + 1.5, class: 'hit' }));
+      const dot = svg('circle', { cx: p.x, cy: p.y, r, class: 'person' }); dot.style.fill = color(p.t); g.appendChild(dot);
       g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: r + 2, class: 'halo' }));
       const show = () => {
-        const b = $('peopleTip'); b.textContent = ''; b.appendChild(el('b', null, p.m.name)); b.append(p.m.areas.map(a => AREA[a]).join('・')); b.hidden = false;
+        const b = $('peopleTip'); b.textContent = ''; b.appendChild(el('b', null, `${p.m.name}（${p.t.label}）`));
+        b.append(p.m.areas.map(a => AREA[a]).join('・')); b.appendChild(el('div', 'meta', '参加を確認できた回：' + p.m.terms.join('、'))); b.hidden = false;
         b.style.left = Math.max(4, Math.min(W - b.offsetWidth - 4, p.x + 14)) + 'px';
         b.style.top = (p.y - b.offsetHeight - 14 > 0 ? p.y - b.offsetHeight - 14 : p.y + 16) + 'px';
       };
@@ -64,27 +66,49 @@
       g.addEventListener('pointerenter', show); g.addEventListener('focus', show); g.addEventListener('pointerleave', hide); g.addEventListener('blur', hide);
       root.appendChild(g);
     });
-    const c = svg('g', { 'pointer-events': 'none' }); center(c, X(t.center.x), Y(t.center.y), 9); root.appendChild(c);
+
+    const top = svg('g', { 'pointer-events': 'none' }), cs = shown.map(t => ({ t, x: X(t.center.x), y: Y(t.center.y) }));
+    if (cs.length <= SLOTS) cs.forEach(c => { const e = svg('ellipse', Object.assign(ellipse(pts.filter(p => p.t === c.t), c.x, c.y), { class: 'spread' })); e.style.stroke = color(c.t); top.appendChild(e); });
+    cs.slice(1).forEach((c, i) => top.appendChild(svg('line', { x1: cs[i].x, y1: cs[i].y, x2: c.x, y2: c.y, class: 'centerPath' })));
+    cs.forEach(c => { const o = svg('circle', { cx: c.x, cy: c.y, r: cs.length > 5 ? 6 : 8, class: 'center' }); o.style.fill = color(c.t); top.appendChild(o); });
+    // 回の名前は左上の空いた所に時間順で並べる
+    const fs = narrow ? 11 : 13, step = fs * 1.5, lx = L + (narrow ? 6 : 40), ly = T + step;
+    cs.forEach((c, i) => {
+      const y = ly + i * step;
+      const k = svg('circle', { cx: lx - 8, cy: y - fs * .35, r: 4 }); k.style.fill = color(c.t); top.appendChild(k);
+      top.appendChild(svg('text', { x: lx, y, 'font-size': fs, class: 'centerName' }, c.t.label));
+    });
+    root.appendChild(top);
     $('people').replaceChildren(root); $('peopleTip').hidden = true;
-    const n = t.people.filter(m => m.first === t.code).length, off = t.mentors - t.people.length;
-    $('peopleNote').textContent = `${t.label}：${t.people.length}人。${t.code === 'W23' ? '最初の回なので、全員が初めての人です。' : `うち${n}人がこの回で初めて確認できた人です。`}${t.coverage === 'partial' ? `公式の人数は${t.stated}人で、残りの人は名簿を確認できていません。` : ''}${off ? `研究領域を2軸に置けない${off}人は載せていません。` : ''}`;
+    $('peopleNote').textContent = shown.map(t => `${t.label}は${t.people.length}人${t.coverage === 'partial' ? `（公式${t.stated}人のうち確認できた人）` : ''}`).join('、') + 'です。'
+      + (shown.some(t => t.mentors > t.people.length) ? '研究領域を2軸に置けない人は載せていません。' : '');
   }
   function peopleSection(d) {
-    const first = {};
-    d.terms.forEach(t => { t.roster.forEach(s => { first[s] = first[s] || t.code; }); t.people = t.roster.map(s => Object.assign({ first: first[s] }, d.people[s])).filter(m => m.x != null); });
-    let now = d.terms[d.terms.length - 1];
-    d.terms.forEach(t => {
-      const b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(t === now));
-      const { root, pts, X, Y } = peopleMap(t, 170, 130, [2, 2, 2, 2], 1.9);
-      root.setAttribute('aria-hidden', 'true');
-      pts.forEach(p => root.appendChild(svg('circle', { cx: p.x, cy: p.y, r: 1.9, class: p.m.first === t.code ? 'new' : 'back' })));
-      center(root, X(t.center.x), Y(t.center.y), 4.5);
-      b.append(root, el('span', null, `${t.label}（${t.people.length}人）`));
-      b.addEventListener('click', () => { now = t; $('mini').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); drawPeople(t); });
-      $('mini').appendChild(b);
+    const attended = {};
+    d.terms.forEach(t => t.roster.forEach(s => (attended[s] = attended[s] || []).push(t.label)));
+    d.terms.forEach(t => { t.people = t.roster.map(s => Object.assign({ terms: attended[s] }, d.people[s])).filter(m => m.x != null); });
+    // 3回までは見分けやすい3色を、選んでいる間は同じ回に同じ色で使う。4回以上は、古い回から新しい回への色の移り変わりで示す
+    const on = new Set(DEFAULT), slots = [...DEFAULT];
+    const color = t => on.size > SLOTS ? `var(--term-${d.terms.indexOf(t)})` : `var(--slot-${slots.indexOf(t.code)})`;
+    function assign() {
+      for (let i = 0; i < SLOTS; i++) if (!on.has(slots[i])) slots[i] = null;
+      if (on.size <= SLOTS) on.forEach(c => { if (!slots.includes(c)) slots[slots.indexOf(null)] = c; });
+    }
+    const buttons = d.terms.map(t => {
+      const b = el('button'); b.type = 'button'; b.append(el('span', 'key'), t.label);
+      b.addEventListener('click', () => { if (!on.has(t.code)) on.add(t.code); else if (on.size > 1) on.delete(t.code); update(); });
+      $('overlayChips').appendChild(b); return b;
     });
-    drawPeople(now);
-    return () => drawPeople(now);
+    const set = codes => { on.clear(); codes.forEach(c => on.add(c)); update(); };
+    $('overlayAll').addEventListener('click', () => set(d.terms.map(t => t.code)));
+    $('overlayDefault').addEventListener('click', () => { DEFAULT.forEach((c, i) => { slots[i] = c; }); set(DEFAULT); });
+    function update() {
+      assign();
+      buttons.forEach((b, i) => { const t = d.terms[i], sel = on.has(t.code); b.setAttribute('aria-pressed', String(sel)); b.firstChild.style.background = sel ? color(t) : 'var(--line)'; });
+      drawPeople(d.terms.filter(t => on.has(t.code)), color);
+    }
+    update();
+    return update;
   }
 
   function drawPath(terms) {

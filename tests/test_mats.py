@@ -51,6 +51,8 @@ class Mats(unittest.TestCase):
             self.assertEqual(len(slugs), len(set(slugs)), term)
             for m in people:
                 self.assertLessEqual(set(m["areas"]), known, m["slug"])
+                self.assertTrue(m["affiliation"], m["slug"])
+                self.assertIn(m["track"], TRACKS | {"Founding and Field-Building"}, m["slug"])
 
     def test_history_text_matches_data(self):
         """「話題の重心の動き」の文章に書いた数字がデータと合っているか。"""

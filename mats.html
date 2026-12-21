@@ -48,13 +48,14 @@
 
   <section aria-labelledby="trend">
     <h2 id="trend">話題の重心の動き（冬2023〜夏2027）</h2>
-    <p>各回のメンター全員を、研究領域から上の地図と同じ2軸に置きました。点の1つが1人で、十字の付いた丸がその回の平均（重心）です。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団寄りです。小さい地図を選ぶと、大きく表示します。</p>
-    <div id="mini" class="mini" role="group" aria-label="回ごとの全メンターの地図"></div>
+    <p>各回のメンター全員を、研究領域から上の地図と同じ2軸に置き、選んだ回を1枚に重ねました。小さい点の1つが1人、縁のある大きい丸がその回の平均（重心）、破線の楕円が点の散らばりの目安（3回まで重ねたとき）です。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団寄りです。</p>
+    <div class="chips terms" id="overlayChips" role="group" aria-label="重ねる回（いくつでも選べます）"></div>
+    <p class="overlayCtl"><button type="button" id="overlayAll">11回すべて重ねる</button> <button type="button" id="overlayDefault">冬2024・夏2026・夏2027に戻す</button></p>
     <figure class="mapbox">
       <div id="people"></div>
       <div id="peopleTip" class="tip" hidden></div>
     </figure>
-    <p class="legend"><span class="dotkey new"></span>その回で初めて確認できた人　<span class="dotkey back"></span>それより前の回にもいた人　<span class="dotkey cross"></span>重心</p>
+    <p class="legend">回の名前を押すと、重ねたり外したりできます。3回までははっきり違う3色、4回以上は古い回のオレンジから新しい回の青への移り変わりで示します。同じ人が複数の回にいるときは、回ごとに1つずつ点があります。</p>
     <p id="peopleNote" class="legend" aria-live="polite"></p>
     <h3>重心だけを拡大して見る</h3>
     <p>平均の位置だけを、回の順に結びました。見やすいように、上の地図の一部を拡大しています。</p>
@@ -137,13 +138,17 @@
   <section aria-labelledby="h-mentors">
     <h2 id="h-mentors">メンター一覧</h2>
     <p id="diff"></p>
+    <p>年を選ぶと、その年のメンターをまとめて見られます。さらに回でも絞り込めます。年は MATS の回の名前に合わせています（冬2023 は2022年から2023年にかけての回）。所属と研究領域は2026年12月時点の情報で、「推定」と付いた人は公式一覧に載っていないため当時の情報から補いました。テーマは、AI福祉は本人の研究領域、ほかの2つは担当するストリームから付けています。「初参加」は、確認できた名簿の範囲での判定です。</p>
+    <div class="chips terms" id="yearChips" role="group" aria-label="年"></div>
+    <div class="chips terms" id="yearTermChips" role="group" aria-label="回"></div>
+    <p id="periodNote" class="legend"></p>
     <div class="filters">
       <input id="q" type="search" aria-label="メンターを検索" placeholder="名前・所属・研究内容で検索" autocomplete="off">
       <div class="row">
         <label>テーマ <select id="fTheme"><option value="">すべて</option></select></label>
         <label>トラック <select id="fTrack"><option value="">すべて</option></select></label>
         <label>研究領域 <select id="fArea"><option value="">すべて</option></select></label>
-        <label><input type="checkbox" id="fNew"> 新しく載った人だけ</label>
+        <label><input type="checkbox" id="fNew"> 初めて参加した人だけ</label>
       </div>
       <div class="row summary"><span id="count"></span></div>
     </div>
