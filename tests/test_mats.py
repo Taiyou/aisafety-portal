@@ -42,6 +42,7 @@ class Mats(unittest.TestCase):
         """mats_history.json を作り直し忘れていないか。"""
         saved = json.loads((ROOT / "data/mats_history.json").read_text(encoding="utf-8"))
         self.assertEqual(saved["terms"], mats_history.terms())
+        self.assertEqual(saved["people"], mats_history.people())
 
     def test_history_rosters(self):
         known = set(mats_history.AREA_XY) | {"AI Welfare"}
@@ -66,6 +67,27 @@ class Mats(unittest.TestCase):
         self.assertIn(f'{p[2024]["share"]["society"]:.0f}%から{p[2026]["share"]["society"]:.0f}%に増え', page)
         self.assertIn("、".join(f'{y}年{p[y]["multiagent"]}件' for y in (2024, 2025, 2026)), page)
         self.assertIn("、".join(pct(y, "multiagent") for y in (2024, 2025, 2026)) + "で、", page)
+
+    def test_past_streams(self):
+        """過去の回のストリームの件数・位置・テーマと、ページの文章。"""
+        past = json.loads((ROOT / "data/mats_streams_past.json").read_text(encoding="utf-8"))
+        counts = {}
+        for s in past["streams"]:
+            counts[s["term"]] = counts.get(s["term"], 0) + 1
+            self.assertTrue(0 <= s["x"] <= 1 and 0 <= s["y"] <= 1, s["slug"])
+            self.assertLessEqual(set(s["tracks"]), TRACKS | {"Founding and Field-Building"}, s["slug"])
+            self.assertTrue(s["summary"], s["slug"])
+            for k, t in s["themes"].items():
+                self.assertIn(k, ("welfare", "values", "multiagent"))
+                self.assertIn(t["level"], ("core", "near"))
+        self.assertEqual(counts, past["meta"]["counts"])
+        self.assertEqual(len({s["slug"] for s in past["streams"]}), len(past["streams"]))
+        multi = lambda t: sum(s["term"] == t and s["themes"].get("multiagent", {}).get("level") == "core" for s in past["streams"])
+        self.assertEqual((multi("S26"), multi("A26"), multi("W27")), (2, 0, 2))
+        seen = {m["slug"] for t, people in mats_history.rosters().items() if t != "S27" for m in people}
+        core = [s for s in D["streams"] if s["themes"].get("multiagent", {}).get("level") == "core"]
+        new = sum(not set(s["mentors"]) & seen for s in core)
+        self.assertIn(f"{len(core)}つのうち{new}つは", (ROOT / "mats.html").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

@@ -9,6 +9,84 @@
   const solid = t => t.coverage === 'full' || t.coverage === 'open';
   const roster = t => `${t.mentors}人${t.coverage === 'partial' ? `（公式${t.stated}人のうち）` : ''}`;
 
+  // ---- 全メンターの地図 ----
+  const AREA = { 'AI Control and Monitoring': 'AIの制御・監視', 'Capability and Propensity Evaluations': '能力・性向の評価', 'Misalignment Science': 'ミスアライメント科学',
+    'Alignment Training Methods': 'アライメント訓練', 'Interpretability': '解釈可能性', 'AI Welfare': 'AI福祉', 'Adversarial Robustness and Safeguards': '頑健性・防御',
+    'AI Systems Security': 'AIシステムのセキュリティ', 'Policy and Governance': '政策・ガバナンス', 'Technical AI Governance': '技術的ガバナンス', 'Forecasting and Strategy': '予測・戦略',
+    'Structural Risk and Societal Dynamics': '構造的リスク・社会', 'Biosecurity': 'バイオセキュリティ', 'Agent Foundations': 'エージェント基礎',
+    'Theoretical Alignment and Formal Methods': '理論・形式手法', 'Founding and Field-Building': '創業・分野形成' };
+
+  // 同じ研究領域の人は同じ位置になるので、重ならないように少し広げる
+  function spread(pts, gap, box) {
+    for (let it = 0; it < 120; it++) {
+      for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+        const a = pts[i], b = pts[j]; let dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy);
+        if (d >= gap) continue;
+        if (d < .01) { const t = (i * 7 + j * 13) % 6.28; dx = Math.cos(t); dy = Math.sin(t); d = 1; }
+        const m = (gap - Math.min(d, gap)) / 2; a.x -= dx / d * m; a.y -= dy / d * m; b.x += dx / d * m; b.y += dy / d * m;
+      }
+      pts.forEach(p => { p.x += (p.hx - p.x) * .03; p.y += (p.hy - p.y) * .03; p.x = Math.min(box[2], Math.max(box[0], p.x)); p.y = Math.min(box[3], Math.max(box[1], p.y)); });
+    }
+  }
+  function peopleMap(t, W, H, pad, r) {
+    const [L, T, R, B] = pad, X = v => L + r + v * (W - L - R - 2 * r), Y = v => H - B - r - v * (H - T - B - 2 * r);
+    const root = svg('svg', { viewBox: `0 0 ${W} ${H}` });
+    root.appendChild(svg('rect', { x: L, y: T, width: W - L - R, height: H - T - B, class: 'plot' }));
+    root.appendChild(svg('line', { x1: X(.5), x2: X(.5), y1: T, y2: H - B, class: 'grid' }));
+    root.appendChild(svg('line', { x1: L, x2: W - R, y1: Y(.5), y2: Y(.5), class: 'grid' }));
+    const pts = t.people.map(m => ({ m, x: X(m.x), y: Y(m.y), hx: X(m.x), hy: Y(m.y) }));
+    spread(pts, 2 * r + 1, [L + r, T + r, W - R - r, H - B - r]);
+    return { root, pts, X, Y };
+  }
+  function center(root, x, y, r) {
+    root.appendChild(svg('circle', { cx: x, cy: y, r: r, class: 'centerRing' }));
+    root.appendChild(svg('path', { d: `M${x - r * 1.7} ${y}H${x + r * 1.7}M${x} ${y - r * 1.7}V${y + r * 1.7}`, class: 'centerCross' }));
+  }
+  function drawPeople(t) {
+    const W = Math.max(320, Math.round($('people').clientWidth || 940)), narrow = W < 700, H = narrow ? 420 : 560, r = narrow ? 4.5 : 6;
+    const { root, pts, X, Y } = peopleMap(t, W, H, [34, 30, 14, 34], r);
+    root.setAttribute('role', 'group'); root.setAttribute('aria-label', `${t.label}の全メンターの地図`);
+    root.appendChild(svg('text', { x: 34, y: H - 12, class: 'ax' }, '← モデルの内部・理論'));
+    root.appendChild(svg('text', { x: W - 14, y: H - 12, class: 'ax', 'text-anchor': 'end' }, '社会・ガバナンス →'));
+    root.appendChild(svg('text', { x: 34, y: 18, class: 'ax' }, '↑ 複数のエージェント・集団'));
+    root.appendChild(svg('text', { x: 0, y: 0, class: 'ax', transform: `translate(20 ${H - 34}) rotate(-90)` }, '単一のモデル'));
+    pts.forEach(p => {
+      const g = svg('g', { class: 'pt', tabindex: 0, role: 'img', 'aria-label': `${p.m.name}。${p.m.areas.map(a => AREA[a]).join('、')}` });
+      g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: r + 2, class: 'hit' }));
+      g.appendChild(svg('circle', { cx: p.x, cy: p.y, r, class: p.m.first === t.code ? 'new' : 'back' }));
+      g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: r + 2, class: 'halo' }));
+      const show = () => {
+        const b = $('peopleTip'); b.textContent = ''; b.appendChild(el('b', null, p.m.name)); b.append(p.m.areas.map(a => AREA[a]).join('・')); b.hidden = false;
+        b.style.left = Math.max(4, Math.min(W - b.offsetWidth - 4, p.x + 14)) + 'px';
+        b.style.top = (p.y - b.offsetHeight - 14 > 0 ? p.y - b.offsetHeight - 14 : p.y + 16) + 'px';
+      };
+      const hide = () => { $('peopleTip').hidden = true; };
+      g.addEventListener('pointerenter', show); g.addEventListener('focus', show); g.addEventListener('pointerleave', hide); g.addEventListener('blur', hide);
+      root.appendChild(g);
+    });
+    const c = svg('g', { 'pointer-events': 'none' }); center(c, X(t.center.x), Y(t.center.y), 9); root.appendChild(c);
+    $('people').replaceChildren(root); $('peopleTip').hidden = true;
+    const n = t.people.filter(m => m.first === t.code).length, off = t.mentors - t.people.length;
+    $('peopleNote').textContent = `${t.label}：${t.people.length}人。${t.code === 'W23' ? '最初の回なので、全員が初めての人です。' : `うち${n}人がこの回で初めて確認できた人です。`}${t.coverage === 'partial' ? `公式の人数は${t.stated}人で、残りの人は名簿を確認できていません。` : ''}${off ? `研究領域を2軸に置けない${off}人は載せていません。` : ''}`;
+  }
+  function peopleSection(d) {
+    const first = {};
+    d.terms.forEach(t => { t.roster.forEach(s => { first[s] = first[s] || t.code; }); t.people = t.roster.map(s => Object.assign({ first: first[s] }, d.people[s])).filter(m => m.x != null); });
+    let now = d.terms[d.terms.length - 1];
+    d.terms.forEach(t => {
+      const b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(t === now));
+      const { root, pts, X, Y } = peopleMap(t, 170, 130, [2, 2, 2, 2], 1.9);
+      root.setAttribute('aria-hidden', 'true');
+      pts.forEach(p => root.appendChild(svg('circle', { cx: p.x, cy: p.y, r: 1.9, class: p.m.first === t.code ? 'new' : 'back' })));
+      center(root, X(t.center.x), Y(t.center.y), 4.5);
+      b.append(root, el('span', null, `${t.label}（${t.people.length}人）`));
+      b.addEventListener('click', () => { now = t; $('mini').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); drawPeople(t); });
+      $('mini').appendChild(b);
+    });
+    drawPeople(now);
+    return () => drawPeople(now);
+  }
+
   function drawPath(terms) {
     const W = Math.max(320, Math.round($('path').clientWidth || 940)), narrow = W < 700, H = narrow ? 360 : 420;
     const L = 40, R = 16, T = 30, B = 46, X0 = .15, X1 = .5, Y0 = .3, Y1 = .5;
@@ -103,8 +181,9 @@
       $('panels').appendChild(p);
     });
     table(d); drawPath(d.terms);
+    const redraw = peopleSection(d);
     let last = $('path').clientWidth;
-    window.addEventListener('resize', () => { if ($('path').clientWidth !== last) { last = $('path').clientWidth; drawPath(d.terms); } });
+    window.addEventListener('resize', () => { if ($('path').clientWidth !== last) { last = $('path').clientWidth; drawPath(d.terms); redraw(); } });
   }
 
   fetch('data/mats_history.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start)

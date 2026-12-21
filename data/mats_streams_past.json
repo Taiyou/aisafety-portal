@@ -1,0 +1,2674 @@
+{
+ "meta": {
+  "retrieved_on": "2026-12-21",
+  "source": "https://www.matsprogram.org/program/",
+  "counts": {
+   "S26": 47,
+   "A26": 38,
+   "W27": 53
+  }
+ },
+ "streams": [
+  {
+   "term": "S26",
+   "slug": "demski-10",
+   "name": "Abram Demski",
+   "tracks": [
+    "Theory"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "demski", "name": "Abram Demski"}
+   ],
+   "summary": "人間がAIを正当に信頼できる条件（エージェント基礎）",
+   "x": 0.3,
+   "y": 0.55,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "cooney-10",
+   "name": "Alan Cooney",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "cooney", "name": "Alan Cooney"}
+   ],
+   "summary": "AI control。データ汚染への防御、思考過程の監視、監視のレッドチーム",
+   "x": 0.3,
+   "y": 0.35,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "carlier-10",
+   "name": "Alexis Carlier, Zainab Ali Majid",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "carlier", "name": "Alexis Carlier"},
+    {"slug": "majid", "name": "Zainab Ali Majid (Zainab)"}
+   ],
+   "summary": "現実的なサイバー防御ベンチマークづくり",
+   "x": 0.48,
+   "y": 0.46,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "arc-10",
+   "name": "Alignment Research Center (ARC)",
+   "tracks": [
+    "Theory"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "neyman", "name": "Eric Neyman"},
+    {"slug": "wilson-wu", "name": "Wilson Wu"},
+    {"slug": "lecomte", "name": "Victor Lecomte"},
+    {"slug": "robinson", "name": "George Robinson"},
+    {"slug": "hilton", "name": "Jacob Hilton"},
+    {"slug": "winer", "name": "Michael Winer (Mike)"}
+   ],
+   "summary": "ニューラルネットの振る舞いの機械的な説明（数学的な理論）",
+   "x": 0.05,
+   "y": 0.12,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "megastream-10",
+   "name": "Anthropic and OpenAI Megastream",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "megastream", "name": "Ethan Perez"},
+    {"slug": "fish", "name": "Kyle Fish"},
+    {"slug": "marks", "name": "Samuel Marks"},
+    {"slug": "bowman", "name": "Sam Bowman"},
+    {"slug": "benton", "name": "Joe Benton"},
+    {"slug": "mcaleer", "name": "Stephen McAleer"},
+    {"slug": "carlini", "name": "Nicholas Carlini"},
+    {"slug": "bricken", "name": "Trenton Bricken"},
+    {"slug": "price", "name": "Sara Price"},
+    {"slug": "roger", "name": "Fabien Roger"},
+    {"slug": "lindsey", "name": "Jack Lindsey"},
+    {"slug": "emmons", "name": "Scott Emmons"},
+    {"slug": "nasr", "name": "Milad Nasr"}
+   ],
+   "summary": "LLMの安全性の実証研究。AI control、スケーラブル監督、モデル生物、モデル福祉など",
+   "x": 0.26,
+   "y": 0.31,
+   "position": "mentors",
+   "themes": {
+    "welfare": {
+     "level": "near",
+     "reason": "柱の1つにモデル福祉（Kyle Fish など）を挙げる"
+    }
+   }
+  },
+  {
+   "term": "S26",
+   "slug": "conmy-10",
+   "name": "Arthur Conmy",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "conmy", "name": "Arthur Conmy"}
+   ],
+   "summary": "解釈可能性の手法を安全性の課題で評価する",
+   "x": 0.16,
+   "y": 0.26,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "ududec-10",
+   "name": "Coz Ududec",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "ududec", "name": "Cozmin Ududec (Coz)"}
+   ],
+   "summary": "実証トラックのストリーム（一覧に説明なし）",
+   "x": 0.4,
+   "y": 0.3,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "trout-10",
+   "name": "Cristian Trout",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "trout", "name": "Cristian Trout"}
+   ],
+   "summary": "AIの壊滅的リスクを内部化する連邦の保険制度の設計",
+   "x": 0.83,
+   "y": 0.8,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "mossing-10",
+   "name": "Dan Mossing",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "mossing", "name": "Dan Mossing"}
+   ],
+   "summary": "言語モデルの汎化を形づくる内部表現（ペルソナ、目標など）",
+   "x": 0.13,
+   "y": 0.23,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "timaeus-10",
+   "name": "Dan Murfet, Jesse Hoogland",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "murfet", "name": "Daniel Murfet (Dan)"},
+    {"slug": "hoogland", "name": "Jesse Hoogland"}
+   ],
+   "summary": "特異学習理論による解釈可能性とアライメント",
+   "x": 0.11,
+   "y": 0.23,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "lindner-10",
+   "name": "David Lindner",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "lindner", "name": "David Lindner"}
+   ],
+   "summary": "scheming するAIの監視、AI control、安全手法のストレステスト",
+   "x": 0.27,
+   "y": 0.32,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "sam-10",
+   "name": "Dylan Sam",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "sam", "name": "Dylan Sam"}
+   ],
+   "summary": "実証トラックのストリーム（一覧に説明なし）",
+   "x": 0.2,
+   "y": 0.2,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "kulp-10",
+   "name": "Gabriel Kulp",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "kulp", "name": "Gabriel Kulp"}
+   ],
+   "summary": "データセンター機器のサイドチャネルと秘匿チャネル",
+   "x": 0.6,
+   "y": 0.6,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "abel-10",
+   "name": "Gary Abel",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "abel", "name": "Gary Abel"}
+   ],
+   "summary": "DNA合成のスクリーニングなど、生物工学のAIセーフガード",
+   "x": 0.4,
+   "y": 0.3,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "he-10",
+   "name": "He He",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "he", "name": "He He"}
+   ],
+   "summary": "報酬ハッキングと、長い軌跡を出すエージェントの監視",
+   "x": 0.3,
+   "y": 0.32,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "merizian-10",
+   "name": "Jacob Merizian",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "merizian", "name": "Jacob Merizian"}
+   ],
+   "summary": "AI control と、危険な能力・性向の評価",
+   "x": 0.35,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "warr-10",
+   "name": "Keri Warr",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "warr", "name": "Keri Warr"}
+   ],
+   "summary": "SL4/5 のセキュリティ実装と、防御側に有利な道具",
+   "x": 0.46,
+   "y": 0.42,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "dvijotham-10",
+   "name": "Krishnamurthy Dvijotham",
+   "tracks": [
+    "Empirical",
+    "Theory"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "dvijotham", "name": "Krishnamurthy Dvijotham (Dj)"}
+   ],
+   "summary": "厳密なテスト、証明つきの防御、形式仕様によるAIの保護",
+   "x": 0.3,
+   "y": 0.33,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "lawzero-10",
+   "name": "LawZero",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "bengio", "name": "Yoshua Bengio"},
+    {"slug": "fornasiere", "name": "Damiano Fornasiere"},
+    {"slug": "falet", "name": "Jean-Pierre Falet"},
+    {"slug": "st-charles", "name": "Pierre-Luc St-Charles"},
+    {"slug": "rondeau", "name": "Marc-Antoine Rondeau"},
+    {"slug": "richardson", "name": "Oliver Richardson (Oli)"},
+    {"slug": "bronzi", "name": "Mirko Bronzi"}
+   ],
+   "summary": "状況認識の研究と Scientist AI",
+   "x": 0.24,
+   "y": 0.36,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "sharkey-10",
+   "name": "Lee Sharkey",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "sharkey", "name": "Lee Sharkey"}
+   ],
+   "summary": "ニューラルネットを解読する機械的解釈可能性の手法",
+   "x": 0.1,
+   "y": 0.1,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "donoughe-10",
+   "name": "Luca Righetti, Seth Donoughe",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "donoughe", "name": "Seth Donoughe"},
+    {"slug": "righetti", "name": "Luca Righetti"}
+   ],
+   "summary": "CBRNやサイバーでのAI悪用リスクの実証的な評価",
+   "x": 0.43,
+   "y": 0.39,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "ronn-10",
+   "name": "Lucid Computing",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "ronn", "name": "Kristian Rönn"}
+   ],
+   "summary": "システムセキュリティのストリーム（一覧に説明なし）",
+   "x": 0.63,
+   "y": 0.69,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "andriushchenko-10",
+   "name": "Maksym Andriushchenko",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "andriushchenko", "name": "Maksym Andriushchenko"}
+   ],
+   "summary": "AI研究の自動化のリスク、自己改善のボトルネック、長期の能力の測定",
+   "x": 0.35,
+   "y": 0.45,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "hobbhahn-10",
+   "name": "Marius Hobbhahn",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "hobbhahn", "name": "Marius Hobbhahn"}
+   ],
+   "summary": "エージェントの scheming を外から検出する監視",
+   "x": 0.3,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "phuong-10",
+   "name": "Mary Phuong",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "phuong", "name": "Mary Phuong"}
+   ],
+   "summary": "AI control の対策の試作と評価。監視と妨害の脅威",
+   "x": 0.3,
+   "y": 0.35,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "gentzel-10",
+   "name": "Matthew Gentzel",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "gentzel", "name": "Matthew Gentzel"}
+   ],
+   "summary": "核のエスカレーション、軍事、欺瞞でのAIの役割と軍備管理",
+   "x": 0.9,
+   "y": 0.9,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "baker-10",
+   "name": "Mauricio Baker",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "baker", "name": "Mauricio Baker"}
+   ],
+   "summary": "条約の検証、AIによる失業の追跡などの技術的ガバナンス",
+   "x": 0.8,
+   "y": 0.85,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "kinniment-10",
+   "name": "Megan Kinniment",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "kinniment", "name": "Megan Kinniment"}
+   ],
+   "summary": "監視可能性とアライメントを中心としたモデル評価",
+   "x": 0.32,
+   "y": 0.36,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "chen-10",
+   "name": "Michael Chen",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "chen", "name": "Michael Chen"}
+   ],
+   "summary": "危険な能力の評価と緩和についての技術的ガバナンス",
+   "x": 0.85,
+   "y": 0.65,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "nanda-10",
+   "name": "Neel Nanda",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "neel", "name": "Neel Nanda"}
+   ],
+   "summary": "実用重視の解釈可能性。今のモデルで解ける問題を選ぶ",
+   "x": 0.1,
+   "y": 0.15,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "parikh-10",
+   "name": "Neev Parikh",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "parikh", "name": "Neev Parikh"}
+   ],
+   "summary": "モデルの能力と監視可能性の評価の改善",
+   "x": 0.35,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "sourbut-10",
+   "name": "Oliver Sourbut",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "sourbut", "name": "Oliver Sourbut (Oly)"}
+   ],
+   "summary": "集合知、マルチエージェントの説明責任、先見",
+   "x": 0.7,
+   "y": 0.85,
+   "position": "mentors",
+   "themes": {
+    "multiagent": {
+     "level": "core",
+     "reason": "マルチエージェントの説明責任と集合知"
+    }
+   }
+  },
+  {
+   "term": "S26",
+   "slug": "korbak-10",
+   "name": "OpenAI Control & Oversight",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "korbak", "name": "Tomek Korbak"},
+    {"slug": "carroll", "name": "Micah Carroll"},
+    {"slug": "wang", "name": "Miles Wang"}
+   ],
+   "summary": "LLMエージェントの制御とスケーラブル監督。思考過程の監視",
+   "x": 0.35,
+   "y": 0.47,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "butlin-10",
+   "name": "Patrick Butlin",
+   "tracks": [
+    "Theory"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "butlin", "name": "Patrick Butlin"}
+   ],
+   "summary": "AI福祉と道徳的地位",
+   "x": 0.5,
+   "y": 0.3,
+   "position": "mentors",
+   "themes": {
+    "welfare": {
+     "level": "core",
+     "reason": "AI福祉と道徳的地位の研究"
+    }
+   }
+  },
+  {
+   "term": "S26",
+   "slug": "shai-10",
+   "name": "Paul Riechers, Adam Shai",
+   "tracks": [
+    "Theory"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "riechers", "name": "Paul Riechers"},
+    {"slug": "shai", "name": "Adam Shai"}
+   ],
+   "summary": "言語モデルの内部にできる信念状態の幾何と、その解釈",
+   "x": 0.05,
+   "y": 0.1,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "henderson-10",
+   "name": "Peter Henderson",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "henderson", "name": "Peter Henderson"}
+   ],
+   "summary": "法とゲーム理論に基づくエージェントの規則、長期の探索の安全性",
+   "x": 0.6,
+   "y": 0.55,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "redwood-10",
+   "name": "Redwood Research",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "bhatt", "name": "Aryan Bhatt"},
+    {"slug": "kaufman", "name": "Adam Kaufman"},
+    {"slug": "lucassen", "name": "James Lucassen"},
+    {"slug": "hebbar", "name": "Vivek Hebbar"},
+    {"slug": "stastny", "name": "Julian Stastny"},
+    {"slug": "mallen", "name": "Alex Mallen"},
+    {"slug": "tracy", "name": "Tyler Tracy"},
+    {"slug": "shlegeris", "name": "Buck Shlegeris"},
+    {"slug": "greenblatt", "name": "Ryan Greenblatt"},
+    {"slug": "westover", "name": "Alek Westover"},
+    {"slug": "rushing", "name": "Cody Rushing"}
+   ],
+   "summary": "AI control の実証研究と戦略",
+   "x": 0.27,
+   "y": 0.41,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "ngo-10",
+   "name": "Richard Ngo",
+   "tracks": [
+    "Theory"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "ngo", "name": "Richard Ngo"}
+   ],
+   "summary": "主体性の理論。複数の主体の相互作用や連合",
+   "x": 0.35,
+   "y": 0.75,
+   "position": "estimated",
+   "position_reason": "募集文が複数の主体の相互作用を扱うため",
+   "themes": {
+    "multiagent": {
+     "level": "core",
+     "reason": "複数の主体の相互作用や連合の理論"
+    }
+   }
+  },
+  {
+   "term": "S26",
+   "slug": "grosse-10",
+   "name": "Roger Grosse",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "grosse", "name": "Roger Grosse"}
+   ],
+   "summary": "影響関数と訓練データの帰属。文脈外推論や創発的ミスアライメントに応用",
+   "x": 0.1,
+   "y": 0.15,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "saif-10",
+   "name": "Safe AI Forum",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "heide", "name": "Fynn Heide"},
+    {"slug": "duan", "name": "Isabella Duan"},
+    {"slug": "siddiqui", "name": "Saad Siddiqui"}
+   ],
+   "summary": "米中を中心とした、フロンティアAIリスクの国際協調",
+   "x": 0.8,
+   "y": 0.75,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "steinhardt-10",
+   "name": "Sarah Schwettmann, Jacob Steinhardt",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "schwettmann", "name": "Sarah Schwettmann"},
+    {"slug": "steinhardt", "name": "Jacob Steinhardt"}
+   ],
+   "summary": "AIの理解と監督を大規模に行う技術",
+   "x": 0.28,
+   "y": 0.38,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "feng-10",
+   "name": "Shi Feng",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "feng", "name": "Shi Feng"}
+   ],
+   "summary": "スケーラブル監督と制御。欺瞞の主張の検証、モデル生物",
+   "x": 0.35,
+   "y": 0.6,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "casper-10",
+   "name": "Stephen Casper",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "casper", "name": "Stephen Casper (Cas)"}
+   ],
+   "summary": "技術的なセーフガードとAIガバナンス",
+   "x": 0.6,
+   "y": 0.55,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "arx-10",
+   "name": "Sydney Von Arx",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "arx", "name": "Sydney Von Arx"}
+   ],
+   "summary": "ミスアライメントのモデル生物を作り、検出手法を試す",
+   "x": 0.25,
+   "y": 0.35,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "shard-10",
+   "name": "Team Shard",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "turner", "name": "Alex Turner"},
+    {"slug": "cloud", "name": "Alex Cloud"}
+   ],
+   "summary": "ステアリングベクトル、勾配ルーティング、頑健なアンラーニング",
+   "x": 0.15,
+   "y": 0.2,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "ukaisi-red-team-10",
+   "name": "UKAISI Red-Team",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "davies", "name": "Xander Davies"},
+    {"slug": "kirk", "name": "Robert Kirk"},
+    {"slug": "souly", "name": "Alexandra Souly (Alex)"},
+    {"slug": "winsor", "name": "Eric Winsor"},
+    {"slug": "giglemiani", "name": "Giorgi Giglemiani"},
+    {"slug": "cooper-stickland", "name": "Asa Cooper Stickland"}
+   ],
+   "summary": "悪用対策、制御手法、アライメントのレッドチーム",
+   "x": 0.29,
+   "y": 0.33,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "S26",
+   "slug": "krakovna-10",
+   "name": "Victoria Krakovna",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "krakovna", "name": "Victoria Krakovna"}
+   ],
+   "summary": "欺瞞的アライメントの概念研究と、scheming の評価",
+   "x": 0.3,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "arc-11",
+   "name": "Alignment Research Center (ARC)",
+   "tracks": [
+    "Theory"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "hilton", "name": "Jacob Hilton"},
+    {"slug": "wilson-wu", "name": "Wilson Wu"},
+    {"slug": "lecomte", "name": "Victor Lecomte"},
+    {"slug": "winer", "name": "Michael Winer (Mike)"},
+    {"slug": "christiano", "name": "Paul Christiano"}
+   ],
+   "summary": "ニューラルネットの振る舞いの機械的な説明（数学的な理論）",
+   "x": 0.05,
+   "y": 0.1,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "patel-11",
+   "name": "Aman Patel, Adin Richards",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "patel", "name": "Aman Patel"},
+    {"slug": "richards", "name": "Adin Richards"}
+   ],
+   "summary": "人工病原体への物理的な防御、防護具の備蓄",
+   "x": 0.75,
+   "y": 0.7,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "anthropic-11",
+   "name": "Anthropic",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "megastream", "name": "Ethan Perez"},
+    {"slug": "fish", "name": "Kyle Fish"},
+    {"slug": "marks", "name": "Samuel Marks"},
+    {"slug": "bowman", "name": "Sam Bowman"},
+    {"slug": "benton", "name": "Joe Benton"},
+    {"slug": "mcaleer", "name": "Stephen McAleer"},
+    {"slug": "carlini", "name": "Nicholas Carlini"},
+    {"slug": "bricken", "name": "Trenton Bricken"},
+    {"slug": "price", "name": "Sara Price"},
+    {"slug": "roger", "name": "Fabien Roger"},
+    {"slug": "lindsey", "name": "Jack Lindsey"}
+   ],
+   "summary": "LLMの安全性の実証研究。AI control、スケーラブル監督、モデル生物、モデル福祉など",
+   "x": 0.25,
+   "y": 0.3,
+   "position": "mentors",
+   "themes": {
+    "welfare": {
+     "level": "near",
+     "reason": "柱の1つにモデル福祉（Kyle Fish など）を挙げる"
+    }
+   }
+  },
+  {
+   "term": "A26",
+   "slug": "apollo-11",
+   "name": "Apollo Research（scheming の科学）",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "weij", "name": "Teun van der Weij"},
+    {"slug": "meinke", "name": "Alexander Meinke (Alex)"}
+   ],
+   "summary": "監督のすり抜けやアライメントの偽装など、scheming の科学",
+   "x": 0.28,
+   "y": 0.32,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "asymmetric-11",
+   "name": "Asymmetric Security",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "majid", "name": "Zainab Ali Majid (Zainab)"},
+    {"slug": "chan", "name": "Alex Chan"}
+   ],
+   "summary": "現実的なサイバー防御ベンチマークづくり",
+   "x": 0.41,
+   "y": 0.39,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "cohen-11",
+   "name": "Byron Cohen",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "cohen", "name": "Byron Cohen"}
+   ],
+   "summary": "AIによる生物脅威の検知、悪用の評価、対抗策",
+   "x": 0.52,
+   "y": 0.49,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "whittaker-11",
+   "name": "Charlie Whittaker",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "whittaker", "name": "Charles Whittaker (Charlie)"}
+   ],
+   "summary": "パンデミック対策の費用対効果の数理モデル",
+   "x": 0.7,
+   "y": 0.85,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "mendel-11",
+   "name": "Coefficient Giving（技術的AI safety）",
+   "tracks": [
+    "Strategy and Forecasting"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "mendel", "name": "Jake Mendel"},
+    {"slug": "schmuck", "name": "Lucas Le Merlus Schmuck"},
+    {"slug": "bateman", "name": "Ben Bateman"},
+    {"slug": "nadeau", "name": "Max Nadeau"}
+   ],
+   "summary": "技術的AI安全への助成の調査と立案",
+   "x": 0.64,
+   "y": 0.63,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "kang-11",
+   "name": "Daniel Kang",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "kang", "name": "Daniel Kang"}
+   ],
+   "summary": "実際に使われるAIシステムの脆弱性の実証と、検証技術",
+   "x": 0.35,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "veiga-11",
+   "name": "David Peinador Veiga",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "veiga", "name": "David Peinador Veiga"}
+   ],
+   "summary": "フロンティアAIの危険な科学的能力の評価と緩和",
+   "x": 0.35,
+   "y": 0.25,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "turan-11",
+   "name": "Deger Turan (Metaculus)",
+   "tracks": [
+    "Founding and Field-Building"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "turan", "name": "Vehbi Deger Turan (Deger)"}
+   ],
+   "summary": "予測、LLMによる世界モデル、形式検証、協調の仕組み",
+   "x": 0.75,
+   "y": 0.95,
+   "position": "mentors",
+   "themes": {
+    "multiagent": {
+     "level": "near",
+     "reason": "協調の仕組みを扱う"
+    }
+   }
+  },
+  {
+   "term": "A26",
+   "slug": "erwan-11",
+   "name": "Dewi Erwan (BlueDot Impact)",
+   "tracks": [
+    "Founding and Field-Building"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "erwan", "name": "Dewi Erwan"}
+   ],
+   "summary": "AI safety と人材育成の新しい事業の立ち上げ",
+   "x": 0.9,
+   "y": 0.7,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "plunkett-11",
+   "name": "Dillon Plunkett",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "plunkett", "name": "Dillon Plunkett"}
+   ],
+   "summary": "AIの幸福と道徳的地位の実証研究。内省、選好、感情価の表現",
+   "x": 0.3,
+   "y": 0.15,
+   "position": "mentors",
+   "themes": {
+    "welfare": {
+     "level": "core",
+     "reason": "AIの幸福と道徳的地位の実証研究"
+    },
+    "values": {
+     "level": "near",
+     "reason": "モデルの選好を扱う"
+    }
+   }
+  },
+  {
+   "term": "A26",
+   "slug": "fields-11",
+   "name": "Evan Fields",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "fields", "name": "Evan Fields"}
+   ],
+   "summary": "メタゲノム解析で病原体を見つけるAIの検証",
+   "x": 0.58,
+   "y": 0.53,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "abel-11",
+   "name": "Gary Abel",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "abel", "name": "Gary Abel"},
+    {"slug": "chris-ganje", "name": "Chris Ganje"}
+   ],
+   "summary": "DNA合成のスクリーニングなど、生物工学のAIセーフガード",
+   "x": 0.48,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "ralston-11",
+   "name": "Geoff Ralston, Charlie Petty",
+   "tracks": [
+    "Founding and Field-Building",
+    "Biosecurity"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "ralston", "name": "Geoff Ralston"},
+    {"slug": "petty", "name": "Charles Petty (Charlie)"}
+   ],
+   "summary": "Bio Action Plan を進める組織づくり",
+   "x": 0.71,
+   "y": 0.65,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "robinson-11",
+   "name": "George Robinson",
+   "tracks": [
+    "Theory"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "robinson", "name": "George Robinson"}
+   ],
+   "summary": "数学的に高度な研究（一覧に詳しい説明なし）",
+   "x": 0.05,
+   "y": 0.1,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "lindner-11",
+   "name": "Google DeepMind",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "krakovna", "name": "Victoria Krakovna"}
+   ],
+   "summary": "scheming するAIの監視、AI control、安全手法のストレステスト",
+   "x": 0.3,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "halcyon-11",
+   "name": "Halcyon Futures",
+   "tracks": [
+    "Founding and Field-Building"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "mccormick", "name": "Mike McCormick"},
+    {"slug": "matican", "name": "Ross Matican"}
+   ],
+   "summary": "AI安全・バイオ・サイバーの事業と分野づくりの支援",
+   "x": 0.6,
+   "y": 0.55,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "alexanian-11",
+   "name": "IBBIS",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "manu-shivakumara", "name": "Manu Shivakumara"}
+   ],
+   "summary": "DNA合成スクリーニングの国際的な取り組み",
+   "x": 0.58,
+   "y": 0.53,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "schmitt-11",
+   "name": "Janika Schmitt",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "schmitt", "name": "Janika Schmitt"}
+   ],
+   "summary": "クラウドラボや受託機関などでの、バイオ技術への物理的アクセス管理",
+   "x": 0.8,
+   "y": 0.7,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "warr-11",
+   "name": "Keri Warr",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "warr", "name": "Keri Warr"}
+   ],
+   "summary": "SL4/5 のセキュリティ実装と、防御側に有利な道具",
+   "x": 0.46,
+   "y": 0.42,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "lawzero-11",
+   "name": "LawZero",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "bengio", "name": "Yoshua Bengio"},
+    {"slug": "fornasiere", "name": "Damiano Fornasiere"},
+    {"slug": "richardson", "name": "Oliver Richardson (Oli)"},
+    {"slug": "bronzi", "name": "Mirko Bronzi"},
+    {"slug": "falet", "name": "Jean-Pierre Falet"}
+   ],
+   "summary": "マルチエージェントの状況認識と Scientist AI",
+   "x": 0.24,
+   "y": 0.37,
+   "position": "mentors",
+   "themes": {
+    "multiagent": {
+     "level": "near",
+     "reason": "マルチエージェントでの状況認識を扱う"
+    }
+   }
+  },
+  {
+   "term": "A26",
+   "slug": "sharkey-11",
+   "name": "Lee Sharkey",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "sharkey", "name": "Lee Sharkey"}
+   ],
+   "summary": "ニューラルネットを解読する機械的解釈可能性の手法",
+   "x": 0.1,
+   "y": 0.1,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "lucid-11",
+   "name": "Lucid Computing",
+   "tracks": [],
+   "tracks_from": "mentors",
+   "mentors": [],
+   "summary": "Lucid Computing のストリーム（公式ページに説明なし）",
+   "x": 0.63,
+   "y": 0.69,
+   "position": "estimated",
+   "position_reason": "夏2026の同じ組織の位置",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "drago-11",
+   "name": "Luke Drago, Rudolf Laine",
+   "tracks": [
+    "Strategy and Forecasting"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "drago", "name": "Luke Drago"},
+    {"slug": "laine", "name": "Rudolf Laine"}
+   ],
+   "summary": "段階的な無力化、とくに経済的な無力化への政策・技術",
+   "x": 0.75,
+   "y": 0.77,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "andriushchenko-11",
+   "name": "Maksym Andriushchenko",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "andriushchenko", "name": "Maksym Andriushchenko"}
+   ],
+   "summary": "AI研究の自動化のリスク、自己改善のボトルネック、長期の能力の測定",
+   "x": 0.35,
+   "y": 0.45,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "ammann-11",
+   "name": "Nora Ammann (ARIA)",
+   "tracks": [
+    "Founding and Field-Building"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "ammann", "name": "Nora Ammann"}
+   ],
+   "summary": "AGI後の制度とAIへの備え。大規模な協調的交渉の基盤も含む",
+   "x": 0.75,
+   "y": 0.8,
+   "position": "estimated",
+   "position_reason": "募集文が制度と大規模な協調を扱うため",
+   "themes": {
+    "multiagent": {
+     "level": "near",
+     "reason": "大規模な協調的交渉の基盤を扱う"
+    }
+   }
+  },
+  {
+   "term": "A26",
+   "slug": "crook-11",
+   "name": "Oliver Crook",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "crook", "name": "Oliver Crook (Olly)"}
+   ],
+   "summary": "バイオセキュリティの計算・モデリング",
+   "x": 0.45,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "openai-11",
+   "name": "OpenAI Safety Team",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "sam", "name": "Dylan Sam"},
+    {"slug": "etinger", "name": "Isak Czeresnia Etinger"},
+    {"slug": "qi", "name": "Xiangyu Qi"},
+    {"slug": "uribe", "name": "Juan Felipe Ceron Uribe"},
+    {"slug": "carroll", "name": "Micah Carroll"},
+    {"slug": "varjavand", "name": "Bijan Varjavand"},
+    {"slug": "korbak", "name": "Tomek Korbak"},
+    {"slug": "millman", "name": "Joseph Millman"}
+   ],
+   "summary": "スケーラブル監督、AI control、監視可能性、敵対的頑健性",
+   "x": 0.28,
+   "y": 0.33,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "maham-11",
+   "name": "Pegah Maham",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "maham", "name": "Pegah Maham"}
+   ],
+   "summary": "再帰的自己改善など、制御喪失リスクの政策研究",
+   "x": 0.71,
+   "y": 0.66,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "redwood-11",
+   "name": "Redwood Research",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "bhatt", "name": "Aryan Bhatt"},
+    {"slug": "kaufman", "name": "Adam Kaufman"},
+    {"slug": "lucassen", "name": "James Lucassen"},
+    {"slug": "hebbar", "name": "Vivek Hebbar"},
+    {"slug": "stastny", "name": "Julian Stastny"},
+    {"slug": "mallen", "name": "Alex Mallen"},
+    {"slug": "tracy", "name": "Tyler Tracy"},
+    {"slug": "shlegeris", "name": "Buck Shlegeris"},
+    {"slug": "greenblatt", "name": "Ryan Greenblatt"},
+    {"slug": "westover", "name": "Alek Westover"},
+    {"slug": "rushing", "name": "Cody Rushing"}
+   ],
+   "summary": "AI control の実証研究と戦略",
+   "x": 0.27,
+   "y": 0.41,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "campbell-11",
+   "name": "Rosie Campbell (Eleos)",
+   "tracks": [
+    "Founding and Field-Building"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "campbell", "name": "Rosie Campbell"}
+   ],
+   "summary": "AI福祉の分野づくり。イベント、研究、広報、運営",
+   "x": 0.6,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {
+    "welfare": {
+     "level": "core",
+     "reason": "AI福祉の分野づくりと研究支援"
+    }
+   }
+  },
+  {
+   "term": "A26",
+   "slug": "oehm-11",
+   "name": "Sebastian Oehm, Askar Kleefeldt",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "oehm", "name": "Sebastian Oehm"},
+    {"slug": "kleefeldt", "name": "Askar Kleefeldt"}
+   ],
+   "summary": "医薬品の開発・製造を生物リスクに強くする",
+   "x": 0.72,
+   "y": 0.65,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "securebio-ai-11",
+   "name": "SecureBio AI",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "nelly-mak", "name": "Nelly Mak"}
+   ],
+   "summary": "AIの悪用（CBRN、サイバー）の実証的な評価",
+   "x": 0.4,
+   "y": 0.3,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "thiergart-11",
+   "name": "SL5 Task Force",
+   "tracks": [
+    "Founding and Field-Building",
+    "Systems Security"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "thiergart", "name": "Lisa Thiergart"},
+    {"slug": "cosio", "name": "Luis Cosio (Cosio)"}
+   ],
+   "summary": "SL5水準の安全なデータセンターの試作",
+   "x": 0.5,
+   "y": 0.55,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "casper-11",
+   "name": "Stephen Casper",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "casper", "name": "Stephen Casper (Cas)"}
+   ],
+   "summary": "技術的なAIガバナンス。セーフガード、重大事故、法律",
+   "x": 0.6,
+   "y": 0.55,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "A26",
+   "slug": "shard-11",
+   "name": "Team Shard",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "turner", "name": "Alex Turner"},
+    {"slug": "cloud", "name": "Alex Cloud"}
+   ],
+   "summary": "ステアリングベクトル、勾配ルーティング、頑健なアンラーニング",
+   "x": 0.15,
+   "y": 0.2,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "mishra",
+   "name": "Abhishek Mishra",
+   "tracks": [
+    "Biosecurity",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "abhishek-mishra", "name": "Abhishek Mishra"}
+   ],
+   "summary": "新しい科学リスクの危険な能力評価と、監視用の分類器",
+   "x": 0.35,
+   "y": 0.25,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "tekofsky",
+   "name": "AI Village",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "shoshannah-tekofsky", "name": "Shoshannah Tekofsky"}
+   ],
+   "summary": "自律エージェントが実世界の目標に自由に取り組むときの振る舞い",
+   "x": 0.45,
+   "y": 0.9,
+   "position": "mentors",
+   "themes": {
+    "multiagent": {
+     "level": "core",
+     "reason": "複数の自律エージェントを長期間動かす AI Village の観察"
+    }
+   }
+  },
+  {
+   "term": "W27",
+   "slug": "holness-tofts",
+   "name": "Alex Holness-Tofts (Resolution)",
+   "tracks": [
+    "Founding and Field-Building"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "alex-holness-tofts", "name": "Alex Holness-Tofts"}
+   ],
+   "summary": "研究人材の発掘、報奨金、研究チームの拡大",
+   "x": 0.85,
+   "y": 0.6,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "kwon",
+   "name": "Alfie Lamerton, Joe Kwon",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "kwon", "name": "Joseph Kwon (Joe)"},
+    {"slug": "lamerton", "name": "Alfie Lamerton"}
+   ],
+   "summary": "LLMが特定の主体の利益をひそかに進める「秘密の忠誠」とその監査",
+   "x": 0.35,
+   "y": 0.35,
+   "position": "estimated",
+   "position_reason": "募集文は実証研究のため",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "arc",
+   "name": "Alignment Research Center (ARC)",
+   "tracks": [
+    "Theory"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "hilton", "name": "Jacob Hilton"},
+    {"slug": "wilson-wu", "name": "Wilson Wu"},
+    {"slug": "lecomte", "name": "Victor Lecomte"},
+    {"slug": "winer", "name": "Michael Winer (Mike)"},
+    {"slug": "christiano", "name": "Paul Christiano"}
+   ],
+   "summary": "ニューラルネットの振る舞いの機械的な説明（数学的な理論）",
+   "x": 0.05,
+   "y": 0.1,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "patel",
+   "name": "Aman Patel, Adin Richards",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "patel", "name": "Aman Patel"},
+    {"slug": "richards", "name": "Adin Richards"}
+   ],
+   "summary": "人工病原体への物理的な防御、防護具の備蓄",
+   "x": 0.75,
+   "y": 0.7,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "saxe",
+   "name": "Andrew Saxe, Nischal Mainali",
+   "tracks": [
+    "Theory",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "andrew-saxe", "name": "Andrew Saxe"},
+    {"slug": "nischal-mainali-nisch", "name": "Nischal Mainali (Nisch)"}
+   ],
+   "summary": "深層学習の現象の理論。創発的ミスアライメント、報酬ハッキング",
+   "x": 0.05,
+   "y": 0.05,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "anthropic",
+   "name": "Anthropic",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "megastream", "name": "Ethan Perez"},
+    {"slug": "fish", "name": "Kyle Fish"},
+    {"slug": "marks", "name": "Samuel Marks"},
+    {"slug": "bowman", "name": "Sam Bowman"},
+    {"slug": "benton", "name": "Joe Benton"},
+    {"slug": "mcaleer", "name": "Stephen McAleer"},
+    {"slug": "carlini", "name": "Nicholas Carlini"},
+    {"slug": "bricken", "name": "Trenton Bricken"},
+    {"slug": "price", "name": "Sara Price"},
+    {"slug": "roger", "name": "Fabien Roger"},
+    {"slug": "lindsey", "name": "Jack Lindsey"}
+   ],
+   "summary": "LLMの安全性の実証研究。AI control、スケーラブル監督、モデル生物、モデル福祉など",
+   "x": 0.25,
+   "y": 0.3,
+   "position": "mentors",
+   "themes": {
+    "welfare": {
+     "level": "near",
+     "reason": "柱の1つにモデル福祉（Kyle Fish など）を挙げる"
+    }
+   }
+  },
+  {
+   "term": "W27",
+   "slug": "hobbhahn",
+   "name": "Apollo Research（監視）",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "hobbhahn", "name": "Marius Hobbhahn"}
+   ],
+   "summary": "scheming の監視",
+   "x": 0.3,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "douglas",
+   "name": "Civilizational Alignment",
+   "tracks": [
+    "Strategy and Forecasting"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "douglas", "name": "Raymond Douglas"},
+    {"slug": "duvenaud", "name": "David Duvenaud"}
+   ],
+   "summary": "機械が人間に並ぶときの大規模な権力の力学",
+   "x": 0.78,
+   "y": 0.9,
+   "position": "mentors",
+   "themes": {
+    "multiagent": {
+     "level": "near",
+     "reason": "大きな規模での権力の力学を扱う"
+    }
+   }
+  },
+  {
+   "term": "W27",
+   "slug": "kang",
+   "name": "Daniel Kang",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "kang", "name": "Daniel Kang"}
+   ],
+   "summary": "実際に使われるAIシステムの脆弱性の実証と、検証技術",
+   "x": 0.35,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "banerjee",
+   "name": "Dave Banerjee",
+   "tracks": [
+    "Policy and Governance",
+    "Strategy and Forecasting"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "banerjee", "name": "Dave Banerjee"},
+    {"slug": "aarne", "name": "Onni Aarne"}
+   ],
+   "summary": "政府がAIを使うときの権力の抑制と均衡",
+   "x": 0.75,
+   "y": 0.75,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "africa",
+   "name": "David Africa",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "africa", "name": "David Demitri Africa"}
+   ],
+   "summary": "モデルの動機と性格、開かれた環境、新しい形のミスアライメント",
+   "x": 0.4,
+   "y": 0.75,
+   "position": "mentors",
+   "themes": {
+    "multiagent": {
+     "level": "near",
+     "reason": "ウェブ上で動く多数のエージェントの協調にも触れる"
+    },
+    "values": {
+     "level": "near",
+     "reason": "モデルの動機と性格を扱う"
+    }
+   }
+  },
+  {
+   "term": "W27",
+   "slug": "hammond",
+   "name": "FAI AI Team",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "hammond", "name": "Samuel Hammond"}
+   ],
+   "summary": "実践的なAI政策と、将来の統治の研究（FAI）",
+   "x": 0.95,
+   "y": 0.95,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "abel",
+   "name": "Fourth Eon Biosecurity",
+   "tracks": [
+    "Biosecurity",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "abel", "name": "Gary Abel"},
+    {"slug": "chris-ganje", "name": "Chris Ganje"}
+   ],
+   "summary": "DNA合成のスクリーニングなど、生物工学のAIセーフガード",
+   "x": 0.48,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "ward",
+   "name": "Francis Rhys Ward",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "ward", "name": "Francis Rhys Ward (Rhys)"}
+   ],
+   "summary": "能力・性向の評価など、幅広い実証プロジェクト",
+   "x": 0.3,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "kulp",
+   "name": "ISL",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "kulp", "name": "Gabriel Kulp"},
+    {"slug": "matt-schultz", "name": "Matt Schultz"}
+   ],
+   "summary": "データセンター機器のサイドチャネルと秘匿チャネル",
+   "x": 0.6,
+   "y": 0.6,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "faraguna",
+   "name": "Jo Faraguna",
+   "tracks": [
+    "Biosecurity",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [],
+   "summary": "見つかりにくい病原体を検出する計算ツールとベンチマーク",
+   "x": 0.4,
+   "y": 0.3,
+   "position": "estimated",
+   "position_reason": "メンターの記載がないため",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "engels",
+   "name": "Joshua Engels",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "engels", "name": "Joshua Engels (Josh)"}
+   ],
+   "summary": "事後学習がアライメントに関わる振る舞いを生む仕組み",
+   "x": 0.2,
+   "y": 0.25,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "juniper",
+   "name": "Juniper Ventures",
+   "tracks": [
+    "Founding and Field-Building"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "fitz", "name": "Nick Fitz (Nick)"},
+    {"slug": "bohm", "name": "Griff Bohm"},
+    {"slug": "esben-kran", "name": "Esben Kran"}
+   ],
+   "summary": "AIの保証・監査の会社づくり",
+   "x": 0.7,
+   "y": 0.58,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "lawzero",
+   "name": "LawZero",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "bengio", "name": "Yoshua Bengio"},
+    {"slug": "bronzi", "name": "Mirko Bronzi"},
+    {"slug": "fornasiere", "name": "Damiano Fornasiere"},
+    {"slug": "richardson", "name": "Oliver Richardson (Oli)"},
+    {"slug": "falet", "name": "Jean-Pierre Falet"}
+   ],
+   "summary": "状況認識・メタ認知とマルチエージェントのアライメント、不確実性の推定",
+   "x": 0.24,
+   "y": 0.37,
+   "position": "mentors",
+   "themes": {
+    "multiagent": {
+     "level": "near",
+     "reason": "マルチエージェントでの状況認識を扱う"
+    }
+   }
+  },
+  {
+   "term": "W27",
+   "slug": "koessler",
+   "name": "Leonie Koessler",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "koessler", "name": "Leonie Koessler"}
+   ],
+   "summary": "フロンティアAIの規制",
+   "x": 0.9,
+   "y": 0.7,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "veiga",
+   "name": "LILA (David Peinador Veiga)",
+   "tracks": [
+    "Biosecurity",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "veiga", "name": "David Peinador Veiga"}
+   ],
+   "summary": "フロンティアAIの危険な科学的能力の評価と緩和",
+   "x": 0.35,
+   "y": 0.25,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "andriushchenko",
+   "name": "Maksym Andriushchenko",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "andriushchenko", "name": "Maksym Andriushchenko"}
+   ],
+   "summary": "AI研究の自動化のリスク、自己改善のボトルネック、長期の能力の測定",
+   "x": 0.35,
+   "y": 0.45,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "gentzel",
+   "name": "Matthew Gentzel",
+   "tracks": [
+    "Policy and Governance",
+    "Strategy and Forecasting",
+    "Founding and Field-Building"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "gentzel", "name": "Matthew Gentzel"}
+   ],
+   "summary": "核とAIの脅威、認知の安全保障など、AI移行期の破局の予防",
+   "x": 0.9,
+   "y": 0.9,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "baker",
+   "name": "Mauricio Baker, Anjay Friedman",
+   "tracks": [
+    "Systems Security",
+    "Policy and Governance"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "baker", "name": "Mauricio Baker"},
+    {"slug": "friedman", "name": "Anjay Friedman"}
+   ],
+   "summary": "計算資源の利用が合意に沿うかの検証と、国際合意",
+   "x": 0.8,
+   "y": 0.8,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "fitzgerald",
+   "name": "McKenna Fitzgerald",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "fitzgerald", "name": "McKenna Fitzgerald"}
+   ],
+   "summary": "政策の好機に備えたAIガバナンスの政策づくり",
+   "x": 0.9,
+   "y": 0.8,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "chen",
+   "name": "Michael Chen",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "chen", "name": "Michael Chen"}
+   ],
+   "summary": "危険な能力の評価と緩和についての技術的ガバナンス",
+   "x": 0.85,
+   "y": 0.65,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "lambert",
+   "name": "Nathan Lambert",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "nathan-lambert", "name": "Nathan Lambert"}
+   ],
+   "summary": "訓練でモデルの性格がどう作られるか",
+   "x": 0.3,
+   "y": 0.35,
+   "position": "mentors",
+   "themes": {
+    "values": {
+     "level": "near",
+     "reason": "訓練で作られるモデルの性格を扱う"
+    }
+   }
+  },
+  {
+   "term": "W27",
+   "slug": "nanda",
+   "name": "Neel Nanda",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "neel", "name": "Neel Nanda"}
+   ],
+   "summary": "実用重視の解釈可能性。今のモデルで解ける問題を選ぶ",
+   "x": 0.1,
+   "y": 0.15,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "crook",
+   "name": "Oliver Crook",
+   "tracks": [
+    "Biosecurity",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "crook", "name": "Oliver Crook (Olly)"}
+   ],
+   "summary": "バイオセキュリティの計算・モデリング",
+   "x": 0.45,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "habryka",
+   "name": "Oliver Habryka (Lightcone)",
+   "tracks": [
+    "Founding and Field-Building",
+    "Strategy and Forecasting"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "oliver-habryka", "name": "Oliver Habryka"}
+   ],
+   "summary": "AI安全研究の基盤、資金提供者の協調、政策の提案",
+   "x": 0.9,
+   "y": 0.8,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "paskov",
+   "name": "Patricia Paskov, Miles Brundage (AVERI)",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "paskov", "name": "Patricia Paskov (Trish)"},
+    {"slug": "brundage", "name": "Miles Brundage (Miles)"}
+   ],
+   "summary": "フロンティアAIの監査、評価の標準、ガバナンス",
+   "x": 0.7,
+   "y": 0.55,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "butlin",
+   "name": "Patrick Butlin",
+   "tracks": [
+    "Theory",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "butlin", "name": "Patrick Butlin"}
+   ],
+   "summary": "AI福祉と道徳的地位",
+   "x": 0.5,
+   "y": 0.3,
+   "position": "mentors",
+   "themes": {
+    "welfare": {
+     "level": "core",
+     "reason": "AI福祉と道徳的地位の研究"
+    }
+   }
+  },
+  {
+   "term": "W27",
+   "slug": "riechers",
+   "name": "Paul Riechers, Adam Shai",
+   "tracks": [
+    "Theory",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "riechers", "name": "Paul Riechers"},
+    {"slug": "shai", "name": "Adam Shai"}
+   ],
+   "summary": "ニューラルネットの内部表現の幾何（信念状態）",
+   "x": 0.05,
+   "y": 0.1,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "redwood",
+   "name": "Redwood Research",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "bhatt", "name": "Aryan Bhatt"},
+    {"slug": "kaufman", "name": "Adam Kaufman"},
+    {"slug": "lucassen", "name": "James Lucassen"},
+    {"slug": "hebbar", "name": "Vivek Hebbar"},
+    {"slug": "stastny", "name": "Julian Stastny"},
+    {"slug": "mallen", "name": "Alex Mallen"},
+    {"slug": "tracy", "name": "Tyler Tracy"},
+    {"slug": "shlegeris", "name": "Buck Shlegeris"},
+    {"slug": "westover", "name": "Alek Westover"},
+    {"slug": "rushing", "name": "Cody Rushing"}
+   ],
+   "summary": "AI control の実証研究と戦略",
+   "x": 0.25,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "ngo",
+   "name": "Richard Ngo",
+   "tracks": [
+    "Theory"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "ngo", "name": "Richard Ngo"}
+   ],
+   "summary": "主体性の理論。複数の主体の相互作用や連合",
+   "x": 0.35,
+   "y": 0.75,
+   "position": "estimated",
+   "position_reason": "募集文が複数の主体の相互作用を扱うため",
+   "themes": {
+    "multiagent": {
+     "level": "core",
+     "reason": "複数の主体の相互作用や連合の理論"
+    }
+   }
+  },
+  {
+   "term": "W27",
+   "slug": "saif",
+   "name": "Safe AI Forum",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "yawen-duan", "name": "Yawen Duan"}
+   ],
+   "summary": "米中を中心とした、フロンティアAIリスクの国際協調",
+   "x": 0.8,
+   "y": 0.75,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "maheshwari",
+   "name": "Sambhav Maheshwari, Jan Wehner",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "maheshwari", "name": "Sambhav Maheshwari"},
+    {"slug": "wehner", "name": "Jan Wehner"}
+   ],
+   "summary": "国家安全保障で使うAIエージェントの scheming や侵害のリスク",
+   "x": 0.68,
+   "y": 0.55,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "oehm",
+   "name": "Sebastian Oehm, Askar Kleefeldt",
+   "tracks": [
+    "Biosecurity"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "oehm", "name": "Sebastian Oehm"},
+    {"slug": "kleefeldt", "name": "Askar Kleefeldt"}
+   ],
+   "summary": "医薬品の開発・製造を生物リスクに強くする",
+   "x": 0.72,
+   "y": 0.65,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "securebio-ai",
+   "name": "SecureBio AI",
+   "tracks": [
+    "Biosecurity",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [],
+   "summary": "AIの悪用（CBRN、サイバー）の実証的な評価",
+   "x": 0.4,
+   "y": 0.3,
+   "position": "estimated",
+   "position_reason": "秋2026の同じ組織の位置",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "goldwasser",
+   "name": "Shafi Goldwasser, Orr Paradise",
+   "tracks": [
+    "Theory",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "shafi-goldwasser-shafi", "name": "Shafi Goldwasser (Shafi)"},
+    {"slug": "orr-paradise-orr", "name": "Orr Paradise (Orr)"}
+   ],
+   "summary": "AIの出力の正しさを確率的証明で確かめる",
+   "x": 0.15,
+   "y": 0.42,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "feng",
+   "name": "Shi Feng, Eyon Jang",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "feng", "name": "Shi Feng"},
+    {"slug": "eyon-jang", "name": "Eyon Jang"}
+   ],
+   "summary": "スケーラブル監督と制御。欺瞞の主張の検証、モデル生物",
+   "x": 0.35,
+   "y": 0.6,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "thiergart",
+   "name": "SL5 Task Force",
+   "tracks": [
+    "Systems Security"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "thiergart", "name": "Lisa Thiergart"},
+    {"slug": "cosio", "name": "Luis Cosio (Cosio)"},
+    {"slug": "guy", "name": "Guy"}
+   ],
+   "summary": "SL5水準の安全なデータセンターの試作",
+   "x": 0.48,
+   "y": 0.53,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "dev",
+   "name": "Sunishchal Dev",
+   "tracks": [
+    "Biosecurity",
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "dev", "name": "Sunishchal Dev (Dev)"}
+   ],
+   "summary": "生物・CBRNリスクの評価と、大規模なレッドチーム",
+   "x": 0.4,
+   "y": 0.3,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "arx",
+   "name": "Sydney Von Arx",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "arx", "name": "Sydney Von Arx"}
+   ],
+   "summary": "ミスアライメントのモデル生物を作り、検出手法を試す",
+   "x": 0.25,
+   "y": 0.35,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "casper",
+   "name": "TAIGR",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "casper", "name": "Stephen Casper (Cas)"}
+   ],
+   "summary": "技術的なAIガバナンス。セーフガード、重大事故、法律",
+   "x": 0.6,
+   "y": 0.55,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "shard",
+   "name": "Team Shard",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "turner", "name": "Alex Turner"},
+    {"slug": "cloud", "name": "Alex Cloud"}
+   ],
+   "summary": "ステアリングベクトル、勾配ルーティング、頑健なアンラーニング",
+   "x": 0.15,
+   "y": 0.2,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "korbak",
+   "name": "Tomek Korbak",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "korbak", "name": "Tomek Korbak"}
+   ],
+   "summary": "LLMエージェントの制御とスケーラブル監督。思考過程の監視",
+   "x": 0.25,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "evans",
+   "name": "Truthful AI",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "mentors",
+   "mentors": [
+    {"slug": "evans", "name": "Owain Evans"},
+    {"slug": "betley", "name": "Jan Betley"}
+   ],
+   "summary": "危険な能力の評価と、欺瞞・不誠実の検出",
+   "x": 0.25,
+   "y": 0.2,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "ukaisi-alignment",
+   "name": "UK AISI Alignment Red Team",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "souly", "name": "Alexandra Souly (Alex)"},
+    {"slug": "kirk", "name": "Robert Kirk"}
+   ],
+   "summary": "制御喪失につながる性向を探すアライメントのストレステスト",
+   "x": 0.32,
+   "y": 0.35,
+   "position": "mentors",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "ukaisi-control",
+   "name": "UK AISI Control",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [],
+   "summary": "AIラボの制御用の監視と、制御評価の進め方の検証",
+   "x": 0.35,
+   "y": 0.4,
+   "position": "estimated",
+   "position_reason": "メンターの記載がないため",
+   "themes": {}
+  },
+  {
+   "term": "W27",
+   "slug": "krakovna",
+   "name": "Victoria Krakovna",
+   "tracks": [
+    "Empirical"
+   ],
+   "tracks_from": "page",
+   "mentors": [
+    {"slug": "krakovna", "name": "Victoria Krakovna"}
+   ],
+   "summary": "欺瞞的アライメントの概念研究と、scheming の評価",
+   "x": 0.3,
+   "y": 0.4,
+   "position": "mentors",
+   "themes": {}
+  }
+ ],
+ "mentor_themes": {
+  "old:andrew-critch": {
+   "multiagent": {
+    "level": "near",
+    "reason": "複数の人とAIの相互作用の研究"
+   }
+  },
+  "old:jesse-clifton": {
+   "multiagent": {
+    "level": "near",
+    "reason": "AI同士の協調と対立の研究"
+   }
+  },
+  "oesterheld": {
+   "multiagent": {
+    "level": "near",
+    "reason": "エージェント間のゲーム理論・意思決定理論の研究"
+   }
+  },
+  "sourbut": {
+   "multiagent": {
+    "level": "near",
+    "reason": "集合知とマルチエージェントの研究"
+   }
+  },
+  "mcaleer": {
+   "multiagent": {
+    "level": "near",
+    "reason": "マルチエージェント強化学習の研究"
+   }
+  },
+  "old:claudia-shi": {
+   "values": {
+    "level": "near",
+    "reason": "言語モデルに表れる道徳的信念の研究"
+   }
+  },
+  "old:stuart-armstrong": {
+   "values": {
+    "level": "near",
+    "reason": "人間の価値の学習と外挿の研究"
+   }
+  },
+  "old:rebecca-gorman": {
+   "values": {
+    "level": "near",
+    "reason": "人間の価値の学習と外挿の研究"
+   }
+  },
+  "carroll": {
+   "values": {
+    "level": "near",
+    "reason": "AIが人の選好を変える問題の研究"
+   }
+  }
+ }
+}

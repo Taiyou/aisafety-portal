@@ -74,12 +74,22 @@ def terms():
                  for k, _, areas, _ in GROUPS}
         empirical = [m for m in people if m["track"] == "Empirical"]
         result.append({
-            "code": code, "label": label, "mentors": len(people), "stated": stated, "coverage": coverage,
+            "code": code, "label": label, "mentors": len(people), "roster": [m["slug"] for m in people], "stated": stated, "coverage": coverage,
             "estimated": sum(m["basis"] == "estimated" for m in people), "center": center(people),
             "empirical": {"n": len(empirical), "center": center(empirical)}, "share": share,
             "welfare": sorted(m["name"] for m in people if "AI Welfare" in m["areas"]),
         })
     return result
+
+
+def people():
+    """地図の点。1人の研究領域は全部の回で同じなので、位置も1つ。領域を軸に置けない人は x・y がない。"""
+    out = {}
+    for members in rosters().values():
+        for m in members:
+            pos = position(m["areas"])
+            out[m["slug"]] = {"name": m["name"], "areas": m["areas"], **({"x": round(pos[0], 3), "y": round(pos[1], 3)} if pos else {})}
+    return out
 
 
 def papers():
@@ -97,12 +107,12 @@ def papers():
 
 
 def build():
-    return {"groups": [{"key": k, "label": label} for k, label, _, _ in GROUPS], "terms": terms(), "papers": papers()}
+    return {"groups": [{"key": k, "label": label} for k, label, _, _ in GROUPS], "terms": terms(), "people": people(), "papers": papers()}
 
 
 if __name__ == "__main__":
     data = build()
-    (DATA / "mats_history.json").write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (DATA / "mats_history.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     for t in data["terms"]:
         print(t["label"], t["mentors"], t["center"], t["empirical"]["n"], t["empirical"]["center"]["x"], t["share"], len(t["welfare"]))
     for p in data["papers"]:
