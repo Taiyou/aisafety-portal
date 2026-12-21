@@ -32,7 +32,7 @@
     const carried = streams.filter(s => s.position === 'carried').length;
     $('posnote').textContent = `${carried} ストリームはメンターごとに付けた12月17日の値を引き継ぎ、残る ${streams.length - carried} は募集文を読んで今回付けました。`;
     const added = mentors.filter(m => m.new_since_1217).length;
-    $('diff').textContent = `前回の一覧（${date(meta.previous_snapshot.date)}、${meta.previous_snapshot.mentors}人）から${added}人が増え、${meta.previous_snapshot.removed.map(r => r.name).join('、')}は夏2027の一覧から見えなくなりました。`;
+    $('diff').textContent = `前回の一覧（${date(meta.previous_snapshot.date)}、${meta.previous_snapshot.mentors}人）から${added}人が増え、${meta.previous_snapshot.removed.map(r => r.name).join('、')}は夏2027の一覧に見当たらなくなりました。`;
 
     // ---- 地図 ----
     const chips = $('themeChips');
