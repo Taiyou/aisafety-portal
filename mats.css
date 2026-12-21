@@ -48,12 +48,12 @@ thead th { color: var(--muted); font-size: 12.5px; }
 }
 /* 話題の重心の動き */
 .legend { font-size: 12.5px; color: var(--muted); margin: 6px 0 12px; }
-.dotkey { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--t-welfare); background: var(--t-welfare); margin-right: 5px; vertical-align: -1px; }
+.dotkey { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 2px solid var(--muted); background: var(--muted); margin-right: 5px; vertical-align: -1px; }
 .dotkey.open { background: var(--card); }
-.mapbox .step { stroke: var(--t-welfare); stroke-width: 2; }
+.mapbox .step { stroke: var(--muted); stroke-width: 2; }
 .mapbox .step.weak { opacity: .4; }
-.mapbox .mean { fill: var(--t-welfare); stroke: var(--card); stroke-width: 1.5; }
-.mapbox .mean.open { fill: var(--card); stroke: var(--t-welfare); stroke-width: 2.5; }
+.mapbox .mean { fill: var(--c); stroke: var(--card); stroke-width: 1.5; }
+.mapbox .mean.open { fill: var(--card); stroke: var(--c); stroke-width: 3; }
 .panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
 .panel { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
 .panel h4 { margin: 0 0 4px; font-size: 14px; }
@@ -73,19 +73,20 @@ summary { cursor: pointer; }
 /* 回の切り替えと、全メンターの地図 */
 .terms { margin: 0 0 6px; }
 .chips.terms button { padding: 5px 10px; font-size: 13px; }
-/* 重ね合わせの色。slot は3回まで、term は4回以上（古い回 → 新しい回） */
-:root { --slot-0: var(--t-values); --slot-1: var(--t-multiagent); --slot-2: var(--t-welfare);
-  --term-0: #fc9417; --term-1: #fc7f40; --term-2: #f56d5e; --term-3: #e86078; --term-4: #d65790; --term-5: #c052a4; --term-6: #a54fb3; --term-7: #874fbd; --term-8: #664fc0; --term-9: #3f50bc; --term-10: #0053a5; }
-@media (prefers-color-scheme: dark) { :root {
-  --term-0: #985704; --term-1: #b64b03; --term-2: #c94439; --term-3: #d04964; --term-4: #d2538c; --term-5: #cf60b2; --term-6: #c66fd5; --term-7: #b880f3; --term-8: #a496ff; --term-9: #94aafd; --term-10: #87bafd; } }
+/* 回の色。0 が冬2023、10 が夏2027。どの2回も離れて見えるように選んだ（隣どうしは色相を変える） */
+:root { --term-0: #5c196c; --term-1: #ab1446; --term-2: #f47230; --term-3: #731eda; --term-4: #0512b4; --term-5: #095c7f; --term-6: #8e6e17; --term-7: #00b894; --term-8: #144b01; --term-9: #b06ea9; --term-10: #257de0; }
+@media (prefers-color-scheme: dark) { :root { --term-0: #b01fc7; --term-1: #cc1464; --term-2: #e76624; --term-3: #7d5f90; --term-4: #6649fb; --term-5: #7accf5; --term-6: #dfc787; --term-7: #00a888; --term-8: #96f73f; --term-9: #d789bd; --term-10: #338ced; } }
 .overlayCtl { margin: 0 0 8px; }
 .overlayCtl button { padding: 5px 10px; font-size: 13px; }
-.person { fill-opacity: .7; }
-.spread { fill: none; stroke-width: 2; stroke-dasharray: 6 4; }
+.person { fill-opacity: .85; }
 .centerPath { stroke: var(--fg); stroke-width: 1.5; }
 .center { stroke: var(--fg); stroke-width: 2; }
 .mapbox .centerName { font-weight: 600; paint-order: stroke; stroke: var(--card); stroke-width: 3px; }
-#yearTermChips[hidden] { display: none; }
+.termPicker { flex-direction: column; }
+.termRow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.termRow .year { width: 4.2em; font-size: 13px; color: var(--muted); }
+#periodNote:empty { display: none; }
+.termGroup > summary { font-size: 15px; font-weight: 600; padding: 8px 0; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
 #mentors .key { margin-right: 4px; }
 /* 目次 */
 .toc { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 4px 28px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; margin: 14px 0 0; font-size: 14px; }
