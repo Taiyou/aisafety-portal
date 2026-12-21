@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-17",
+ "generated_on": "2026-12-21",
  "explorer": {
   "curated": 1353,
   "by_collection": {
@@ -8,9 +8,9 @@
    "conference": 1066,
    "mats": 250
   },
-  "arxiv_recent": 422,
+  "arxiv_recent": 395,
   "arxiv_window_days": 30,
-  "arxiv_updated": "2026-12-17"
+  "arxiv_updated": "2026-12-21"
  },
  "glossary": {
   "terms": 28,
@@ -20,40 +20,40 @@
   "count": 32,
   "citations_updated": "2026-12-17",
   "links": {
-   "ok": 34,
+   "ok": 37,
    "suspect": 0,
    "broken": 0,
-   "unknown": 3,
+   "unknown": 0,
    "error": 0
   },
-  "links_checked": "2026-12-17"
+  "links_checked": "2026-12-21"
  },
  "intro": {
   "curated": 5,
   "courses": 34,
-  "updated": "2026-12-17"
+  "updated": "2026-12-21"
  },
  "fellowships": {
-  "count": 134,
-  "open": 23,
-  "upcoming": 2,
-  "updated": "2026-12-17"
+  "count": 135,
+  "open": 21,
+  "upcoming": 1,
+  "updated": "2026-12-21"
  },
  "events": {
-  "count": 22,
-  "updated": "2026-12-17"
+  "count": 21,
+  "updated": "2026-12-21"
  },
  "organizations": {
   "count": 387,
-  "with_x": 121,
-  "active": 357,
-  "updated": "2026-12-17"
+  "with_x": 122,
+  "active": 356,
+  "updated": "2026-12-21"
  },
  "errors": [
   {
    "job": "classics",
    "error": "RuntimeError: Semantic Scholar が 429 を返しました",
-   "date": "2026-12-17"
+   "date": "2026-12-21"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "generated_on": "2026-12-17",
+ "generated_on": "2026-12-21",
  "window_days": 30,
- "since": "2026-11-17",
+ "since": "2026-11-21",
  "source": "arXiv API (export.arxiv.org)",
  "categories": [
   "cs.AI",
@@ -44,5 +44,5 @@
   "misalignment",
   "model_organisms"
  ],
- "count": 422
+ "count": 395
 }

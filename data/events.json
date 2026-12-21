@@ -6,8 +6,8 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AISafety.com",
-  "api_generated_at": "2026-12-17T15:35:53.710Z",
-  "fetched_on": "2026-12-17"
+  "api_generated_at": "2026-12-21T03:22:06.726Z",
+  "fetched_on": "2026-12-21"
  },
  "items": [
   {
@@ -28,78 +28,6 @@
    "url": "https://vialattea.org/workshops/",
    "type": [
     "Workshop"
-   ],
-   "cost": [
-    "Free"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "rec3EbrOMM2q0CmDM",
-   "name": "BASE Fellowship Symposium: Cohort 2",
-   "description": "Fellows present their AI safety research. Each lightning talk covers findings, methodologies, and outputs, followed by audience Q&A and discussion.",
-   "location": "",
-   "mode": "Online",
-   "host": "Black in AI Safety and Ethics (BASE)",
-   "startDate": "2026-12-17",
-   "endDate": "2026-12-18",
-   "startTime": null,
-   "endTime": null,
-   "applicationsClose": "2026-12-18",
-   "deadlineType": "Register",
-   "dateAdded": "2026-12-11",
-   "lastModified": "2026-12-17",
-   "url": "https://luma.com/803j4mzj",
-   "type": [
-    "Conference"
-   ],
-   "cost": [
-    "Free"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "recznOwstXMeEoFjT",
-   "name": "2027 AI Forecast: From Doom To Hope",
-   "description": "Futurist Anders Sandberg and AI alignment researcher Stuart Armstrong, former colleagues at Oxford's Future of Humanity Institute, discuss how AI safety has changed since 2012 and what is needed in the year ahead.",
-   "location": "Stockholm, Sweden",
-   "mode": "In person",
-   "host": "AI Safety Sweden",
-   "startDate": "2026-12-18",
-   "endDate": "2026-12-18",
-   "startTime": null,
-   "endTime": null,
-   "applicationsClose": "2026-12-18",
-   "deadlineType": "Apply",
-   "dateAdded": "2026-12-16",
-   "lastModified": "2026-12-17",
-   "url": "https://luma.com/0wutzxpg",
-   "type": [
-    "Talk"
-   ],
-   "cost": [
-    "Free"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "recVztRJEtw7fm3xy",
-   "name": "Seattle | AI Safety/Alignment Claude Meetup: Invited Research Talks",
-   "description": "Covers how attack selection lowers safety in AI control evaluations, from work with Redwood Research. Also covers Luthien's lessons from building applied AI control and FAR.AI's work on evaluation awareness.",
-   "location": "Seattle, USA",
-   "mode": "In person",
-   "host": "Claude Community Events",
-   "startDate": "2026-12-18",
-   "endDate": "2026-12-18",
-   "startTime": null,
-   "endTime": null,
-   "applicationsClose": "2026-12-18",
-   "deadlineType": "Apply",
-   "dateAdded": "2026-12-11",
-   "lastModified": "2026-12-17",
-   "url": "https://luma.com/claude-6tdu",
-   "type": [
-    "Meetup"
    ],
    "cost": [
     "Free"
@@ -203,6 +131,30 @@
    "status": "open"
   },
   {
+   "id": "recy2izpvhK8L82Ba",
+   "name": "Win4AISafety Winter Challenge 2027",
+   "description": "For people in the Netherlands. Participants research a question with weekly mentor check-ins and publish findings, judged per track. Tracks include AI governance and evals, with alignment faking as a suggested topic.",
+   "location": "Utrecht, Netherlands",
+   "mode": "Hybrid",
+   "host": "SAIN Utrecht",
+   "startDate": "2027-01-04",
+   "endDate": "2027-02-12",
+   "startTime": null,
+   "endTime": null,
+   "applicationsClose": "2027-01-11",
+   "deadlineType": "Register",
+   "dateAdded": "2026-12-16",
+   "lastModified": "2026-12-17",
+   "url": "https://www.kaggle.com/competitions/win-4-ai-safety-winter-challenge-2027",
+   "type": [
+    "Competition"
+   ],
+   "cost": [
+    "Free"
+   ],
+   "status": "open"
+  },
+  {
    "id": "recTGFh7oGiV0R9D0",
    "name": "Meetup: Academics pivoting to AIS (PhD)",
    "description": "Informal evening for researchers considering a move into AI safety to meet others doing the same. Limited to people with a PhD-level or traditional research background.",
@@ -220,6 +172,30 @@
    "url": "https://luma.com/aisafety-academics",
    "type": [
     "Meetup"
+   ],
+   "cost": [
+    "Free"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "rec0RamZ2cBiwHhpb",
+   "name": "Legal Discovery x Interpretability and Evals Research Sprint",
+   "description": "Explores how interpretability and evals could provide evidence in lawsuits over frontier AI models. Teams of AI safety researchers and legal discovery experts develop research proposals and present them.",
+   "location": "",
+   "mode": "Online",
+   "host": "AI Plans",
+   "startDate": "2027-01-08",
+   "endDate": "2027-01-09",
+   "startTime": null,
+   "endTime": null,
+   "applicationsClose": "2027-01-08",
+   "deadlineType": "Apply",
+   "dateAdded": "2026-12-11",
+   "lastModified": "2026-12-18",
+   "url": "https://ai-plans.com/event/legal-discovery-x-mechanistic-interpretability-research-sprint",
+   "type": [
+    "Hackathon"
    ],
    "cost": [
     "Free"

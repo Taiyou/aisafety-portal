@@ -6,114 +6,10 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AISafety.com",
-  "api_generated_at": "2026-12-17T15:43:47.828Z",
-  "fetched_on": "2026-12-17"
+  "api_generated_at": "2026-12-21T03:22:05.420Z",
+  "fetched_on": "2026-12-21"
  },
  "items": [
-  {
-   "id": "rectdSFAa9qVivd8S",
-   "name": "Generalist Accelerator",
-   "description": "Program by the London Interface for AI Safety (LIaiSE) for experienced professionals moving into AI safety, with a focus on strategy and operations. Includes workshops, talks, case studies, and a mentored project.",
-   "url": "https://liaiseai.xyz/programmes/generalist-accelerator/",
-   "location": "Online & London, UK",
-   "mode": "Hybrid",
-   "entryBar": "Low",
-   "timeCommitment": "Part-time",
-   "stipend": "No stipend",
-   "lengthBucket": "Under 1 month",
-   "startDate": "2027-01-30",
-   "startDateApprox": null,
-   "endDate": "2027-02-26",
-   "applicationsClose": "2026-12-18",
-   "recurring": false,
-   "dateAdded": "2026-12-02",
-   "lastModified": "2026-12-17",
-   "type": [
-    "Fellowship"
-   ],
-   "focus": [
-    "General"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "recbPe2YizdFZvdhy",
-   "name": "T-Minus: Generalist Bootcamp",
-   "description": "For university AI safety group organizers who think AI timelines may be short. Covers where AI is going and what people are doing about it, then participants scope a direct-impact project to run on campus.",
-   "url": "https://www.tminusbootcamp.org/",
-   "location": "Berkeley, USA",
-   "mode": "In person",
-   "entryBar": "Low",
-   "timeCommitment": "Full-time",
-   "stipend": "Expenses covered",
-   "lengthBucket": "Under 1 month",
-   "startDate": "2027-01-04",
-   "startDateApprox": null,
-   "endDate": "2027-01-15",
-   "applicationsClose": "2026-12-19",
-   "recurring": false,
-   "dateAdded": "2026-12-11",
-   "lastModified": "2026-12-17",
-   "type": [
-    "Bootcamp"
-   ],
-   "focus": [
-    "General"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "recxNZRJHLWDV8otH",
-   "name": "ASI Takeoff Facilitation Fellowship",
-   "description": "Program by Intelligence Rising for people grounded in AI governance, policy, or strategy. Fellows learn to facilitate a simulation where senior decision-makers explore how a takeoff to superintelligence could unfold.",
-   "url": "https://www.intelligencerising.org/opportunities",
-   "location": "Online & Bay Area, USA & Europe",
-   "mode": "Hybrid",
-   "entryBar": "High",
-   "timeCommitment": "Part-time",
-   "stipend": "Stipend included",
-   "lengthBucket": "1–3 months",
-   "startDate": "2027-01-01",
-   "startDateApprox": "in January 2027",
-   "endDate": "2027-02-01",
-   "applicationsClose": "2026-12-20",
-   "recurring": false,
-   "dateAdded": "2026-12-02",
-   "lastModified": "2026-12-07",
-   "type": [
-    "Fellowship"
-   ],
-   "focus": [
-    "Governance"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "recNFR7QhJvQX26br",
-   "name": "M3 Fellowship: Winter 2027",
-   "description": "Program by AI Security Bootcamp (AISB) for senior security professionals moving into AI security. Fellows scope a project with peers and guests from AI security organizations, then build it – ending with a demo day.",
-   "url": "https://m3fellowship.com/",
-   "location": "Online & London, UK",
-   "mode": "Hybrid",
-   "entryBar": "High",
-   "timeCommitment": "Part-time",
-   "stipend": "Stipend included",
-   "lengthBucket": "1–3 months",
-   "startDate": "2027-02-07",
-   "startDateApprox": null,
-   "endDate": "2027-03-20",
-   "applicationsClose": "2026-12-20",
-   "recurring": false,
-   "dateAdded": "2026-11-22",
-   "lastModified": "2026-11-26",
-   "type": [
-    "Fellowship"
-   ],
-   "focus": [
-    "Technical"
-   ],
-   "status": "open"
-  },
   {
    "id": "recmwcy1OZZDzS0RK",
    "name": "Heron AI Security Research Fellowship: Spring 2027",
@@ -157,7 +53,7 @@
    "applicationsClose": "2026-12-31",
    "recurring": false,
    "dateAdded": "2026-12-16",
-   "lastModified": "2026-12-17",
+   "lastModified": "2026-12-18",
    "type": [
     "Course"
    ],
@@ -210,7 +106,7 @@
    "applicationsClose": "2027-01-07",
    "recurring": false,
    "dateAdded": "2026-12-11",
-   "lastModified": "2026-12-17",
+   "lastModified": "2026-12-18",
    "type": [
     "Immersive workshop"
    ],
@@ -237,6 +133,60 @@
    "recurring": false,
    "dateAdded": "2026-11-05",
    "lastModified": "2026-12-17",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical",
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recAceF7ho1EYFvYP",
+   "name": "Impact First Residency: Winter 2027",
+   "description": "Students work in teams of 2–4 on an AI safety project with a mentor. Tracks cover technical AI safety, AI governance and strategy, and AI ecosystem building – ending with a report reviewed by field experts.",
+   "url": "https://www.impactfirst.org.uk/residency",
+   "location": "London, UK",
+   "mode": "In person",
+   "entryBar": "Low",
+   "timeCommitment": "Part-time",
+   "stipend": "No stipend",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-01-25",
+   "startDateApprox": null,
+   "endDate": "2027-03-21",
+   "applicationsClose": "2027-01-10",
+   "recurring": false,
+   "dateAdded": "2026-11-25",
+   "lastModified": "2026-12-18",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical",
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "rec9DsR1Gm5vvzfKD",
+   "name": "MATS: Summer 2027",
+   "description": "Research program connecting fellows with mentors across empirical, theory, strategy and forecasting, policy and governance, and systems security tracks. Includes workshops, talks, and office hours.",
+   "url": "https://www.matsprogram.org/program/summer-2027",
+   "location": "Online & Berkeley, USA & London, UK",
+   "mode": "Online or in person",
+   "entryBar": "High",
+   "timeCommitment": "Full-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-06-01",
+   "startDateApprox": null,
+   "endDate": "2027-08-20",
+   "applicationsClose": "2027-01-10",
+   "recurring": false,
+   "dateAdded": "2026-12-17",
+   "lastModified": "2026-12-18",
    "type": [
     "Fellowship"
    ],
@@ -315,7 +265,7 @@
    "applicationsClose": "2027-01-11",
    "recurring": false,
    "dateAdded": "2026-12-16",
-   "lastModified": "2026-12-17",
+   "lastModified": "2026-12-18",
    "type": [
     "Bootcamp"
    ],
@@ -341,7 +291,7 @@
    "applicationsClose": "2027-01-11",
    "recurring": false,
    "dateAdded": "2026-12-11",
-   "lastModified": "2026-12-17",
+   "lastModified": "2026-12-18",
    "type": [
     "Bootcamp"
    ],
@@ -602,7 +552,7 @@
    "applicationsClose": null,
    "recurring": false,
    "dateAdded": "2026-12-16",
-   "lastModified": "2026-12-17",
+   "lastModified": "2026-12-18",
    "type": [
     "Course"
    ],
@@ -610,33 +560,6 @@
     "Technical"
    ],
    "status": "open"
-  },
-  {
-   "id": "recAceF7ho1EYFvYP",
-   "name": "Impact First Residency: Winter 2027",
-   "description": "Students work in teams of 2–4 on an AI safety project with a mentor. Tracks cover technical AI safety, AI governance and strategy, and AI ecosystem building – ending with a report reviewed by field experts.",
-   "url": "https://www.impactfirst.org.uk/residency",
-   "location": "London, UK",
-   "mode": "In person",
-   "entryBar": "Low",
-   "timeCommitment": "Part-time",
-   "stipend": "No stipend",
-   "lengthBucket": "1–3 months",
-   "startDate": "2027-01-23",
-   "startDateApprox": null,
-   "endDate": "2027-03-14",
-   "applicationsClose": null,
-   "recurring": false,
-   "dateAdded": "2026-11-25",
-   "lastModified": "2026-11-27",
-   "type": [
-    "Fellowship"
-   ],
-   "focus": [
-    "Technical",
-    "Governance"
-   ],
-   "status": "upcoming"
   },
   {
    "id": "recasd40e7gOSeWL0",
@@ -1756,6 +1679,110 @@
    "recurring": false,
    "dateAdded": "2026-11-06",
    "lastModified": "2026-12-17",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "rectdSFAa9qVivd8S",
+   "name": "Generalist Accelerator",
+   "description": "Program by the London Interface for AI Safety (LIaiSE) for experienced professionals moving into AI safety, with a focus on strategy and operations. Includes workshops, talks, case studies, and a mentored project.",
+   "url": "https://liaiseai.xyz/programmes/generalist-accelerator/",
+   "location": "Online & London, UK",
+   "mode": "Hybrid",
+   "entryBar": "Low",
+   "timeCommitment": "Part-time",
+   "stipend": "No stipend",
+   "lengthBucket": "Under 1 month",
+   "startDate": "2027-01-30",
+   "startDateApprox": null,
+   "endDate": "2027-02-26",
+   "applicationsClose": "2026-12-18",
+   "recurring": false,
+   "dateAdded": "2026-12-02",
+   "lastModified": "2026-12-17",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "General"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recbPe2YizdFZvdhy",
+   "name": "T-Minus: Generalist Bootcamp",
+   "description": "For university AI safety group organizers who think AI timelines may be short. Covers where AI is going and what people are doing about it, then participants scope a direct-impact project to run on campus.",
+   "url": "https://www.tminusbootcamp.org/",
+   "location": "Berkeley, USA",
+   "mode": "In person",
+   "entryBar": "Low",
+   "timeCommitment": "Full-time",
+   "stipend": "Expenses covered",
+   "lengthBucket": "Under 1 month",
+   "startDate": "2027-01-04",
+   "startDateApprox": null,
+   "endDate": "2027-01-15",
+   "applicationsClose": "2026-12-19",
+   "recurring": false,
+   "dateAdded": "2026-12-11",
+   "lastModified": "2026-12-18",
+   "type": [
+    "Bootcamp"
+   ],
+   "focus": [
+    "General"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recxNZRJHLWDV8otH",
+   "name": "ASI Takeoff Facilitation Fellowship",
+   "description": "Program by Intelligence Rising for people grounded in AI governance, policy, or strategy. Fellows learn to facilitate a simulation where senior decision-makers explore how a takeoff to superintelligence could unfold.",
+   "url": "https://www.intelligencerising.org/opportunities",
+   "location": "Online & Bay Area, USA & Europe",
+   "mode": "Hybrid",
+   "entryBar": "High",
+   "timeCommitment": "Part-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-01-01",
+   "startDateApprox": "in January 2027",
+   "endDate": "2027-02-01",
+   "applicationsClose": "2026-12-20",
+   "recurring": false,
+   "dateAdded": "2026-12-02",
+   "lastModified": "2026-12-07",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Governance"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recNFR7QhJvQX26br",
+   "name": "M3 Fellowship: Winter 2027",
+   "description": "Program by AI Security Bootcamp (AISB) for senior security professionals moving into AI security. Fellows scope a project with peers and guests from AI security organizations, then build it – ending with a demo day.",
+   "url": "https://m3fellowship.com/",
+   "location": "Online & London, UK",
+   "mode": "Hybrid",
+   "entryBar": "High",
+   "timeCommitment": "Part-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-02-07",
+   "startDateApprox": null,
+   "endDate": "2027-03-20",
+   "applicationsClose": "2026-12-20",
+   "recurring": false,
+   "dateAdded": "2026-11-22",
+   "lastModified": "2026-11-26",
    "type": [
     "Fellowship"
    ],

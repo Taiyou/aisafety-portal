@@ -6,8 +6,8 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AISafety.com",
-  "api_generated_at": "2026-12-17T15:43:49.185Z",
-  "fetched_on": "2026-12-17"
+  "api_generated_at": "2026-12-21T03:22:07.214Z",
+  "fetched_on": "2026-12-21"
  },
  "items": [
   {
@@ -587,7 +587,7 @@
    "status": "Active",
    "scale": "Large",
    "url": "https://resolution.org/",
-   "lastModified": "2026-07-02"
+   "lastModified": "2026-12-18"
   },
   {
    "id": "recvev5vXHAstrobr",
@@ -2133,19 +2133,6 @@
    "lastModified": "2026-11-28"
   },
   {
-   "id": "recluJJ5KhWuHhw9v",
-   "name": "Conjecture",
-   "shortName": "Conjecture",
-   "description": "Alignment startup born out of EleutherAI, following a Cognitive Emulation approach to build controllable LLMs and tackle core AI safety challenges.",
-   "category": [
-    "Empirical research"
-   ],
-   "status": "Active",
-   "scale": "Small",
-   "url": "https://www.conjecture.dev/",
-   "lastModified": "2026-09-11"
-  },
-  {
    "id": "rec8dy64bmamVQYVn",
    "name": "Constellation",
    "shortName": "Constellation",
@@ -2973,7 +2960,7 @@
    "status": "Active",
    "scale": "Small",
    "url": "https://guidelight.ai",
-   "lastModified": "2026-11-17"
+   "lastModified": "2026-12-18"
   },
   {
    "id": "rec0cKT6GLer11Sxt",
@@ -3622,14 +3609,14 @@
    "id": "recPHItbeDuorZQef",
    "name": "MIT AI Risk Repository",
    "shortName": "AI Risk Repository",
-   "description": "Comprehensive living database of over 1700 AI risks, categorized by their cause and risk domain.",
+   "description": "Comprehensive living database of 3,400 AI risks, categorized by their cause and risk domain.",
    "category": [
     "Resource"
    ],
    "status": "Active",
    "scale": "Small",
    "url": "https://airisk.mit.edu/risks",
-   "lastModified": "2026-11-19"
+   "lastModified": "2026-12-18"
   },
   {
    "id": "recxQPG2QFAaNHhXL",
@@ -3990,8 +3977,8 @@
    ],
    "status": "Active",
    "scale": "Small",
-   "url": "https://peopleforapause.org/",
-   "lastModified": "2026-11-26"
+   "url": "https://peopleforapause.net/",
+   "lastModified": "2026-12-18"
   },
   {
    "id": "rec8YrMakndWgpIik",
@@ -4216,7 +4203,7 @@
    "status": "Active",
    "scale": "Small",
    "url": "https://secondlookresearch.com/",
-   "lastModified": "2026-12-08"
+   "lastModified": "2026-12-18"
   },
   {
    "id": "rec6bI8chEMXNImj8",
@@ -4876,6 +4863,19 @@
    "scale": "Small",
    "url": "https://www.centeraipolicy.org/",
    "lastModified": "2026-11-23"
+  },
+  {
+   "id": "recluJJ5KhWuHhw9v",
+   "name": "Conjecture",
+   "shortName": "Conjecture",
+   "description": "Alignment startup born out of EleutherAI that followed a Cognitive Emulation approach to building controllable LLMs. Wound down in 2026.",
+   "category": [
+    "Empirical research"
+   ],
+   "status": "Inactive",
+   "scale": "Small",
+   "url": "https://www.conjecture.dev/",
+   "lastModified": "2026-12-18"
   },
   {
    "id": "rec3ZiQz2KoVuf7Of",
