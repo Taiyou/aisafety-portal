@@ -43,7 +43,7 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 - `themes`：3テーマの割り当て（解釈）。`core`＝主題か柱の1つ、`near`＝一部で関わる。`reason` に根拠を書きます。
 - `field_building`：Founding and Field-Building に関わるメンター（秋2026・冬2027）。
 - `data/mats_streams_past.json`：夏2026・秋2026・冬2027のストリーム（公式の各回のページにある47・38・53件）。位置は `position` が `mentors` ならメンターの位置の平均、`estimated` なら付け直した値（`position_reason` に理由）。`tracks_from` が `mentors` のものは、メンターのトラックから補いました。`mentor_themes` は、ストリームの一覧が残っていない冬2026以前のメンターに付けたテーマです。
-- `data/mats_history.csv`：冬2023〜冬2027のメンター（1行が1人の1回分）。`areas` は2026年12月時点の研究領域で、`basis` が `estimated` の行は公式一覧に載っていない人の推定です。`source` は、その回のメンターだった根拠（`directory`＝公式メンター一覧、`mentor-page`＝個別ページなど、URL＝公開記事）。
+- `data/mats_history.csv`：冬2023〜冬2027のメンター（1行が1人の1回分）。`affiliation` と `areas` は2026年12月時点の所属と研究領域で、`basis` が `estimated` の行は公式一覧に載っていない人の推定です。`source` は、その回のメンターだった根拠（`directory`＝公式メンター一覧、`mentor-page`＝個別ページなど、URL＝公開記事）。
 - `mats_summer2027.json`・`mats_history.csv`・`papers.csv` のMATS分を変えたら `python3 scripts/mats_history.py` を実行して `data/mats_history.json` を作り直します。計算方法とそろっていない回はスクリプトの冒頭にあります。
 - 数字を変えたら `python3 -m unittest discover tests` で、ページの文章とデータが合っているか確かめられます。
 

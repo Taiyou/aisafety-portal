@@ -138,13 +138,17 @@
   <section aria-labelledby="h-mentors">
     <h2 id="h-mentors">メンター一覧</h2>
     <p id="diff"></p>
+    <p>年を選ぶと、その年のメンターをまとめて見られます。さらに回でも絞り込めます。年は MATS の回の名前に合わせています（冬2023 は2022年から2023年にかけての回）。所属と研究領域は2026年12月時点の情報で、「推定」と付いた人は公式一覧に載っていないため当時の情報から補いました。テーマは、AI福祉は本人の研究領域、ほかの2つは担当するストリームから付けています。「初参加」は、確認できた名簿の範囲での判定です。</p>
+    <div class="chips terms" id="yearChips" role="group" aria-label="年"></div>
+    <div class="chips terms" id="yearTermChips" role="group" aria-label="回"></div>
+    <p id="periodNote" class="legend"></p>
     <div class="filters">
       <input id="q" type="search" aria-label="メンターを検索" placeholder="名前・所属・研究内容で検索" autocomplete="off">
       <div class="row">
         <label>テーマ <select id="fTheme"><option value="">すべて</option></select></label>
         <label>トラック <select id="fTrack"><option value="">すべて</option></select></label>
         <label>研究領域 <select id="fArea"><option value="">すべて</option></select></label>
-        <label><input type="checkbox" id="fNew"> 新しく載った人だけ</label>
+        <label><input type="checkbox" id="fNew"> 初めて参加した人だけ</label>
       </div>
       <div class="row summary"><span id="count"></span></div>
     </div>

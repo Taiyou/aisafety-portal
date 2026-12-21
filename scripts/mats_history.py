@@ -60,8 +60,8 @@ def rosters():
     with open(DATA / "mats_history.csv", encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
             areas = latest.get(r["slug"]) or [a for a in r["areas"].split("; ") if a]
-            out[r["term"]].append({"slug": r["slug"], "name": r["name"], "track": r["track"], "areas": areas, "basis": r["basis"]})
-    out["S27"] = [{"slug": m["slug"], "name": m["name"], "track": m["track"], "areas": m["areas"], "basis": "official"} for m in now]
+            out[r["term"]].append({"slug": r["slug"], "name": r["name"], "affiliation": r["affiliation"], "track": r["track"], "areas": areas, "basis": r["basis"]})
+    out["S27"] = [{"slug": m["slug"], "name": m["name"], "affiliation": m["affiliation"], "track": m["track"], "areas": m["areas"], "basis": "official"} for m in now]
     return out
 
 
@@ -83,12 +83,13 @@ def terms():
 
 
 def people():
-    """地図の点。1人の研究領域は全部の回で同じなので、位置も1つ。領域を軸に置けない人は x・y がない。"""
+    """地図の点とメンター一覧の中身。1人の研究領域は全部の回で同じなので、位置も1つ。領域を軸に置けない人は x・y がない。"""
     out = {}
     for members in rosters().values():
         for m in members:
             pos = position(m["areas"])
-            out[m["slug"]] = {"name": m["name"], "areas": m["areas"], **({"x": round(pos[0], 3), "y": round(pos[1], 3)} if pos else {})}
+            out[m["slug"]] = {"name": m["name"], "affiliation": m["affiliation"], "track": m["track"], "areas": m["areas"],
+                              **({"estimated": True} if m["basis"] == "estimated" else {}), **({"x": round(pos[0], 3), "y": round(pos[1], 3)} if pos else {})}
     return out
 
 

@@ -11,6 +11,7 @@
     'Alignment Training Methods': 'アライメント訓練', 'Interpretability': '解釈可能性', 'AI Welfare': 'AI福祉', 'Adversarial Robustness and Safeguards': '頑健性・防御',
     'AI Systems Security': 'AIシステムのセキュリティ', 'Policy and Governance': '政策・ガバナンス', 'Technical AI Governance': '技術的ガバナンス', 'Forecasting and Strategy': '予測・戦略',
     'Structural Risk and Societal Dynamics': '構造的リスク・社会', 'Biosecurity': 'バイオセキュリティ', 'Agent Foundations': 'エージェント基礎', 'Theoretical Alignment and Formal Methods': '理論・形式手法' };
+  const areaName = a => AREA[a] || TRACK_ALL[a] || a;
   const BASE = 'https://www.matsprogram.org/';
 
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -31,7 +32,7 @@
       if (points.length) return { code: t.code, label: t.label, points };
       const people = t.roster.map(slug => Object.assign({ slug }, history.people[slug])).filter(m => m.x != null);
       return { code: t.code, label: t.label, missing: t.roster.length - people.length, stated: t.coverage === 'partial' ? t.stated : 0, byMentor: true, points: people.map(m => ({
-        slug: m.slug, name: m.name, tracks: [], mentors: [m], x: m.x, y: m.y, summary: '研究領域：' + m.areas.map(a => AREA[a]).join('・'), isMentor: true,
+        slug: m.slug, name: m.name, tracks: [], mentors: [m], x: m.x, y: m.y, summary: '研究領域：' + m.areas.map(areaName).join('・'), isMentor: true,
         themes: Object.assign(m.areas.includes('AI Welfare') ? { welfare: { level: 'core', reason: '研究領域に AI Welfare を挙げる' } } : {}, past.mentor_themes[m.slug]),
       })) };
     });
@@ -50,7 +51,7 @@
     const carried = streams.filter(s => s.position === 'carried').length;
     $('posnote').textContent = `${carried} ストリームはメンターごとに付けた12月17日の値を引き継ぎ、残る ${streams.length - carried} は募集文を読んで今回付けました。`;
     const added = mentors.filter(m => m.new_since_1217).length;
-    $('diff').textContent = `前回の一覧（${date(meta.previous_snapshot.date)}、${meta.previous_snapshot.mentors}人）から${added}人が増え、${meta.previous_snapshot.removed.map(r => r.name).join('、')}は夏2027の一覧に見当たらなくなりました。`;
+    $('diff').textContent = `夏2027は、前回の一覧（${date(meta.previous_snapshot.date)}、${meta.previous_snapshot.mentors}人）から${added}人が増え、${meta.previous_snapshot.removed.map(r => r.name).join('、')}は見当たらなくなりました。`;
 
     // ---- 地図 ----
     const chips = $('themeChips');
@@ -61,7 +62,7 @@
       b.addEventListener('click', () => { theme = k; chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); });
       chips.appendChild(b);
     });
-    Object.keys(TRACK).forEach(t => option($('fTrack'), t, TRACK[t]));
+    Object.keys(TRACK_ALL).forEach(t => option($('fTrack'), t, TRACK_ALL[t]));
     terms.forEach(t => {
       const b = el('button', null, t.label); b.type = 'button'; b.setAttribute('aria-pressed', String(t === term));
       b.addEventListener('click', () => { term = t; selected = null; $('detail').textContent = '';
@@ -220,29 +221,63 @@
 
     // ---- メンター一覧 ----
     THEMES.forEach(([k, t]) => option($('fTheme'), k, t));
-    const sorted = mentors.slice().sort((a, b) => a.name.localeCompare(b.name));
+    option($('fArea'), 'Founding and Field-Building', TRACK_ALL['Founding and Field-Building']);
+    const roles = new Map(mentors.map(m => [m.slug, m.role]));
+    // 全部の回のメンター。entries は、参加した回と、その回のストリーム（分かるものだけ）
+    const everyone = new Map();
+    history.terms.forEach((t, i) => t.roster.forEach(slug => {
+      if (!everyone.has(slug)) everyone.set(slug, Object.assign({ slug, entries: [] }, history.people[slug]));
+      const points = terms[i].points.filter(p => p.mentors.some(m => m.slug === slug));
+      everyone.get(slug).entries.push({ term: t, points: points.length ? points : [null] });
+    }));
+    const sorted = [...everyone.values()].sort((a, b) => a.name.localeCompare(b.name));
+    const yearOf = t => t.label.slice(1), years = [...new Set(history.terms.map(yearOf))].reverse();
+    let year = years[0], one = '';   // year が空なら全期間、one が空ならその年のすべての回
+    const period = () => history.terms.filter(t => (!year || yearOf(t) === year) && (!one || t.code === one));
+    function chipRow(box, items, current, pick) {
+      box.textContent = '';
+      items.forEach(([k, t]) => { const b = el('button', null, t); b.type = 'button'; b.setAttribute('aria-pressed', String(k === current)); b.addEventListener('click', () => pick(k)); box.appendChild(b); });
+    }
+    function setPeriod() {
+      chipRow($('yearChips'), years.map(y => [y, y + '年']).concat([['', '全期間']]), year, k => { year = k; one = ''; setPeriod(); list(); });
+      const ts = history.terms.filter(t => yearOf(t) === year);
+      $('yearTermChips').hidden = ts.length < 2;
+      chipRow($('yearTermChips'), [['', 'この年のすべて']].concat(ts.map(t => [t.code, t.label])), one, k => { one = k; setPeriod(); list(); });
+      const partial = period().filter(t => t.coverage === 'partial');
+      $('periodNote').textContent = period().map(t => `${t.label} ${t.roster.length}人`).join('、') + '。'
+        + (partial.length ? `${partial.map(t => t.label).join('・')}は、公式の人数（${partial.map(t => t.stated + '人').join('・')}）の一部しか名簿を確認できていません。` : '');
+    }
     function list() {
-      const t = $('fTheme').value, tr = $('fTrack').value, ar = $('fArea').value, nw = $('fNew').checked;
+      const t = $('fTheme').value, tr = $('fTrack').value, ar = $('fArea').value, nw = $('fNew').checked, codes = new Set(period().map(x => x.code));
       const words = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-      const shown = sorted.filter(m => {
-        const s = streamOf.get(m.slug);
-        const hay = [m.name, m.affiliation, m.role, m.areas.join(' '), m.areas.map(a => AREA[a]).join(' '), s ? s.name + ' ' + s.summary : ''].join(' ').toLowerCase();
-        return (!t || (s && s.themes[t])) && (!tr || m.track === tr || (s && s.tracks.includes(tr))) && (!ar || m.areas.includes(ar)) && (!nw || m.new_since_1217) && words.every(w => hay.includes(w));
+      const pool = sorted.map(m => ({ m, seen: m.entries.filter(e => codes.has(e.term.code)) })).filter(x => x.seen.length);
+      const shown = pool.filter(x => {
+        const m = x.m, pts = x.seen.flatMap(e => e.points).filter(Boolean);
+        // AI福祉は本人の研究領域で分かる。ほかの2つは領域に項目がないので、担当するストリームのテーマで見る
+        x.themes = THEMES.filter(([k]) => k === 'welfare' ? m.areas.includes('AI Welfare') : pts.some(p => p.themes[k]));
+        x.fresh = codes.has(m.entries[0].term.code);
+        const hay = [m.name, m.affiliation, roles.get(m.slug) || '', m.areas.join(' '), m.areas.map(areaName).join(' '), ...pts.filter(p => !p.isMentor).map(p => p.name + ' ' + p.summary)].join(' ').toLowerCase();
+        return (!t || x.themes.some(([k]) => k === t)) && (!tr || m.track === tr || pts.some(p => p.tracks.includes(tr))) && (!ar || m.areas.includes(ar)) && (!nw || x.fresh) && words.every(w => hay.includes(w));
       });
-      $('count').textContent = `${shown.length} 人 / 全 ${mentors.length} 人`;
+      $('count').textContent = `${shown.length} 人 / ${one ? period()[0].label : year ? year + '年' : '全期間'}の ${pool.length} 人`;
       const ul = $('mentors'); ul.textContent = '';
       if (!shown.length) { ul.appendChild(el('li', 'empty', '条件に合うメンターがいません。')); return; }
-      shown.forEach(m => {
-        const s = streamOf.get(m.slug), li = el('li', 'item'), h = el('h3');
-        h.appendChild(link(m.name, `${BASE}mentor/${m.slug}`)); li.appendChild(h);
-        const a = el('div', 'meta'); if (m.new_since_1217) a.appendChild(el('span', 'badge', '新しく掲載')); a.append(`${m.affiliation}（${m.role}）`); li.appendChild(a);
-        li.appendChild(el('div', 'meta', `${TRACK[m.track]}｜${m.areas.map(x => AREA[x]).join('・')}`));
-        const p = el('p', 'why');
-        if (s) { themeOf(s).forEach(([k, n]) => { const q = el('span', 'key k-' + k); q.title = n; p.appendChild(q); }); p.append(s.summary); }
-        else p.textContent = '担当するストリームは公式ページで確認できませんでした。';
-        li.appendChild(p); ul.appendChild(li);
+      shown.forEach(x => {
+        const m = x.m, li = el('li', 'item'), h = el('h3');
+        h.append(m.slug.startsWith('old:') ? m.name : link(m.name, `${BASE}mentor/${m.slug}`)); li.appendChild(h);
+        const a = el('div', 'meta'); if (x.fresh) a.appendChild(el('span', 'badge', '初参加')); if (m.estimated) a.appendChild(el('span', 'badge', '推定'));
+        a.append(m.affiliation + (roles.get(m.slug) ? `（${roles.get(m.slug)}）` : '')); li.appendChild(a);
+        li.appendChild(el('div', 'meta', [TRACK_ALL[m.track], m.areas.map(areaName).join('・')].filter(Boolean).join('｜')));
+        li.appendChild(el('div', 'meta', '参加を確認できた回：' + m.entries.map(e => e.term.label).join('、')));
+        if (x.themes.length) { const q = el('div', 'meta'); x.themes.forEach(([k, n]) => q.append(el('span', 'key k-' + k), n + '　')); li.appendChild(q); }
+        // 新しい回から順に、その回のストリーム
+        x.seen.slice().reverse().forEach(e => e.points.filter(p => p && !p.isMentor).forEach(p => {
+          const w = el('p', 'why'); if (codes.size > 1) w.append(e.term.label + '：'); w.append(link(p.name, `${BASE}stream/${p.slug}`), `　${p.summary}`); li.appendChild(w);
+        }));
+        ul.appendChild(li);
       });
     }
+    setPeriod();
     ['fTheme', 'fTrack', 'fArea', 'fNew'].forEach(id => $(id).addEventListener('change', list));
     let timer; $('q').addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(list, 120); });
     list(); draw();

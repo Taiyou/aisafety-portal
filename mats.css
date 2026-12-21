@@ -2,7 +2,7 @@
 :root { --t-welfare: #257de0; --t-values: #f47230; --t-multiagent: #00b894; --dot: #b4b4b0; }
 @media (prefers-color-scheme: dark) { :root { --t-welfare: #338ced; --t-values: #e76624; --t-multiagent: #00a888; --dot: #5c5f66; } }
 main h3 { font-size: 15px; margin: 20px 0 6px; }
-main section > p a, .findings a, .note-box a, td a, .item .meta a, .detail a { color: var(--accent); }
+main section > p a, .findings a, .note-box a, td a, .item .meta a, .item .why a, .detail a { color: var(--accent); }
 main section > p, .findings { max-width: 46em; }
 .findings { padding-left: 1.2em; margin: 0; }
 .findings li { margin-bottom: 6px; }
@@ -85,3 +85,5 @@ summary { cursor: pointer; }
 .centerPath { stroke: var(--fg); stroke-width: 1.5; }
 .center { stroke: var(--fg); stroke-width: 2; }
 .mapbox .centerName { font-weight: 600; paint-order: stroke; stroke: var(--card); stroke-width: 3px; }
+#yearTermChips[hidden] { display: none; }
+#mentors .key { margin-right: 4px; }
