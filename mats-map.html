@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ストリームの位置｜MATSの分析</title>
+<meta name="description" content="MATS の各回のストリームを、研究テーマの2軸の地図に置いたページ。AI福祉・幸福、価値バイアス・多元性、マルチエージェントのストリームを強調できる。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="mats.css">
+</head>
+<body>
+<header id="top">
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>MATSの分析：ストリームの位置</h1>
+  <nav class="matsNav" aria-label="MATSの分析のページ">
+    <a href="mats.html">概要</a>
+    <a href="mats-map.html" aria-current="page">ストリームの位置</a>
+    <a href="mats-trend.html">話題の重心の動き</a>
+    <a href="mats-themes.html">テーマと研究領域</a>
+    <a href="mats-mentors.html">メンター一覧</a>
+  </nav>
+  <p class="lead" id="asof"></p>
+</header>
+
+<main>
+  <section aria-labelledby="h-map">
+    <h2 id="h-map">ストリームの位置（回ごと）</h2>
+    <p>回を選ぶと、その回の地図に切り替わります。点の1つが1ストリームです。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団を扱います。塗りつぶしはそのテーマが主題か柱の1つ、輪郭だけの点は一部で関わるものです。点を選ぶと内容が出ます。</p>
+    <div class="chips terms" id="termChips" role="group" aria-label="回"></div>
+    <p id="termNote" class="legend" aria-live="polite"></p>
+    <div class="row mapctl">
+      <div class="chips" id="themeChips" role="group" aria-label="強調するテーマ"></div>
+      <label>トラック <select id="mapTrack"><option value="">すべて</option></select></label>
+    </div>
+    <figure class="mapbox">
+      <div id="map"></div>
+      <div id="tip" class="tip" hidden></div>
+    </figure>
+    <div id="detail" class="detail" aria-live="polite"></div>
+    <p class="note-box">位置は解釈で、MATS が公表しているものではありません。夏2027は、<span id="posnote"></span>夏2026〜冬2027の3回は、各ストリームのメンターの位置を平均したものです（募集文と合わない一部だけ付け直しました）。この3回のテーマは短い紹介文を中心に付けたので、夏2027より見落としが多い可能性があります。点が重なるところは、読めるように少しずらしています。</p>
+  </section>
+</main>
+
+<footer>
+  <p><strong>出どころ</strong>：ストリーム、メンターの所属・研究領域、日程は matsprogram.org の公開ページによります。古い回の名簿の一部は、MATS の公開記事で補いました。取得には保存版を含むため、直近の変更が反映されていないことがあります。内容の説明は要約、テーマの割り当てと地図の位置はこのサイトの解釈です。応募の前に必ず公式ページで確かめてください。</p>
+  <p>このページは自動では更新されません。データは <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_summer2027.json">data/mats_summer2027.json</a> と <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_history.csv">data/mats_history.csv</a>（過去の回の名簿と出典）にあります。</p>
+</footer>
+<script src="mats.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "note": "公式のメンターページはあるが、参加した回を公式ページで確かめられていない人。term は情報提供による。人数や重心の計算には入れない。確かめられたら data/mats_history.csv に移す。",
+    "checked_on": "2026-12-21"
+  },
+  "mentors": [
+    {
+      "slug": "tanaka",
+      "term": "W27",
+      "name": "Hidenori Tanaka",
+      "name_ja": "田中",
+      "affiliation": "Harvard University",
+      "role": "Group Leader, Science of AI for Alignment group, CBS-NTT \"Physics of Intelligence\" Program",
+      "note": "物理学・神経科学・心理学の考え方を使い、アライメントと安全性のためにAIモデルを研究。最近は言語モデルの創発的な能力、マルチモーダル、文脈内学習の仕組みなど",
+      "source": "https://www.matsprogram.org/mentor/tanaka"
+    }
+  ]
+}

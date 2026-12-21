@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>テーマと研究領域｜MATSの分析</title>
+<meta name="description" content="MATS 夏2027のストリームを、AI福祉・幸福、価値バイアス・多元性、マルチエージェントのテーマ別に並べ、メンターの研究領域と論文での比重を示すページ。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="mats.css">
+</head>
+<body>
+<header id="top">
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>MATSの分析：テーマと研究領域</h1>
+  <nav class="matsNav" aria-label="MATSの分析のページ">
+    <a href="mats.html">概要</a>
+    <a href="mats-map.html">ストリームの位置</a>
+    <a href="mats-trend.html">話題の重心の動き</a>
+    <a href="mats-themes.html" aria-current="page">テーマと研究領域</a>
+    <a href="mats-mentors.html">メンター一覧</a>
+  </nav>
+  <p class="lead" id="asof"></p>
+  <p class="onpage" id="toc">このページの内容：<a href="#theme-welfare">AI福祉・幸福</a>　<a href="#theme-values">価値バイアス・多元性</a>　<a href="#theme-multiagent">マルチエージェント</a>　<a href="#theme-tracks">テーマとトラックの対応</a>　<a href="#h-areas">メンターの研究領域</a>　<a href="#h-papers">研究での比重</a></p>
+</header>
+
+<main>
+  <section aria-labelledby="h-themes">
+    <h2 id="h-themes">テーマ別のストリーム</h2>
+    <div id="themes"></div>
+    <h3 id="theme-tracks">テーマとトラックの対応</h3>
+    <p>MATS への応募は、トラックごとに求められる準備が違います。数は、テーマが主題か柱の1つであるストリームと、一部で関わるストリーム（＋の後ろ）です。2つのトラックにまたがるものは両方で数えています。</p>
+    <div class="scroll"><table id="matrix"></table></div>
+  </section>
+
+  <section aria-labelledby="h-areas">
+    <h2 id="h-areas">メンターの研究領域</h2>
+    <p>MATS の各メンターのページにある研究領域を数えたものです（1人が複数を挙げます）。この分類には「マルチエージェント」と「価値」にあたる項目がないため、公式サイトの絞り込みだけでは上のストリームを見つけられません。</p>
+    <div id="areas" class="bars"></div>
+  </section>
+
+  <section aria-labelledby="h-papers">
+    <h2 id="h-papers">MATS から出た研究での比重</h2>
+    <p>これまでの受講者の研究を、arXiv とトップ会議の AI safety 論文と比べた割合です（2024〜26年）。マルチエージェントは MATS のほうがやや多く、価値・多元性は会議のほうがずっと多いという差があります。</p>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">テーマ</th><th scope="col" class="n">MATS</th><th scope="col" class="n">arXiv</th><th scope="col" class="n">トップ会議</th><th scope="col">MATSの論文</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">マルチエージェント</th><td class="n">5.5%</td><td class="n">2.2%</td><td class="n">2.1%</td><td><a href="explorer.html?collection=mats&amp;tags=MULTIAGENT">一覧を見る</a></td></tr>
+        <tr><th scope="row">価値・多元性</th><td class="n">1.8%</td><td class="n">5.7%</td><td class="n">9.7%</td><td><a href="explorer.html?collection=mats&amp;tags=PLURAL">一覧を見る</a></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note-box">MATS 公式の研究リスト218件と、条件に合う論文から無作為に選んだ arXiv・会議の各300件を、題名だけから言語モデルで分類した推定です（2026年12月17日集計、対象外を除いた割合）。AI福祉は件数が少なく、比較の項目に入れていません。MATS の研究リストで福祉に分類したのは<a href="explorer.html?collection=mats&amp;mcat=WELF">1件</a>です。</p>
+  </section>
+</main>
+<a class="toTop" href="#top">↑ 上へ</a>
+
+<footer>
+  <p><strong>出どころ</strong>：ストリーム、メンターの所属・研究領域、日程は matsprogram.org の公開ページによります。古い回の名簿の一部は、MATS の公開記事で補いました。取得には保存版を含むため、直近の変更が反映されていないことがあります。内容の説明は要約、テーマの割り当てと地図の位置はこのサイトの解釈です。応募の前に必ず公式ページで確かめてください。</p>
+  <p>このページは自動では更新されません。データは <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_summer2027.json">data/mats_summer2027.json</a> と <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_history.csv">data/mats_history.csv</a>（過去の回の名簿と出典）にあります。</p>
+</footer>
+<script src="mats.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>

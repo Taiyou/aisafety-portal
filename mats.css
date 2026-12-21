@@ -1,4 +1,4 @@
-/* MATSの分析ページ（mats.html）。style.css・portal.css の変数を使う。 */
+/* MATSの分析ページ（mats.html、mats-*.html）。style.css・portal.css の変数を使う。 */
 :root { --t-welfare: #257de0; --t-values: #f47230; --t-multiagent: #00b894; --dot: #b4b4b0; }
 @media (prefers-color-scheme: dark) { :root { --t-welfare: #338ced; --t-values: #e76624; --t-multiagent: #00a888; --dot: #5c5f66; } }
 main h3 { font-size: 15px; margin: 20px 0 6px; }
@@ -88,13 +88,12 @@ summary { cursor: pointer; }
 #periodNote:empty { display: none; }
 .termGroup > summary { font-size: 15px; font-weight: 600; padding: 8px 0; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
 #mentors .key { margin-right: 4px; }
-/* 目次 */
-.toc { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 4px 28px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; margin: 14px 0 0; font-size: 14px; }
-.toc p { margin: 0; font-weight: 600; }
-.toc > p { grid-column: 1 / -1; }
-.toc ul { list-style: none; margin: 0; padding: 0; }
-.toc ul ul { padding-left: 1em; font-size: 13px; }
-.toc a { display: inline-block; padding: 3px 0; color: var(--accent); text-decoration: none; }
-.toc a:hover, .toc a:focus-visible { text-decoration: underline; }
-h2[id], h3[id], .toc { scroll-margin-top: 12px; }
+/* ページの切り替えと、ページ内の目次 */
+.matsNav { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+.matsNav a { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--accent); font-size: 14px; text-decoration: none; }
+.matsNav a:hover, .matsNav a:focus-visible { border-color: var(--accent); }
+.matsNav a[aria-current] { background: var(--chip-on); border-color: var(--chip-on); color: #fff; font-weight: 600; }
+.onpage { margin: 0; font-size: 13.5px; }
+.onpage a { display: inline-block; padding: 3px 0; color: var(--accent); }
+h2[id], h3[id] { scroll-margin-top: 12px; }
 .toTop { position: fixed; right: 16px; bottom: 16px; z-index: 3; background: var(--card); color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 13px; text-decoration: none; }
