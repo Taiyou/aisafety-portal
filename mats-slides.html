@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スライド｜MATSの分析</title>
+<meta name="description" content="MATSの分析を16枚にまとめたスライド。夏2027のメンター、AI福祉・価値バイアス・マルチエージェントの位置、冬2023からの話題の重心の動き。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="mats.css">
+<link rel="stylesheet" href="mats-slides.css">
+</head>
+<body>
+<header id="top">
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>MATSの分析：スライド</h1>
+  <nav class="matsNav" aria-label="MATSの分析のページ">
+    <a href="mats.html">概要</a>
+    <a href="mats-map.html">ストリームの位置</a>
+    <a href="mats-trend.html">話題の重心の動き</a>
+    <a href="mats-themes.html">テーマと研究領域</a>
+    <a href="mats-mentors.html">メンター一覧</a>
+    <a href="mats-slides.html" aria-current="page">スライド</a>
+  </nav>
+  <p class="lead">MATSの分析を16枚にまとめました。2026年12月21日時点のデータです。</p>
+</header>
+
+<main>
+  <section id="viewer" aria-label="スライド">
+    <div class="deckBar" id="deckBar" hidden>
+      <button type="button" id="prev">← 前へ</button>
+      <span id="pos" aria-live="polite"></span>
+      <button type="button" id="next">次へ →</button>
+      <label>移動 <select id="jump"><option value="1">1. MATSの分析</option><option value="2">2. 目次</option><option value="3">3. 公開情報を2軸の地図に置き、位置と動きを読む</option><option value="4">4. 夏2027のメンターは102人、半数が実証トラック</option><option value="5">5. マルチエージェントは上側、AI福祉は中央から下に位置する</option><option value="6">6. 夏2027でマルチエージェントが2から8へ増えた</option><option value="7">7. マルチエージェントは理論、実験、社会制度の3方向から入れる</option><option value="8">8. AI福祉は3つから選べ、価値バイアスはFOCALが最も近い</option><option value="9">9. 話題の重心は、社会・ガバナンスの側へ動いてきた</option><option value="10">10. 重心を動かしたのは、新しい分野のメンターの増加</option><option value="11">11. 論文でも、内部・理論が減り、ガバナンス・社会が増えた</option><option value="12">12. MATSの研究は、価値・多元性が分野全体より少ない</option><option value="13">13. 場づくりの専用枠は、夏2027にはまだ見当たらない</option><option value="14">14. 読むときの注意は4つ</option><option value="15">15. まとめ</option><option value="16">16. 出典</option></select></label>
+      <button type="button" id="zoom" aria-pressed="false">大きく表示</button>
+      <button type="button" id="full">全画面</button>
+    </div>
+    <ol class="deck" id="deck">
+<li class="frame" id="slide-1" role="group" aria-roledescription="スライド" aria-label="1 / 16">
+<div class="slide">
+<p class="s-kick">AIアラインメント研究会</p>
+<h3 class="s-ctitle">MATSの分析</h3>
+<p class="s-csub">夏2027のメンターと、冬2023からの話題の動き</p>
+<p class="s-cdate">2026年12月21日時点のデータ</p>
+</div>
+</li>
+<li class="frame" id="slide-2" role="group" aria-roledescription="スライド" aria-label="2 / 16">
+<div class="slide">
+<p class="s-kick">導入</p>
+<p class="s-pg">02 / 16</p>
+<h3 class="s-ttl">目次</h3>
+<p class="s-lead">MATSは、受講者がメンターのもとでAI safetyの研究をする研究フェローシップ。</p>
+<div class="s-tw" style="top:290px"><table style="font-size:32px;line-height:1.9"><tr><td class="blank" style="width:6%"></td><th style="width:28%">内容</th><th style="width:50%">問い</th><th style="width:16%">枚数</th></tr><tr><td><b>1</b></td><td><b>夏2027の全体</b></td><td>いま、誰がどんな研究を募集しているか</td><td>4〜5枚目</td></tr><tr><td><b>2</b></td><td><b>3つのテーマの位置</b></td><td>AI福祉、価値バイアス、マルチエージェントはどこにあるか</td><td>6〜8枚目</td></tr><tr><td><b>3</b></td><td><b>話題の重心の動き</b></td><td>冬2023から、話題はどちらへ動いてきたか</td><td>9〜11枚目</td></tr><tr><td><b>4</b></td><td><b>論文での比重</b></td><td>MATSの研究は、分野全体と比べて何が多いか</td><td>12枚目</td></tr><tr><td><b>5</b></td><td><b>コミュニティビルダー</b></td><td>場づくりをする人のメンターはいるか</td><td>13枚目</td></tr><tr><td><b>6</b></td><td><b>読み方とまとめ</b></td><td>どこまで言えて、次に何をするか</td><td>14〜16枚目</td></tr></table></div>
+</div>
+</li>
+<li class="frame" id="slide-3" role="group" aria-roledescription="スライド" aria-label="3 / 16">
+<div class="slide">
+<p class="s-kick">導入</p>
+<p class="s-pg">03 / 16</p>
+<h3 class="s-ttl">公開情報を2軸の地図に置き、位置と動きを読む</h3>
+<p class="s-lead">左から右へ、材料、見方、わかったことの順に進む。</p>
+<div class="s-box" style="left:128px;top:290px;width:504px;height:530px"><p>材料</p><h4>公開情報を集める</h4><p style="position:absolute;left:28px;top:136px;width:448px;border-top:1px solid #B9B9B5;padding-top:14px">夏2027の募集ページ<br>69ストリーム・102人</p><p style="position:absolute;left:28px;top:262px;width:448px;border-top:1px solid #B9B9B5;padding-top:14px">過去10回のメンター名簿<br>冬2023〜冬2027</p><p style="position:absolute;left:28px;top:388px;width:448px;border-top:1px solid #B9B9B5;padding-top:14px">受講者の研究論文<br>2023〜2026年</p></div>
+<svg style="position:absolute;left:644px;top:543px" width="52" height="24" viewBox="0 0 52 24" aria-hidden="true"><path d="M0 12H38" stroke="#171717" stroke-width="4"/><path d="M34 2L52 12L34 22Z" fill="#171717"/></svg>
+<div class="s-box" style="left:708px;top:290px;width:504px;height:530px"><p>見方</p><h4>同じ2軸に置く</h4><p style="position:absolute;left:28px;top:136px;width:448px;border-top:1px solid #B9B9B5;padding-top:14px">横軸：モデルの内部・理論<br>↔ 社会・ガバナンス</p><p style="position:absolute;left:28px;top:262px;width:448px;border-top:1px solid #B9B9B5;padding-top:14px">縦軸：単一のモデル<br>↔ 複数のエージェント・集団</p><p style="position:absolute;left:28px;top:388px;width:448px;border-top:1px solid #B9B9B5;padding-top:14px">3つのテーマで印を付ける</p></div>
+<svg style="position:absolute;left:1224px;top:543px" width="52" height="24" viewBox="0 0 52 24" aria-hidden="true"><path d="M0 12H38" stroke="#171717" stroke-width="4"/><path d="M34 2L52 12L34 22Z" fill="#171717"/></svg>
+<div class="s-dark" style="left:1288px;top:290px;width:504px;height:530px"><p>わかったこと</p><h4>位置と動きが見える</h4><p style="position:absolute;left:28px;top:136px;width:448px;border-top:1px solid #777777;padding-top:14px">マルチエージェントは8ストリームで<br>3テーマの中で最多</p><p style="position:absolute;left:28px;top:262px;width:448px;border-top:1px solid #777777;padding-top:14px">話題の重心は<br>社会・ガバナンス側へ動いた</p><p style="position:absolute;left:28px;top:388px;width:448px;border-top:1px solid #777777;padding-top:14px">コミュニティビルダーの専用枠は<br>夏2027に見当たらない</p></div>
+<p style="position:absolute;left:128px;top:856px;width:1664px;font-size:28px;font-weight:700">2軸の位置とテーマの割り当ては、この分析での解釈。MATSが公表しているものではない。</p>
+</div>
+</li>
+<li class="frame" id="slide-4" role="group" aria-roledescription="スライド" aria-label="4 / 16">
+<div class="slide">
+<p class="s-kick">1　夏2027の全体</p>
+<p class="s-pg">04 / 16</p>
+<h3 class="s-ttl">夏2027のメンターは102人、半数が実証トラック</h3>
+<p class="s-lead">公式ページには「今後1か月でストリームを追加」とあり、数は増える見込み。</p>
+<p class="s-lb" style="left:128px;top:284px;width:900px;font-weight:700">トラック別のメンター数（人）</p>
+<p class="s-lb" style="left:128px;top:348px;width:260px;text-align:right;color:#171717;">実証</p>
+<div class="s-bar" style="left:408px;top:336px;width:572px;height:56px;background:#171717"></div>
+<p class="s-lb" style="left:994px;top:348px;width:37px;text-align:left;color:#171717;font-weight:700;">52</p>
+<p class="s-lb" style="left:128px;top:440px;width:260px;text-align:right;color:#171717;">理論</p>
+<div class="s-bar" style="left:408px;top:428px;width:165px;height:56px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:587px;top:440px;width:37px;text-align:left;color:#171717;font-weight:700;">15</p>
+<p class="s-lb" style="left:128px;top:532px;width:260px;text-align:right;color:#171717;">政策・ガバナンス</p>
+<div class="s-bar" style="left:408px;top:520px;width:121px;height:56px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:543px;top:532px;width:37px;text-align:left;color:#171717;font-weight:700;">11</p>
+<p class="s-lb" style="left:128px;top:624px;width:260px;text-align:right;color:#171717;">戦略・予測</p>
+<div class="s-bar" style="left:408px;top:612px;width:99px;height:56px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:521px;top:624px;width:22px;text-align:left;color:#171717;font-weight:700;">9</p>
+<p class="s-lb" style="left:128px;top:716px;width:260px;text-align:right;color:#171717;">バイオセキュリティ</p>
+<div class="s-bar" style="left:408px;top:704px;width:88px;height:56px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:510px;top:716px;width:22px;text-align:left;color:#171717;font-weight:700;">8</p>
+<p class="s-lb" style="left:128px;top:808px;width:260px;text-align:right;color:#171717;">システムセキュリティ</p>
+<div class="s-bar" style="left:408px;top:796px;width:77px;height:56px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:499px;top:808px;width:22px;text-align:left;color:#171717;font-weight:700;">7</p>
+<div class="s-side" style="left:1200px;top:284px;width:592px"><div class="s-note"><p style="font-size:72px;font-weight:700;line-height:1.1">69</p><p>ストリーム（募集の単位）</p></div><div class="s-note"><p style="font-size:72px;font-weight:700;line-height:1.1">102</p><p>メンター（人）</p></div><div class="s-note" style="border-top-color:#171717"><h4>応募締切</h4><p>2027年1月10日（AoE）<br>日本時間では1月11日 20:59</p></div>
+<div class="s-note" style="border-top-color:#171717"><h4>会期と場所</h4><p>2027年6月1日〜8月20日<br>バークレーとロンドン</p></div>
+</div>
+<p class="s-src">出典：matsprogram.org（2026年12月21日取得）</p>
+</div>
+</li>
+<li class="frame" id="slide-5" role="group" aria-roledescription="スライド" aria-label="5 / 16">
+<div class="slide">
+<p class="s-kick">1　夏2027の全体</p>
+<p class="s-pg">05 / 16</p>
+<h3 class="s-ttl">マルチエージェントは上側、AI福祉は中央から下に位置する</h3>
+<p class="s-lead">点の1つが1ストリーム。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団を扱う。</p>
+<svg style="position:absolute;left:128px;top:300px" width="1210" height="610" viewBox="0 0 1210 610" role="img" aria-label="夏2027の69ストリームを2軸に置いた散布図。マルチエージェントの8つは上側、AI福祉の3つは中央から下側にある"><rect x="1" y="1" width="1208" height="608" fill="none" stroke="#D5D5D1" stroke-width="2"/><path d="M605.0 0V610M0 305.0H1210" stroke="#D5D5D1" stroke-width="2"/><circle cx="182" cy="488" r="7" fill="#B9B9B5"/><circle cx="847" cy="244" r="7" fill="#B9B9B5"/><circle cx="302" cy="427" r="7" fill="#B9B9B5"/><circle cx="847" cy="274" r="7" fill="#B9B9B5"/><circle cx="825" cy="100" r="7" fill="#B9B9B5"/><circle cx="544" cy="366" r="7" fill="#B9B9B5"/><circle cx="908" cy="244" r="7" fill="#B9B9B5"/><circle cx="968" cy="183" r="7" fill="#B9B9B5"/><circle cx="666" cy="336" r="7" fill="#B9B9B5"/><circle cx="1028" cy="214" r="7" fill="#B9B9B5"/><circle cx="302" cy="396" r="7" fill="#B9B9B5"/><circle cx="1089" cy="183" r="7" fill="#B9B9B5"/><circle cx="726" cy="274" r="7" fill="#B9B9B5"/><circle cx="726" cy="244" r="7" fill="#B9B9B5"/><circle cx="363" cy="396" r="7" fill="#B9B9B5"/><circle cx="182" cy="336" r="7" fill="#B9B9B5"/><circle cx="387" cy="396" r="7" fill="#B9B9B5"/><circle cx="363" cy="274" r="7" fill="#B9B9B5"/><circle cx="242" cy="458" r="7" fill="#B9B9B5"/><circle cx="605" cy="244" r="7" fill="#B9B9B5"/><circle cx="363" cy="366" r="7" fill="#B9B9B5"/><circle cx="484" cy="427" r="7" fill="#B9B9B5"/><circle cx="424" cy="244" r="7" fill="#B9B9B5"/><circle cx="1089" cy="122" r="7" fill="#B9B9B5"/><circle cx="499" cy="437" r="7" fill="#B9B9B5"/><circle cx="196" cy="498" r="7" fill="#B9B9B5"/><circle cx="60" cy="549" r="7" fill="#B9B9B5"/><circle cx="76" cy="559" r="7" fill="#B9B9B5"/><circle cx="741" cy="284" r="7" fill="#B9B9B5"/><circle cx="786" cy="244" r="7" fill="#B9B9B5"/><circle cx="424" cy="427" r="7" fill="#B9B9B5"/><circle cx="46" cy="559" r="7" fill="#B9B9B5"/><circle cx="206" cy="366" r="7" fill="#B9B9B5"/><circle cx="242" cy="488" r="7" fill="#B9B9B5"/><circle cx="424" cy="396" r="7" fill="#B9B9B5"/><circle cx="438" cy="406" r="7" fill="#B9B9B5"/><circle cx="257" cy="498" r="7" fill="#B9B9B5"/><circle cx="680" cy="346" r="7" fill="#B9B9B5"/><circle cx="242" cy="427" r="7" fill="#B9B9B5"/><circle cx="424" cy="366" r="7" fill="#B9B9B5"/><circle cx="408" cy="406" r="7" fill="#B9B9B5"/><circle cx="581" cy="287" r="7" fill="#B9B9B5"/><circle cx="499" cy="376" r="7" fill="#B9B9B5"/><circle cx="1089" cy="92" r="7" fill="#B9B9B5"/><circle cx="1150" cy="92" r="7" fill="#B9B9B5"/><circle cx="968" cy="244" r="7" fill="#B9B9B5"/><circle cx="318" cy="437" r="7" fill="#B9B9B5"/><circle cx="908" cy="183" r="7" fill="#B9B9B5"/><circle cx="121" cy="458" r="7" fill="#B9B9B5"/><circle cx="666" cy="244" r="7" fill="#B9B9B5"/><circle cx="318" cy="406" r="7" fill="#B9B9B5"/><circle cx="1028" cy="183" r="7" fill="#B9B9B5"/><circle cx="666" cy="274" r="7" fill="#B9B9B5"/><circle cx="302" cy="488" r="10" fill="#FDFDFC" stroke="#C4500F" stroke-width="4"/><circle cx="944" cy="61" r="10" fill="#FDFDFC" stroke="#C4500F" stroke-width="4"/><circle cx="424" cy="336" r="10" fill="#FDFDFC" stroke="#00856A" stroke-width="4"/><circle cx="363" cy="152" r="12" fill="#00856A"/><circle cx="544" cy="61" r="12" fill="#00856A"/><circle cx="786" cy="366" r="12" fill="#1F6FD0"/><circle cx="605" cy="427" r="12" fill="#1F6FD0"/><circle cx="363" cy="518" r="12" fill="#1F6FD0"/><circle cx="424" cy="92" r="12" fill="#00856A"/><circle cx="847" cy="92" r="12" fill="#00856A"/><circle cx="424" cy="152" r="12" fill="#00856A"/><circle cx="484" cy="366" r="10" fill="#FDFDFC" stroke="#C4500F" stroke-width="4"/><circle cx="726" cy="92" r="10" fill="#FDFDFC" stroke="#00856A" stroke-width="4"/><circle cx="560" cy="71" r="12" fill="#00856A"/><circle cx="302" cy="183" r="12" fill="#00856A"/><circle cx="484" cy="31" r="12" fill="#00856A" stroke="#C4500F" stroke-width="6"/></svg>
+<p class="s-lb" style="left:632px;top:314px;width:80px;text-align:left;color:#00856A;font-weight:700;">FOCAL</p>
+<p class="s-lb" style="left:456px;top:345px;width:196px;text-align:right;color:#00856A;font-weight:700;">Lewis Hammond</p>
+<p class="s-lb" style="left:708px;top:355px;width:153px;text-align:left;color:#00856A;font-weight:700;">AI Village</p>
+<p class="s-lb" style="left:436px;top:376px;width:95px;text-align:right;color:#00856A;font-weight:700;">Allelo</p>
+<p class="s-lb" style="left:304px;top:436px;width:168px;text-align:right;color:#00856A;font-weight:700;">Richard Ngo</p>
+<p class="s-lb" style="left:572px;top:436px;width:226px;text-align:left;color:#00856A;font-weight:700;">Orazio Angelini</p>
+<p class="s-lb" style="left:200px;top:467px;width:211px;text-align:right;color:#00856A;font-weight:700;">Benjamin Arnav</p>
+<p class="s-lb" style="left:995px;top:376px;width:211px;text-align:left;color:#00856A;font-weight:700;">Oliver Sourbut</p>
+<p class="s-lb" style="left:934px;top:650px;width:211px;text-align:left;color:#1F6FD0;font-weight:700;">Sebo &amp; Beasley</p>
+<p class="s-lb" style="left:753px;top:711px;width:211px;text-align:left;color:#1F6FD0;font-weight:700;">Patrick Butlin</p>
+<p class="s-lb" style="left:511px;top:802px;width:176px;text-align:left;color:#1F6FD0;font-weight:700;">Eleos（実証）</p>
+<p class="s-lb" style="left:136px;top:918px;width:262px;text-align:left;color:#5E5E5E;">← モデルの内部・理論</p>
+<p class="s-lb" style="left:1092px;top:918px;width:238px;text-align:right;color:#5E5E5E;">社会・ガバナンス →</p>
+<p class="s-lb" style="left:140px;top:308px;width:334px;text-align:left;color:#5E5E5E;">↑ 複数のエージェント・集団</p>
+<p class="s-lb" style="left:1136px;top:870px;width:190px;text-align:right;color:#5E5E5E;">↓ 単一のモデル</p>
+<div class="s-side" style="left:1396px;top:300px;width:396px"><div class="s-note" style="border-top-color:#00856A"><h4>マルチエージェント：8</h4><p>上側に集まり、左右の幅が広い</p></div>
+<div class="s-note" style="border-top-color:#1F6FD0"><h4>AI福祉・幸福：3</h4><p>中央から下。実証から哲学・制度まで</p></div>
+<div class="s-note" style="border-top-color:#C4500F"><h4>価値バイアス：1</h4><p>FOCALのみ。マルチエージェントにも数える</p></div>
+<p style="font-size:24px;line-height:1.55;color:#5E5E5E">塗りつぶしは主題か柱の1つ。輪郭だけの点（緑・橙）は一部で関わる。灰色はその他。</p></div>
+<p class="s-src">位置は解釈。重なる点は少しずらした。出典：matsprogram.org（2026年12月21日取得）</p>
+</div>
+</li>
+<li class="frame" id="slide-6" role="group" aria-roledescription="スライド" aria-label="6 / 16">
+<div class="slide">
+<p class="s-kick">2　3つのテーマの位置</p>
+<p class="s-pg">06 / 16</p>
+<h3 class="s-ttl">夏2027でマルチエージェントが2から8へ増えた</h3>
+<p class="s-lead">そのテーマを主題か柱の1つにするストリームの数。直近4回を比べる。</p>
+<div class="s-note" style="position:absolute;left:128px;top:290px;width:520px;border-top-color:#00856A"><h4>マルチエージェント</h4></div>
+<div class="s-bar" style="left:128px;top:628px;width:96px;height:72px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:128px;top:588px;width:96px;text-align:center;color:#171717;font-size:28px;">2</p>
+<p class="s-lb" style="left:116px;top:710px;width:120px;text-align:center;color:#5E5E5E;">夏2026</p>
+<p class="s-lb" style="left:258px;top:660px;width:96px;text-align:center;color:#171717;font-size:28px;">0</p>
+<p class="s-lb" style="left:246px;top:710px;width:120px;text-align:center;color:#5E5E5E;">秋2026</p>
+<div class="s-bar" style="left:388px;top:628px;width:96px;height:72px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:388px;top:588px;width:96px;text-align:center;color:#171717;font-size:28px;">2</p>
+<p class="s-lb" style="left:376px;top:710px;width:120px;text-align:center;color:#5E5E5E;">冬2027</p>
+<div class="s-bar" style="left:518px;top:412px;width:96px;height:288px;background:#00856A"></div>
+<p class="s-lb" style="left:518px;top:372px;width:96px;text-align:center;color:#171717;font-weight:700;font-size:28px;">8</p>
+<p class="s-lb" style="left:506px;top:710px;width:120px;text-align:center;color:#171717;font-weight:700;">夏2027</p>
+<hr style="position:absolute;left:128px;top:700px;width:486px;border-top:2px solid #171717">
+<p style="position:absolute;left:128px;top:764px;width:500px;font-size:26px;line-height:1.55">8つのうち5つは、夏2027で初めて名前が載った人のストリーム</p>
+<div class="s-note" style="position:absolute;left:700px;top:290px;width:520px;border-top-color:#1F6FD0"><h4>AI福祉・幸福</h4></div>
+<div class="s-bar" style="left:700px;top:664px;width:96px;height:36px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:700px;top:624px;width:96px;text-align:center;color:#171717;font-size:28px;">1</p>
+<p class="s-lb" style="left:688px;top:710px;width:120px;text-align:center;color:#5E5E5E;">夏2026</p>
+<div class="s-bar" style="left:830px;top:628px;width:96px;height:72px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:830px;top:588px;width:96px;text-align:center;color:#171717;font-size:28px;">2</p>
+<p class="s-lb" style="left:818px;top:710px;width:120px;text-align:center;color:#5E5E5E;">秋2026</p>
+<div class="s-bar" style="left:960px;top:664px;width:96px;height:36px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:960px;top:624px;width:96px;text-align:center;color:#171717;font-size:28px;">1</p>
+<p class="s-lb" style="left:948px;top:710px;width:120px;text-align:center;color:#5E5E5E;">冬2027</p>
+<div class="s-bar" style="left:1090px;top:592px;width:96px;height:108px;background:#1F6FD0"></div>
+<p class="s-lb" style="left:1090px;top:552px;width:96px;text-align:center;color:#171717;font-weight:700;font-size:28px;">3</p>
+<p class="s-lb" style="left:1078px;top:710px;width:120px;text-align:center;color:#171717;font-weight:700;">夏2027</p>
+<hr style="position:absolute;left:700px;top:700px;width:486px;border-top:2px solid #171717">
+<p style="position:absolute;left:700px;top:764px;width:500px;font-size:26px;line-height:1.55">Eleosの2人とニューヨーク大学の2人。研究領域に「AI Welfare」を挙げるのはこの4人だけ</p>
+<div class="s-note" style="position:absolute;left:1272px;top:290px;width:520px;border-top-color:#C4500F"><h4>価値バイアス・多元性</h4></div>
+<p class="s-lb" style="left:1272px;top:660px;width:96px;text-align:center;color:#171717;font-size:28px;">0</p>
+<p class="s-lb" style="left:1260px;top:710px;width:120px;text-align:center;color:#5E5E5E;">夏2026</p>
+<p class="s-lb" style="left:1402px;top:660px;width:96px;text-align:center;color:#171717;font-size:28px;">0</p>
+<p class="s-lb" style="left:1390px;top:710px;width:120px;text-align:center;color:#5E5E5E;">秋2026</p>
+<p class="s-lb" style="left:1532px;top:660px;width:96px;text-align:center;color:#171717;font-size:28px;">0</p>
+<p class="s-lb" style="left:1520px;top:710px;width:120px;text-align:center;color:#5E5E5E;">冬2027</p>
+<div class="s-bar" style="left:1662px;top:664px;width:96px;height:36px;background:#C4500F"></div>
+<p class="s-lb" style="left:1662px;top:624px;width:96px;text-align:center;color:#171717;font-weight:700;font-size:28px;">1</p>
+<p class="s-lb" style="left:1650px;top:710px;width:120px;text-align:center;color:#171717;font-weight:700;">夏2027</p>
+<hr style="position:absolute;left:1272px;top:700px;width:486px;border-top:2px solid #171717">
+<p style="position:absolute;left:1272px;top:764px;width:500px;font-size:26px;line-height:1.55">価値バイアスそのものを掲げるものはなく、近いのは集団の選好を扱うFOCAL</p>
+<p class="s-src">夏2026〜冬2027は短い紹介文から判定したので、見落としが多い可能性がある。FOCALは2つのテーマに数えた。</p>
+</div>
+</li>
+<li class="frame" id="slide-7" role="group" aria-roledescription="スライド" aria-label="7 / 16">
+<div class="slide">
+<p class="s-kick">2　3つのテーマの位置</p>
+<p class="s-pg">07 / 16</p>
+<h3 class="s-ttl">マルチエージェントは理論、実験、社会制度の3方向から入れる</h3>
+<p class="s-lead">夏2027の8ストリーム。上から、理論、実験、社会制度に近い順に並べた。</p>
+<div class="s-tw" style="top:286px"><table ><tr><th style="width:25%">ストリーム</th><th style="width:20%">所属</th><th style="width:14%">トラック</th><th style="width:41%">内容</th></tr><tr><td><b>Richard Ngo</b></td><td>Independent</td><td>理論</td><td>マルチエージェント知能の理論</td></tr><tr><td><b>FOCAL</b>（Conitzer、Berker）</td><td>カーネギーメロン大学</td><td>理論</td><td>多様な選好を持つ集団を代表するAIを作り評価</td></tr><tr><td><b>Lewis Hammond</b></td><td>Cooperative AI Foundation</td><td>実証／政策</td><td>エージェントの共謀、協調しやすい憲法の設計</td></tr><tr><td><b>Allelo</b>（Tilli、Variengien）</td><td>Allelo</td><td>実証</td><td>エージェント同士の関係、報告された事故の再現</td></tr><tr><td><b>AI Village</b>（Tekofsky）</td><td>Sage</td><td>実証</td><td>複数のAIが長期間いっしょに動く環境の観察</td></tr><tr><td><b>Orazio Angelini</b></td><td>UK AISI</td><td>実証</td><td>共謀するエージェントの監視、AI control</td></tr><tr><td><b>Benjamin Arnav</b></td><td>Google DeepMind</td><td>実証</td><td>エージェント集団の共通原則（憲法）</td></tr><tr><td><b>Oliver Sourbut</b></td><td>Future of Life Foundation</td><td>実証／理論／戦略</td><td>集合知と熟議、マルチエージェント社会の運営</td></tr></table></div>
+<p class="s-src">出典：matsprogram.org（2026年12月21日取得）。内容は募集文の要約。</p>
+</div>
+</li>
+<li class="frame" id="slide-8" role="group" aria-roledescription="スライド" aria-label="8 / 16">
+<div class="slide">
+<p class="s-kick">2　3つのテーマの位置</p>
+<p class="s-pg">08 / 16</p>
+<h3 class="s-ttl">AI福祉は3つから選べ、価値バイアスはFOCALが最も近い</h3>
+<p class="s-lead">価値バイアスは、多くのストリームで主題ではなく一部として扱われている。</p>
+<div class="s-tw" style="top:286px"><table ><tr><th style="width:19%">テーマ</th><th style="width:34%">ストリーム</th><th style="width:8%">関わり</th><th style="width:39%">内容</th></tr><tr><td><span style="color:#1F6FD0"><b>AI福祉・幸福</b></span></td><td><b>Patrick Butlin</b>（Eleos）</td><td>主題</td><td>道徳的配慮の対象になる条件と見分け方</td></tr><tr><td></td><td><b>Dillon Plunkett</b>（Eleos）</td><td>主題</td><td>LLMの内省、選好、感情価の表現を調べる実証研究</td></tr><tr><td></td><td><b>Jeff Sebo、Charles Beasley</b>（ニューヨーク大学）</td><td>主題</td><td>人工の感覚と道徳的地位、そのガバナンス</td></tr><tr><td><span style="color:#C4500F"><b>価値バイアス・多元性</b></span></td><td><b>FOCAL</b>（カーネギーメロン大学）</td><td>主題</td><td>選好の異なる集団をAIがどう代表するか</td></tr><tr><td></td><td><b>Truthful AI</b>（Evans、Betley）</td><td>一部</td><td>モデルの価値観が、知らせずに回答を左右する問題</td></tr><tr><td></td><td><b>Civilizational Alignment</b>（Duvenaudほか）</td><td>一部</td><td>「良い未来」のトレードオフと道徳的収束</td></tr><tr><td></td><td><b>Beba Cibralic</b>（Resolution）</td><td>一部</td><td>アライメントの規範的な問題</td></tr></table></div>
+<p class="s-src">価値に一部で関わるものは、ほかにDillon PlunkettとBenjamin Arnav。出典：matsprogram.org（2026年12月21日取得）</p>
+</div>
+</li>
+<li class="frame" id="slide-9" role="group" aria-roledescription="スライド" aria-label="9 / 16">
+<div class="slide">
+<p class="s-kick">3　話題の重心の動き</p>
+<p class="s-pg">09 / 16</p>
+<h3 class="s-ttl">話題の重心は、社会・ガバナンスの側へ動いてきた</h3>
+<p class="s-lead">各回のメンター全員の平均の位置を、回の順に結んだ。地図の一部を拡大している。</p>
+<svg style="position:absolute;left:200px;top:300px" width="1090" height="600" viewBox="0 0 1090 600" role="img" aria-label="11回のメンターの平均位置を順に結んだ図。冬2024の横0.24から夏2026の0.32、夏2027の0.41へ右に動く"><path d="M42 0V600" stroke="#E2E2DE" stroke-width="2"/><path d="M252 0V600" stroke="#E2E2DE" stroke-width="2"/><path d="M461 0V600" stroke="#E2E2DE" stroke-width="2"/><path d="M671 0V600" stroke="#E2E2DE" stroke-width="2"/><path d="M880 0V600" stroke="#E2E2DE" stroke-width="2"/><path d="M1090 0V600" stroke="#E2E2DE" stroke-width="2"/><path d="M0 488H1090" stroke="#E2E2DE" stroke-width="2"/><path d="M0 300H1090" stroke="#E2E2DE" stroke-width="2"/><path d="M0 112H1090" stroke="#E2E2DE" stroke-width="2"/><polyline points="101,349 323,439 226,521 532,390 805,161 683,255 407,488 532,394 956,131 880,154 910,82" fill="none" stroke="#B9B9B5" stroke-width="4"/><circle cx="101" cy="349" r="10" fill="#8A8A86" stroke="#8A8A86" stroke-width="4"/><circle cx="323" cy="439" r="10" fill="#8A8A86" stroke="#8A8A86" stroke-width="4"/><circle cx="226" cy="521" r="13" fill="#171717" stroke="#171717" stroke-width="4"/><circle cx="532" cy="390" r="10" fill="#FDFDFC" stroke="#8A8A86" stroke-width="4"/><circle cx="805" cy="161" r="10" fill="#FDFDFC" stroke="#8A8A86" stroke-width="4"/><circle cx="683" cy="255" r="10" fill="#FDFDFC" stroke="#8A8A86" stroke-width="4"/><circle cx="407" cy="488" r="10" fill="#FDFDFC" stroke="#8A8A86" stroke-width="4"/><circle cx="532" cy="394" r="13" fill="#171717" stroke="#171717" stroke-width="4"/><circle cx="956" cy="131" r="10" fill="#FDFDFC" stroke="#8A8A86" stroke-width="4"/><circle cx="880" cy="154" r="10" fill="#FDFDFC" stroke="#8A8A86" stroke-width="4"/><circle cx="910" cy="82" r="13" fill="#171717" stroke="#171717" stroke-width="4"/></svg>
+<p class="s-lb" style="left:255px;top:601px;width:92px;text-align:center;color:#5E5E5E;">冬2023</p>
+<p class="s-lb" style="left:477px;top:691px;width:92px;text-align:center;color:#5E5E5E;">夏2023</p>
+<p class="s-lb" style="left:380px;top:839px;width:92px;text-align:center;color:#171717;font-weight:700;">冬2024</p>
+<p class="s-lb" style="left:620px;top:654px;width:92px;text-align:right;color:#5E5E5E;">夏2024</p>
+<p class="s-lb" style="left:895px;top:425px;width:92px;text-align:right;color:#5E5E5E;">冬2025</p>
+<p class="s-lb" style="left:769px;top:533px;width:92px;text-align:right;color:#5E5E5E;">夏2025</p>
+<p class="s-lb" style="left:561px;top:806px;width:92px;text-align:center;color:#5E5E5E;">冬2026</p>
+<p class="s-lb" style="left:754px;top:694px;width:92px;text-align:left;color:#171717;font-weight:700;">夏2026</p>
+<p class="s-lb" style="left:1180px;top:417px;width:92px;text-align:left;color:#5E5E5E;">秋2026</p>
+<p class="s-lb" style="left:1110px;top:492px;width:92px;text-align:left;color:#5E5E5E;">冬2027</p>
+<p class="s-lb" style="left:1130px;top:346px;width:92px;text-align:left;color:#171717;font-weight:700;">夏2027</p>
+<p class="s-lb" style="left:207px;top:902px;width:70px;text-align:center;color:#5E5E5E;">0.20</p>
+<p class="s-lb" style="left:417px;top:902px;width:70px;text-align:center;color:#5E5E5E;">0.25</p>
+<p class="s-lb" style="left:626px;top:902px;width:70px;text-align:center;color:#5E5E5E;">0.30</p>
+<p class="s-lb" style="left:836px;top:902px;width:70px;text-align:center;color:#5E5E5E;">0.35</p>
+<p class="s-lb" style="left:1045px;top:902px;width:70px;text-align:center;color:#5E5E5E;">0.40</p>
+<p class="s-lb" style="left:128px;top:772px;width:62px;text-align:right;color:#5E5E5E;">0.35</p>
+<p class="s-lb" style="left:128px;top:584px;width:62px;text-align:right;color:#5E5E5E;">0.40</p>
+<p class="s-lb" style="left:128px;top:396px;width:62px;text-align:right;color:#5E5E5E;">0.45</p>
+<p class="s-lb" style="left:200px;top:934px;width:262px;text-align:left;color:#5E5E5E;">← モデルの内部・理論</p>
+<p class="s-lb" style="left:1052px;top:934px;width:238px;text-align:right;color:#5E5E5E;">社会・ガバナンス →</p>
+<p class="s-lb" style="left:210px;top:302px;width:334px;text-align:left;color:#5E5E5E;">↑ 複数のエージェント・集団</p>
+<div class="s-side" style="left:1396px;top:300px;width:396px"><div class="s-note"><p>右への位置（0〜1）</p><p style="font-size:36px;font-weight:700;line-height:1.5">冬2024　0.24</p><p style="font-size:36px;font-weight:700;line-height:1.5">夏2026　0.32</p><p style="font-size:36px;font-weight:700;line-height:1.5">夏2027　0.41</p><p>平均のぶれの目安（90%）は±0.03〜0.05</p></div><div class="s-note" style="border-top-color:#171717"><h4>最大の動き</h4><p>夏2026から秋2026。秋2026からの3回はほぼ同じ位置</p></div>
+<div class="s-note" style="border-top-color:#171717"><h4>点の種類</h4><p>塗りつぶしは名簿がほぼそろう回と募集中の夏2027。白抜きは一部だけの回か、全体の人数が不明な回</p></div>
+</div>
+</div>
+</li>
+<li class="frame" id="slide-10" role="group" aria-roledescription="スライド" aria-label="10 / 16">
+<div class="slide">
+<p class="s-kick">3　話題の重心の動き</p>
+<p class="s-pg">10 / 16</p>
+<h3 class="s-ttl">重心を動かしたのは、新しい分野のメンターの増加</h3>
+<p class="s-lead">実証トラックだけで見ると、位置はあまり動いていない。</p>
+<p class="s-lb" style="left:128px;top:290px;width:760px;font-weight:700">右への位置（0〜1）</p>
+<svg style="position:absolute;left:128px;top:340px" width="560" height="470" viewBox="0 0 560 470" role="img" aria-label="メンター全体は0.24から0.41へ上がり、実証トラックだけでは0.24から0.29にとどまる折れ線"><polyline points="60,403 280,325 500,295" fill="none" stroke="#B9B9B5" stroke-width="5"/><circle cx="60" cy="403" r="10" fill="#B9B9B5"/><circle cx="280" cy="325" r="10" fill="#B9B9B5"/><circle cx="500" cy="295" r="10" fill="#B9B9B5"/><polyline points="60,387 280,250 500,81" fill="none" stroke="#171717" stroke-width="6"/><circle cx="60" cy="387" r="10" fill="#171717"/><circle cx="280" cy="250" r="10" fill="#171717"/><circle cx="500" cy="81" r="10" fill="#171717"/><path d="M0 468H560" stroke="#171717" stroke-width="2"/></svg>
+<p class="s-lb" style="left:138px;top:818px;width:100px;text-align:center;color:#171717;">冬2024</p>
+<p class="s-lb" style="left:153px;top:679px;width:70px;text-align:center;color:#171717;font-weight:700;">0.24</p>
+<p class="s-lb" style="left:153px;top:761px;width:70px;text-align:center;color:#5E5E5E;">0.24</p>
+<p class="s-lb" style="left:358px;top:818px;width:100px;text-align:center;color:#171717;">夏2026</p>
+<p class="s-lb" style="left:373px;top:542px;width:70px;text-align:center;color:#171717;font-weight:700;">0.32</p>
+<p class="s-lb" style="left:373px;top:683px;width:70px;text-align:center;color:#5E5E5E;">0.28</p>
+<p class="s-lb" style="left:578px;top:818px;width:100px;text-align:center;color:#171717;">夏2027</p>
+<p class="s-lb" style="left:593px;top:373px;width:70px;text-align:center;color:#171717;font-weight:700;">0.41</p>
+<p class="s-lb" style="left:593px;top:653px;width:70px;text-align:center;color:#5E5E5E;">0.29</p>
+<p class="s-lb" style="left:652px;top:405px;width:128px;text-align:left;color:#171717;font-weight:700;">全メンター</p>
+<p class="s-lb" style="left:652px;top:619px;width:104px;text-align:left;color:#5E5E5E;">実証のみ</p>
+<p class="s-lb" style="left:980px;top:290px;width:812px;font-weight:700">その研究領域を挙げるメンター数（人）</p>
+<p class="s-lb" style="left:1325px;top:340px;width:110px;text-align:center;color:#5E5E5E;">夏2026</p>
+<p class="s-lb" style="left:1485px;top:340px;width:110px;text-align:center;color:#5E5E5E;">秋2026</p>
+<p class="s-lb" style="left:1645px;top:340px;width:110px;text-align:center;color:#5E5E5E;">夏2027</p>
+<hr style="position:absolute;left:980px;top:386px;width:812px;border-top:1px solid #B9B9B5">
+<p class="s-lb" style="left:980px;top:413px;width:330px;text-align:left;color:#171717;">バイオセキュリティ</p>
+<p class="s-lb" style="left:1330px;top:413px;width:100px;text-align:center;color:#171717;font-size:32px;">5</p>
+<p class="s-lb" style="left:1490px;top:413px;width:100px;text-align:center;color:#171717;font-weight:700;font-size:32px;">20</p>
+<p class="s-lb" style="left:1650px;top:413px;width:100px;text-align:center;color:#171717;font-size:32px;">13</p>
+<hr style="position:absolute;left:980px;top:472px;width:812px;border-top:1px solid #B9B9B5">
+<p class="s-lb" style="left:980px;top:499px;width:330px;text-align:left;color:#171717;">創業・分野形成</p>
+<p class="s-lb" style="left:1330px;top:499px;width:100px;text-align:center;color:#171717;font-size:32px;">0</p>
+<p class="s-lb" style="left:1490px;top:499px;width:100px;text-align:center;color:#171717;font-weight:700;font-size:32px;">14</p>
+<p class="s-lb" style="left:1650px;top:499px;width:100px;text-align:center;color:#171717;font-size:32px;">0</p>
+<hr style="position:absolute;left:980px;top:558px;width:812px;border-top:1px solid #B9B9B5">
+<p class="s-lb" style="left:980px;top:585px;width:330px;text-align:left;color:#171717;">戦略・予測</p>
+<p class="s-lb" style="left:1330px;top:585px;width:100px;text-align:center;color:#171717;font-size:32px;">12</p>
+<p class="s-lb" style="left:1490px;top:585px;width:100px;text-align:center;color:#171717;font-weight:700;font-size:32px;">19</p>
+<p class="s-lb" style="left:1650px;top:585px;width:100px;text-align:center;color:#171717;font-size:32px;">15</p>
+<hr style="position:absolute;left:980px;top:644px;width:812px;border-top:1px solid #B9B9B5">
+<p class="s-lb" style="left:980px;top:671px;width:330px;text-align:left;color:#171717;">政策・ガバナンス</p>
+<p class="s-lb" style="left:1330px;top:671px;width:100px;text-align:center;color:#171717;font-size:32px;">11</p>
+<p class="s-lb" style="left:1490px;top:671px;width:100px;text-align:center;color:#171717;font-size:32px;">18</p>
+<p class="s-lb" style="left:1650px;top:671px;width:100px;text-align:center;color:#171717;font-weight:700;font-size:32px;">24</p>
+<hr style="position:absolute;left:980px;top:730px;width:812px;border-top:1px solid #B9B9B5">
+<p class="s-lb" style="left:980px;top:757px;width:330px;text-align:left;color:#171717;">技術的AIガバナンス</p>
+<p class="s-lb" style="left:1330px;top:757px;width:100px;text-align:center;color:#171717;font-size:32px;">10</p>
+<p class="s-lb" style="left:1490px;top:757px;width:100px;text-align:center;color:#171717;font-size:32px;">12</p>
+<p class="s-lb" style="left:1650px;top:757px;width:100px;text-align:center;color:#171717;font-weight:700;font-size:32px;">23</p>
+<p style="position:absolute;left:128px;top:880px;width:1664px;font-size:28px;font-weight:700">実証トラックの割合は、冬2024の84%から夏2026の70%、夏2027の51%へ下がった。</p>
+<p class="s-src">1人が複数の領域を挙げる。秋2026は全体の人数が不明。夏2027は募集中。</p>
+</div>
+</li>
+<li class="frame" id="slide-11" role="group" aria-roledescription="スライド" aria-label="11 / 16">
+<div class="slide">
+<p class="s-kick">3　話題の重心の動き</p>
+<p class="s-pg">11 / 16</p>
+<h3 class="s-ttl">論文でも、内部・理論が減り、ガバナンス・社会が増えた</h3>
+<p class="s-lead">別の資料である論文でも、メンターの名簿と同じ向きの変化が出ている。</p>
+<p class="s-lb" style="left:128px;top:352px;width:200px;font-weight:700;line-height:36px">メンター<br>の研究領域</p>
+<p class="s-lb" style="left:128px;top:672px;width:200px;font-weight:700;line-height:36px">受講者の<br>論文</p>
+<p class="s-lb" style="left:340px;top:276px;width:280px;font-weight:700;letter-spacing:-1px">モデルの内部・理論</p>
+<div class="s-bar" style="left:340px;top:465px;width:72px;height:125px;background:#8A8A86"></div>
+<p class="s-lb" style="left:336px;top:429px;width:80px;text-align:center;color:#171717;">35%</p>
+<p class="s-lb" style="left:330px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">冬2024</p>
+<div class="s-bar" style="left:428px;top:515px;width:72px;height:75px;background:#8A8A86"></div>
+<p class="s-lb" style="left:424px;top:479px;width:80px;text-align:center;color:#171717;">21%</p>
+<p class="s-lb" style="left:418px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2026</p>
+<div class="s-bar" style="left:516px;top:527px;width:72px;height:63px;background:#171717"></div>
+<p class="s-lb" style="left:512px;top:491px;width:80px;text-align:center;color:#171717;font-weight:700;">18%</p>
+<p class="s-lb" style="left:506px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2027</p>
+<hr style="position:absolute;left:340px;top:590px;width:248px;border-top:2px solid #171717">
+<div class="s-bar" style="left:340px;top:682px;width:72px;height:208px;background:#8A8A86"></div>
+<p class="s-lb" style="left:336px;top:646px;width:80px;text-align:center;color:#171717;">58%</p>
+<p class="s-lb" style="left:330px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2024</p>
+<div class="s-bar" style="left:428px;top:774px;width:72px;height:116px;background:#8A8A86"></div>
+<p class="s-lb" style="left:424px;top:738px;width:80px;text-align:center;color:#171717;">32%</p>
+<p class="s-lb" style="left:418px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2025</p>
+<div class="s-bar" style="left:516px;top:842px;width:72px;height:48px;background:#171717"></div>
+<p class="s-lb" style="left:512px;top:806px;width:80px;text-align:center;color:#171717;font-weight:700;">13%</p>
+<p class="s-lb" style="left:506px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2026</p>
+<hr style="position:absolute;left:340px;top:890px;width:248px;border-top:2px solid #171717">
+<p class="s-lb" style="left:636px;top:276px;width:280px;font-weight:700;letter-spacing:-1px">訓練・ミスアライメント</p>
+<div class="s-bar" style="left:636px;top:523px;width:72px;height:67px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:632px;top:487px;width:80px;text-align:center;color:#171717;">19%</p>
+<p class="s-lb" style="left:626px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">冬2024</p>
+<div class="s-bar" style="left:724px;top:522px;width:72px;height:68px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:720px;top:486px;width:80px;text-align:center;color:#171717;">19%</p>
+<p class="s-lb" style="left:714px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2026</p>
+<div class="s-bar" style="left:812px;top:536px;width:72px;height:54px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:808px;top:500px;width:80px;text-align:center;color:#171717;">15%</p>
+<p class="s-lb" style="left:802px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2027</p>
+<hr style="position:absolute;left:636px;top:590px;width:248px;border-top:2px solid #171717">
+<div class="s-bar" style="left:636px;top:842px;width:72px;height:48px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:632px;top:806px;width:80px;text-align:center;color:#171717;">13%</p>
+<p class="s-lb" style="left:626px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2024</p>
+<div class="s-bar" style="left:724px;top:813px;width:72px;height:77px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:720px;top:777px;width:80px;text-align:center;color:#171717;">21%</p>
+<p class="s-lb" style="left:714px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2025</p>
+<div class="s-bar" style="left:812px;top:791px;width:72px;height:99px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:808px;top:755px;width:80px;text-align:center;color:#171717;">28%</p>
+<p class="s-lb" style="left:802px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2026</p>
+<hr style="position:absolute;left:636px;top:890px;width:248px;border-top:2px solid #171717">
+<p class="s-lb" style="left:932px;top:276px;width:280px;font-weight:700;letter-spacing:-1px">評価・制御・防御</p>
+<div class="s-bar" style="left:932px;top:456px;width:72px;height:134px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:928px;top:420px;width:80px;text-align:center;color:#171717;">37%</p>
+<p class="s-lb" style="left:922px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">冬2024</p>
+<div class="s-bar" style="left:1020px;top:455px;width:72px;height:135px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1016px;top:419px;width:80px;text-align:center;color:#171717;">38%</p>
+<p class="s-lb" style="left:1010px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2026</p>
+<div class="s-bar" style="left:1108px;top:496px;width:72px;height:94px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1104px;top:460px;width:80px;text-align:center;color:#171717;">26%</p>
+<p class="s-lb" style="left:1098px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2027</p>
+<hr style="position:absolute;left:932px;top:590px;width:248px;border-top:2px solid #171717">
+<div class="s-bar" style="left:932px;top:786px;width:72px;height:104px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:928px;top:750px;width:80px;text-align:center;color:#171717;">29%</p>
+<p class="s-lb" style="left:922px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2024</p>
+<div class="s-bar" style="left:1020px;top:778px;width:72px;height:112px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1016px;top:742px;width:80px;text-align:center;color:#171717;">31%</p>
+<p class="s-lb" style="left:1010px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2025</p>
+<div class="s-bar" style="left:1108px;top:776px;width:72px;height:114px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1104px;top:740px;width:80px;text-align:center;color:#171717;">32%</p>
+<p class="s-lb" style="left:1098px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2026</p>
+<hr style="position:absolute;left:932px;top:890px;width:248px;border-top:2px solid #171717">
+<p class="s-lb" style="left:1228px;top:276px;width:280px;font-weight:700;letter-spacing:-1px">セキュリティ・バイオ</p>
+<p class="s-lb" style="left:1224px;top:554px;width:80px;text-align:center;color:#171717;">0%</p>
+<p class="s-lb" style="left:1218px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">冬2024</p>
+<div class="s-bar" style="left:1316px;top:565px;width:72px;height:25px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1312px;top:529px;width:80px;text-align:center;color:#171717;">7%</p>
+<p class="s-lb" style="left:1306px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2026</p>
+<div class="s-bar" style="left:1404px;top:549px;width:72px;height:41px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1400px;top:513px;width:80px;text-align:center;color:#171717;">11%</p>
+<p class="s-lb" style="left:1394px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2027</p>
+<hr style="position:absolute;left:1228px;top:590px;width:248px;border-top:2px solid #171717">
+<p class="s-lb" style="left:1224px;top:854px;width:80px;text-align:center;color:#171717;">0%</p>
+<p class="s-lb" style="left:1218px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2024</p>
+<div class="s-bar" style="left:1316px;top:877px;width:72px;height:13px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1312px;top:841px;width:80px;text-align:center;color:#171717;">4%</p>
+<p class="s-lb" style="left:1306px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2025</p>
+<div class="s-bar" style="left:1404px;top:879px;width:72px;height:11px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1400px;top:843px;width:80px;text-align:center;color:#171717;">3%</p>
+<p class="s-lb" style="left:1394px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2026</p>
+<hr style="position:absolute;left:1228px;top:890px;width:248px;border-top:2px solid #171717">
+<p class="s-lb" style="left:1524px;top:276px;width:280px;font-weight:700;letter-spacing:-1px">ガバナンス・戦略・社会</p>
+<div class="s-bar" style="left:1524px;top:557px;width:72px;height:33px;background:#8A8A86"></div>
+<p class="s-lb" style="left:1520px;top:521px;width:80px;text-align:center;color:#171717;">9%</p>
+<p class="s-lb" style="left:1514px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">冬2024</p>
+<div class="s-bar" style="left:1612px;top:540px;width:72px;height:50px;background:#8A8A86"></div>
+<p class="s-lb" style="left:1608px;top:504px;width:80px;text-align:center;color:#171717;">14%</p>
+<p class="s-lb" style="left:1602px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2026</p>
+<div class="s-bar" style="left:1700px;top:494px;width:72px;height:96px;background:#171717"></div>
+<p class="s-lb" style="left:1696px;top:458px;width:80px;text-align:center;color:#171717;font-weight:700;">27%</p>
+<p class="s-lb" style="left:1690px;top:596px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">夏2027</p>
+<hr style="position:absolute;left:1524px;top:590px;width:248px;border-top:2px solid #171717">
+<p class="s-lb" style="left:1520px;top:854px;width:80px;text-align:center;color:#171717;">0%</p>
+<p class="s-lb" style="left:1514px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2024</p>
+<div class="s-bar" style="left:1612px;top:856px;width:72px;height:34px;background:#8A8A86"></div>
+<p class="s-lb" style="left:1608px;top:820px;width:80px;text-align:center;color:#171717;">10%</p>
+<p class="s-lb" style="left:1602px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2025</p>
+<div class="s-bar" style="left:1700px;top:824px;width:72px;height:66px;background:#171717"></div>
+<p class="s-lb" style="left:1696px;top:788px;width:80px;text-align:center;color:#171717;font-weight:700;">18%</p>
+<p class="s-lb" style="left:1690px;top:896px;width:92px;text-align:center;color:#5E5E5E;font-size:24px;letter-spacing:-1px;">2026</p>
+<hr style="position:absolute;left:1524px;top:890px;width:248px;border-top:2px solid #171717">
+<p class="s-src">メンターは1人1票を領域に等分。5群に入らない領域があり合計は100%でない。論文は題名から推定（45・84・98件）。</p>
+</div>
+</li>
+<li class="frame" id="slide-12" role="group" aria-roledescription="スライド" aria-label="12 / 16">
+<div class="slide">
+<p class="s-kick">4　論文での比重</p>
+<p class="s-pg">12 / 16</p>
+<h3 class="s-ttl">MATSの研究は、価値・多元性が分野全体より少ない</h3>
+<p class="s-lead">AI safetyの論文に占める割合（2024〜26年）。</p>
+<div class="s-note" style="position:absolute;left:128px;top:300px;width:804px;border-top-color:#00856A"><h4>マルチエージェント</h4><p>MATSは、arXivやトップ会議の約2.5倍</p></div>
+<p class="s-lb" style="left:128px;top:470px;width:130px;text-align:right;color:#171717;font-weight:700;">MATS</p>
+<div class="s-bar" style="left:278px;top:450px;width:297px;height:72px;background:#00856A"></div>
+<p class="s-lb" style="left:589px;top:470px;width:90px;text-align:left;color:#171717;font-weight:700;">5.5%</p>
+<p class="s-lb" style="left:128px;top:590px;width:130px;text-align:right;color:#171717;">arXiv</p>
+<div class="s-bar" style="left:278px;top:570px;width:119px;height:72px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:411px;top:590px;width:90px;text-align:left;color:#171717;">2.2%</p>
+<p class="s-lb" style="left:128px;top:710px;width:130px;text-align:right;color:#171717;">トップ会議</p>
+<div class="s-bar" style="left:278px;top:690px;width:113px;height:72px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:405px;top:710px;width:90px;text-align:left;color:#171717;">2.1%</p>
+<div class="s-note" style="position:absolute;left:988px;top:300px;width:804px;border-top-color:#C4500F"><h4>価値・多元性</h4><p>MATSは、トップ会議の5分の1以下</p></div>
+<p class="s-lb" style="left:988px;top:470px;width:130px;text-align:right;color:#171717;font-weight:700;">MATS</p>
+<div class="s-bar" style="left:1138px;top:450px;width:97px;height:72px;background:#C4500F"></div>
+<p class="s-lb" style="left:1249px;top:470px;width:90px;text-align:left;color:#171717;font-weight:700;">1.8%</p>
+<p class="s-lb" style="left:988px;top:590px;width:130px;text-align:right;color:#171717;">arXiv</p>
+<div class="s-bar" style="left:1138px;top:570px;width:308px;height:72px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1460px;top:590px;width:90px;text-align:left;color:#171717;">5.7%</p>
+<p class="s-lb" style="left:988px;top:710px;width:130px;text-align:right;color:#171717;">トップ会議</p>
+<div class="s-bar" style="left:1138px;top:690px;width:524px;height:72px;background:#B9B9B5"></div>
+<p class="s-lb" style="left:1676px;top:710px;width:90px;text-align:left;color:#171717;">9.7%</p>
+<p style="position:absolute;left:128px;top:850px;width:1664px;font-size:28px;font-weight:700">価値・多元性は、分野では研究されているのに、MATSではまだ少ない。</p>
+<p class="s-src">MATSの研究リスト218件と、arXiv・会議の各300件（無作為抽出）を、題名だけから言語モデルで分類した推定。</p>
+</div>
+</li>
+<li class="frame" id="slide-13" role="group" aria-roledescription="スライド" aria-label="13 / 16">
+<div class="slide">
+<p class="s-kick">5　コミュニティビルダー</p>
+<p class="s-pg">13 / 16</p>
+<h3 class="s-ttl">場づくりの専用枠は、夏2027にはまだ見当たらない</h3>
+<p class="s-lead">秋2026と冬2027にはFounding and Field-Buildingトラックがあり、次の6人を確認できた。</p>
+<div class="s-tw" style="top:286px"><table ><tr><th style="width:19%">メンター</th><th style="width:22%">所属</th><th style="width:15%">確認できた回</th><th style="width:44%">していること</th></tr><tr><td><b>Dewi Erwan</b></td><td>BlueDot Impact</td><td>秋2026、冬2027</td><td>人材育成。分野づくりの企画や起業を支援</td></tr><tr><td><b>Alex Holness-Tofts</b></td><td>Resolution</td><td>冬2027</td><td>LASRとLeafの共同創設者。人材発掘、研究運営</td></tr><tr><td><b>Rosie Campbell</b></td><td>Eleos</td><td>秋2026、冬2027</td><td>AI福祉と分野づくりの両方が専門</td></tr><tr><td><b>Vehbi Deger Turan</b></td><td>Metaculus、AI Objectives Institute</td><td>秋2026、冬2027</td><td>市民と行政の熟議を支えるTalk to the Cityを開発</td></tr><tr><td><b>Oliver Habryka</b></td><td>Lightcone Infrastructure</td><td>冬2027</td><td>LessWrongと会場Lighthavenを運営</td></tr><tr><td><b>Nora Ammann</b></td><td>ARIA</td><td>秋2026</td><td>学際研究者をAI safetyにつなぐ組織を共同創設</td></tr></table></div>
+<div class="s-box" style="left:128px;top:800px;width:1664px"><h4>締切前にもう一度、公式ページを確かめる</h4><p>ストリームは追加される予定。専用枠がなくても、Eleosのように関心の近い組織のストリームはある。</p></div>
+<p class="s-src">起業・投資の側から支える人は除いた。出典：matsprogram.org（2026年12月21日取得）</p>
+</div>
+</li>
+<li class="frame" id="slide-14" role="group" aria-roledescription="スライド" aria-label="14 / 16">
+<div class="slide">
+<p class="s-kick">6　読み方とまとめ</p>
+<p class="s-pg">14 / 16</p>
+<h3 class="s-ttl">読むときの注意は4つ</h3>
+<p class="s-lead">向きの大きな変化は読めるが、細かい差は読まない。</p>
+<div class="s-box" style="left:128px;top:290px;width:816px;height:280px"><h4 style="font-size:32px">位置とテーマは解釈</h4><p style="font-size:28px;line-height:1.6;margin-top:16px">2軸の位置とテーマの割り当ては、募集文と研究領域からこの分析で付けた。論文の分類は、題名からの推定。</p></div>
+<div class="s-box" style="left:976px;top:290px;width:816px;height:280px"><h4 style="font-size:32px">写るのは顔ぶれの変化</h4><p style="font-size:28px;line-height:1.6;margin-top:16px">研究領域は2026年12月時点のものを過去の回にも当てた。同じ人の関心の変化は写らない。</p></div>
+<div class="s-box" style="left:128px;top:600px;width:816px;height:280px"><h4 style="font-size:32px">名簿が欠ける回がある</h4><p style="font-size:28px;line-height:1.6;margin-top:16px">夏2024・冬2025・夏2025は、公式人数の5〜6割しか確認できていない。この3回の上下は傾向として読まない。</p></div>
+<div class="s-box" style="left:976px;top:600px;width:816px;height:280px"><h4 style="font-size:32px">夏2027は募集中</h4><p style="font-size:28px;line-height:1.6;margin-top:16px">ストリームが追加される予定で、数も位置も変わりうる。田中さん（Hidenori Tanaka）は参加回が未確認のため、数に入れていない。</p></div>
+</div>
+</li>
+<li class="frame" id="slide-15" role="group" aria-roledescription="スライド" aria-label="15 / 16">
+<div class="slide">
+<p class="s-kick">6　読み方とまとめ</p>
+<p class="s-pg">15 / 16</p>
+<h3 class="s-ttl">まとめ</h3>
+<div class="s-msgs"><div class="s-msg"><p class="s-n">1</p><div class="s-t"><h4>マルチエージェントは、いまMATSで入り口が多い</h4><p>8ストリームあり、理論、実験、社会制度の3方向から選べる。</p></div></div><div class="s-msg"><p class="s-n">2</p><div class="s-t"><h4>AI福祉は少数だが、毎回続いている</h4><p>夏2027は3ストリーム、4人。哲学から実証まで選べる。</p></div></div><div class="s-msg"><p class="s-n">3</p><div class="s-t"><h4>価値バイアスは空いている</h4><p>価値バイアスそのものを主題に掲げるストリームはなく、MATSの論文でも少ない。最も近いのはFOCAL。</p></div></div><div class="s-msg"><p class="s-n">4</p><div class="s-t"><h4>MATS全体は、社会・ガバナンスの側へ広がった</h4><p>新しい分野のメンターが増えたことが、主な動きと重なる。</p></div></div></div>
+<div class="s-dark" style="left:128px;top:800px;width:1664px"><h4>議論の問い</h4><p>価値バイアスを研究したい人は、FOCALのような近いストリームに応募するか、MATSの外で進めるか。</p><p>締切の日本時間1月11日 20:59までに、公式ページの追加ストリームをもう一度確かめる。</p></div>
+</div>
+</li>
+<li class="frame" id="slide-16" role="group" aria-roledescription="スライド" aria-label="16 / 16">
+<div class="slide">
+<p class="s-kick">6　読み方とまとめ</p>
+<p class="s-pg">16 / 16</p>
+<h3 class="s-ttl">出典</h3>
+<div class="s-msgs" style="top:240px">
+<div class="s-note"><h4>夏2027のストリームとメンター</h4><p>MATS. <i>MATS Summer 2027</i>. <a href="https://www.matsprogram.org/program/summer-2027">https://www.matsprogram.org/program/summer-2027</a>（2026年12月21日取得）</p></div>
+<div class="s-note"><h4>過去の回の名簿</h4><p>MATS. 夏2026、秋2026、冬2027の各公式ページ（同日取得）。古い回の一部は、MATSの公開記事で補った。</p><p>SERI MATS. 冬2022–23の告知記事. <a href="https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort">AI Alignment Forum</a></p></div>
+<div class="s-note"><h4>分析ページ（地図、全メンターの一覧、回ごとの数字）</h4><p>AI safetyポータル「MATSプログラムの分析」. <a href="https://taiyou.github.io/aisafety-portal/mats.html">https://taiyou.github.io/aisafety-portal/mats.html</a></p></div>
+<div class="s-note"><h4>データ</h4><p>回ごとの名簿と出典は data/mats_history.csv、夏2027は data/mats_summer2027.json. <a href="https://github.com/Taiyou/aisafety-portal">https://github.com/Taiyou/aisafety-portal</a></p></div>
+</div>
+<p class="s-src">公式ページの取得には保存版を含むため、直近の変更が反映されていないことがある。</p>
+</div>
+</li>
+    </ol>
+    <p class="legend" id="deckHelp" hidden>矢印キーか、指で左右に払っても進めます。</p>
+  </section>
+</main>
+
+<footer>
+  <p><strong>出どころ</strong>：ストリーム、メンターの所属・研究領域、日程は matsprogram.org の公開ページによります。テーマの割り当てと地図の位置はこのサイトの解釈です。応募の前に必ず公式ページで確かめてください。</p>
+  <p>スライドは自動では更新されません。新しい数字は<a href="mats.html">概要</a>と各ページを見てください。</p>
+</footer>
+<script src="mats-slides.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>

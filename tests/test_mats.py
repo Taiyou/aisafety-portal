@@ -94,7 +94,7 @@ class Mats(unittest.TestCase):
     def test_links_between_pages(self):
         """分けたページどうしのリンクと、以前の #… の転送先があるか（theme-* は mats.js が付ける）。"""
         pages = {p.name: p.read_text(encoding="utf-8") for p in ROOT.glob("mats*.html")}
-        self.assertEqual(len(pages), 5)
+        self.assertEqual(len(pages), 6)
         ids = {n: re.findall(r'\bid="([^"]+)"', s) for n, s in pages.items()}
         ids["mats-themes.html"] += ["theme-" + k for k in ("welfare", "values", "multiagent")]
         for n, s in pages.items():
@@ -108,6 +108,21 @@ class Mats(unittest.TestCase):
         self.assertEqual(len(moved), 14)
         for anchor, page in moved:
             self.assertIn(anchor, ids[f"mats-{page}.html"])
+
+    def test_slides_match_data(self):
+        """スライドの枚数と、主な数字がデータと合っているか。"""
+        page = (ROOT / "mats-slides.html").read_text(encoding="utf-8")
+        n = page.count('<div class="slide">')
+        self.assertEqual(re.findall(r'id="slide-(\d+)"', page), [str(i + 1) for i in range(n)])
+        self.assertEqual(page.count("<option "), n)
+        self.assertIn(f"{n}枚", (ROOT / "mats.html").read_text(encoding="utf-8"))
+        self.assertIn(f'{len(D["streams"])}ストリーム・{len(D["mentors"])}人', page)
+        core = sum(s["themes"].get("multiagent", {}).get("level") == "core" for s in D["streams"])
+        self.assertIn(f"マルチエージェント：{core}<", page)
+        for t in mats_history.terms():
+            if t["code"] in ("W24", "S26", "S27"):
+                self.assertIn(f'{t["label"]}　{t["center"]["x"]:.2f}<', page)
+                self.assertIn(f'>{t["empirical"]["center"]["x"]:.2f}</p>', page)
 
     def test_unverified_term(self):
         """回を確かめられていない人が、確かめた名簿と重なっていないか。"""

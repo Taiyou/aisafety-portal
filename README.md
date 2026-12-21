@@ -37,7 +37,7 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 - テスト（ネットワークなし）：`python3 -m unittest discover tests`
 
 ## MATSの分析（`mats.html`、`mats-*.html`）
-概要（`mats.html`）から、ストリームの位置（`mats-map.html`）、話題の重心の動き（`mats-trend.html`）、テーマと研究領域（`mats-themes.html`）、メンター一覧とコミュニティビルダー（`mats-mentors.html`）に分かれています。`mats.js` は、開いたページにある節だけを描きます。
+概要（`mats.html`）から、ストリームの位置（`mats-map.html`）、話題の重心の動き（`mats-trend.html`）、テーマと研究領域（`mats-themes.html`）、メンター一覧とコミュニティビルダー（`mats-mentors.html`）、発表用のスライド（`mats-slides.html`）に分かれています。`mats.js` は、開いたページにある節だけを描きます。
 
 ストリームとメンターは `data/mats_summer2027.json`、過去の回との比較は `data/mats_history.json` を読みます。自動更新はなく、matsprogram.org の夏2027ページを見て手で直します（`meta.retrieved_on` も更新）。
 - `mentors`：公式ページの所属・肩書き・トラック・研究領域。`new_since_1217` は2026-12-17の一覧（40人）になかった人。
@@ -49,6 +49,7 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 - `data/mats_term_unverified.json`：公式のメンターページはあるが、参加した回を確かめられていない人。一覧には「回は未確認」と付けて出し、人数や重心には入れません。
 - `mats_summer2027.json`・`mats_history.csv`・`papers.csv` のMATS分を変えたら `python3 scripts/mats_history.py` を実行して `data/mats_history.json` を作り直します。計算方法とそろっていない回はスクリプトの冒頭にあります。
 - 数字を変えたら `python3 -m unittest discover tests` で、ページの文章とデータが合っているか確かめられます。
+- スライドは2026-12-21時点の数字を手で書いたもので、データを直しても変わりません。テストが数字のずれを知らせたら、スライドの数字と日付を直します。
 
 ## 閲覧数の計測（任意）
 GitHub Pages には閲覧数を数える機能がありません。[GoatCounter](https://www.goatcounter.com/)（無料、Cookieなし）でサイトを作り、`analytics.js` の `CODE` にサイトコードを入れると全ページで数えられます。空のままなら何もしません。
