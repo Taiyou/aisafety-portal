@@ -47,7 +47,7 @@
       <p>人を探す</p>
       <ul>
         <li><a href="#community">コミュニティビルダーのメンター</a></li>
-        <li><a href="#h-mentors">メンター一覧（年・回ごと）</a></li>
+        <li><a href="#h-mentors">メンター一覧（タームごと）</a></li>
       </ul>
     </div>
   </nav>
@@ -174,9 +174,8 @@
   <section aria-labelledby="h-mentors">
     <h2 id="h-mentors">メンター一覧</h2>
     <p id="diff"></p>
-    <p>年を選ぶと、その年のメンターをまとめて見られます。さらに回でも絞り込めます。年は MATS の回の名前に合わせています（冬2023 は2022年から2023年にかけての回）。所属と研究領域は2026年12月時点の情報で、「推定」と付いた人は公式一覧に載っていないため当時の情報から補いました。テーマは、AI福祉は本人の研究領域、ほかの2つは担当するストリームから付けています。「初参加」は、確認できた名簿の範囲での判定です。</p>
-    <div class="chips terms" id="yearChips" role="group" aria-label="年"></div>
-    <div class="chips terms" id="yearTermChips" role="group" aria-label="回"></div>
+    <p>回（ターム）を選ぶと、その回のメンターが出ます。年や全体を選んだときは、回ごとの見出しに分けて並べます。見出しを押すと開閉できます。年は MATS の回の名前に合わせています（冬2023 は2022年から2023年にかけての回）。所属と研究領域は2026年12月時点の情報で、「推定」と付いた人は公式一覧に載っていないため当時の情報から補いました。テーマは、AI福祉は本人の研究領域、ほかの2つは担当するストリームから付けています。「初参加」は、確認できた名簿の範囲での判定です。</p>
+    <div class="chips terms termPicker" id="termPicker" role="group" aria-label="回（ターム）"></div>
     <p id="periodNote" class="legend"></p>
     <div class="filters">
       <input id="q" type="search" aria-label="メンターを検索" placeholder="名前・所属・研究内容で検索" autocomplete="off">
@@ -188,7 +187,7 @@
       </div>
       <div class="row summary"><span id="count"></span></div>
     </div>
-    <ul id="mentors" class="items"></ul>
+    <div id="mentors"></div>
   </section>
 </main>
 <a class="toTop" href="#toc">↑ 目次</a>

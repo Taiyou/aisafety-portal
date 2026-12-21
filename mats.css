@@ -85,7 +85,11 @@ summary { cursor: pointer; }
 .centerPath { stroke: var(--fg); stroke-width: 1.5; }
 .center { stroke: var(--fg); stroke-width: 2; }
 .mapbox .centerName { font-weight: 600; paint-order: stroke; stroke: var(--card); stroke-width: 3px; }
-#yearTermChips[hidden] { display: none; }
+.termPicker { flex-direction: column; }
+.termRow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.termRow .year { width: 4.2em; font-size: 13px; color: var(--muted); }
+#periodNote:empty { display: none; }
+.termGroup > summary { font-size: 15px; font-weight: 600; padding: 8px 0; border-bottom: 1px solid var(--line); margin-bottom: 8px; }
 #mentors .key { margin-right: 4px; }
 /* 目次 */
 .toc { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 4px 28px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; margin: 14px 0 0; font-size: 14px; }
