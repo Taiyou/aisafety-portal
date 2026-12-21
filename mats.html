@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MATSプログラムの分析（夏2027のストリームとメンター）</title>
+<meta name="description" content="AI safety の研究フェローシップ MATS の夏2027について、全ストリームを研究テーマの地図に置き、AI福祉・幸福、価値バイアス・多元性、マルチエージェントの研究者がどこにいるかを示すページ。メンター一覧とコミュニティビルダーの一覧つき。">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="mats.css">
+</head>
+<body>
+<header>
+  <p class="crumb"><a href="./">← AI safety ポータル</a></p>
+  <h1>MATSプログラムの分析</h1>
+  <p class="lead">研究フェローシップ <a href="https://www.matsprogram.org/program/summer-2027">MATS の夏2027</a>（2027年6月1日〜8月20日、バークレーとロンドン）で、どのメンターがどんな研究をするのかを整理しました。応募の締切は2027年1月10日（AoE、日本時間では1月11日の20時59分）です。</p>
+  <p class="lead" id="asof"></p>
+</header>
+
+<main>
+  <section aria-labelledby="h-summary">
+    <h2 id="h-summary">わかったこと</h2>
+    <ul class="findings">
+      <li><strong>AI福祉・幸福</strong>は3ストリーム、4人です。Eleos の2人とニューヨーク大学の2人で、MATS の研究領域に「AI Welfare」を挙げるのはこの4人だけです。哲学から実証まで選べます。</li>
+      <li><strong>価値バイアス</strong>そのものを主題に掲げるストリームは見つかりませんでした。いちばん近いのは、選好の異なる集団をAIがどう代表するかを扱う FOCAL です。ほかは、モデル自身の価値観や規範の問題として部分的に扱っています。</li>
+      <li><strong>マルチエージェント</strong>は主題か柱の1つにしているものだけで8ストリームあり、3テーマの中で最も選択肢があります。実験、理論、社会制度と入り口も分かれています。</li>
+      <li><strong>コミュニティビルダー</strong>向けの枠は、夏2027にはまだ見当たりません。秋2026と冬2027には専用のトラックがありました（<a href="#community">下の一覧</a>）。</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-map">
+    <h2 id="h-map">ストリームの位置</h2>
+    <p>点の1つが1ストリームです。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団を扱います。塗りつぶしはそのテーマが主題か柱の1つ、輪郭だけの点は一部で関わるものです。点を選ぶと内容が出ます。</p>
+    <div class="row mapctl">
+      <div class="chips" id="themeChips" role="group" aria-label="強調するテーマ"></div>
+      <label>トラック <select id="mapTrack"><option value="">すべて</option></select></label>
+    </div>
+    <figure class="mapbox">
+      <div id="map"></div>
+      <div id="tip" class="tip" hidden></div>
+    </figure>
+    <div id="detail" class="detail" aria-live="polite"></div>
+    <p class="note-box">位置は解釈で、MATS が公表しているものではありません。<span id="posnote"></span>点が重なるところは、読めるように少しずらしています。</p>
+  </section>
+
+  <section aria-labelledby="h-themes">
+    <h2 id="h-themes">テーマ別のストリーム</h2>
+    <div id="themes"></div>
+    <h3>テーマとトラックの対応</h3>
+    <p>MATS への応募は、トラックごとに求められる準備が違います。数は、テーマが主題か柱の1つであるストリームと、一部で関わるストリーム（＋の後ろ）です。2つのトラックにまたがるものは両方で数えています。</p>
+    <div class="scroll"><table id="matrix"></table></div>
+  </section>
+
+  <section aria-labelledby="community" >
+    <h2 id="community">コミュニティビルダーのメンター</h2>
+    <p>MATS には、AI safety の人材育成や新しい組織づくりをする人のための「<a href="https://matsprogram.org/tracks/founding-and-field-building">Founding and Field-Building</a>」というトラックがあり、秋2026と冬2027のメンターを確認できました。夏2027のページに並ぶ6つのトラックには入っていません。ただし同じページに「今後1か月でストリームを追加する」とあるので、締切前にもう一度確かめてください。</p>
+    <h3>人材育成・場づくりをしている人</h3>
+    <ul id="ffCommunity" class="items"></ul>
+    <h3>起業・資金の側から支える人</h3>
+    <ul id="ffFounding" class="items"></ul>
+  </section>
+
+  <section aria-labelledby="h-areas">
+    <h2 id="h-areas">メンターの研究領域</h2>
+    <p>MATS の各メンターのページにある研究領域を数えたものです（1人が複数を挙げます）。この分類には「マルチエージェント」と「価値」にあたる項目がないため、公式サイトの絞り込みだけでは上のストリームを見つけられません。</p>
+    <div id="areas" class="bars"></div>
+  </section>
+
+  <section aria-labelledby="h-papers">
+    <h2 id="h-papers">MATS から出た研究での比重</h2>
+    <p>これまでの受講者の研究を、arXiv とトップ会議の AI safety 論文と比べた割合です（2024〜26年）。マルチエージェントは MATS のほうがやや多く、価値・多元性は会議のほうがずっと多いという差があります。</p>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">テーマ</th><th scope="col" class="n">MATS</th><th scope="col" class="n">arXiv</th><th scope="col" class="n">トップ会議</th><th scope="col">MATSの論文</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">マルチエージェント</th><td class="n">5.5%</td><td class="n">2.2%</td><td class="n">2.1%</td><td><a href="explorer.html?collection=mats&amp;tags=MULTIAGENT">一覧を見る</a></td></tr>
+        <tr><th scope="row">価値・多元性</th><td class="n">1.8%</td><td class="n">5.7%</td><td class="n">9.7%</td><td><a href="explorer.html?collection=mats&amp;tags=PLURAL">一覧を見る</a></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note-box">MATS 公式の研究リスト218件と、条件に合う論文から無作為に選んだ arXiv・会議の各300件を、題名だけから言語モデルで分類した推定です（2026年12月17日集計、対象外を除いた割合）。AI福祉は件数が少なく、比較の項目に入れていません。MATS の研究リストで福祉に分類したのは<a href="explorer.html?collection=mats&amp;mcat=WELF">1件</a>です。</p>
+  </section>
+
+  <section aria-labelledby="h-mentors">
+    <h2 id="h-mentors">メンター一覧</h2>
+    <p id="diff"></p>
+    <div class="filters">
+      <input id="q" type="search" aria-label="メンターを検索" placeholder="名前・所属・研究内容で検索" autocomplete="off">
+      <div class="row">
+        <label>テーマ <select id="fTheme"><option value="">すべて</option></select></label>
+        <label>トラック <select id="fTrack"><option value="">すべて</option></select></label>
+        <label>研究領域 <select id="fArea"><option value="">すべて</option></select></label>
+        <label><input type="checkbox" id="fNew"> 新しく載った人だけ</label>
+      </div>
+      <div class="row summary"><span id="count"></span></div>
+    </div>
+    <ul id="mentors" class="items"></ul>
+  </section>
+</main>
+
+<footer>
+  <p><strong>出どころ</strong>：ストリーム、メンターの所属・研究領域、日程は matsprogram.org の公開ページによります。取得には保存版を含むため、直近の変更が反映されていないことがあります。内容の説明は要約、テーマの割り当てと地図の位置はこのサイトの解釈です。応募の前に必ず公式ページで確かめてください。</p>
+  <p>このページは自動では更新されません。データは <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_summer2027.json">data/mats_summer2027.json</a> にあります。</p>
+</footer>
+<script src="mats.js"></script>
+<script src="analytics.js"></script>
+</body>
+</html>
