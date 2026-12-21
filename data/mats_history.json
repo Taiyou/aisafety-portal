@@ -1,0 +1,472 @@
+{
+ "groups": [
+  {
+   "key": "inside",
+   "label": "モデルの内部・理論"
+  },
+  {
+   "key": "train",
+   "label": "訓練・ミスアライメント"
+  },
+  {
+   "key": "eval",
+   "label": "評価・制御・防御"
+  },
+  {
+   "key": "security",
+   "label": "セキュリティ・バイオ"
+  },
+  {
+   "key": "society",
+   "label": "ガバナンス・戦略・社会"
+  }
+ ],
+ "terms": [
+  {
+   "code": "W23",
+   "label": "冬2023",
+   "mentors": 17,
+   "stated": 17,
+   "coverage": "full",
+   "estimated": 11,
+   "center": {
+    "n": 17,
+    "x": 0.214,
+    "x_half90": 0.073,
+    "y": 0.387,
+    "y_half90": 0.077
+   },
+   "empirical": {
+    "n": 8,
+    "center": {
+     "n": 8,
+     "x": 0.248,
+     "x_half90": 0.053,
+     "y": 0.313,
+     "y_half90": 0.023
+    }
+   },
+   "share": {
+    "inside": 51.0,
+    "train": 15.7,
+    "eval": 24.5,
+    "security": 0.0,
+    "society": 8.8
+   },
+   "welfare": []
+  },
+  {
+   "code": "S23",
+   "label": "夏2023",
+   "mentors": 15,
+   "stated": 15,
+   "coverage": "full",
+   "estimated": 8,
+   "center": {
+    "n": 13,
+    "x": 0.267,
+    "x_half90": 0.048,
+    "y": 0.363,
+    "y_half90": 0.053
+   },
+   "empirical": {
+    "n": 13,
+    "center": {
+     "n": 11,
+     "x": 0.272,
+     "x_half90": 0.043,
+     "y": 0.326,
+     "y_half90": 0.021
+    }
+   },
+   "share": {
+    "inside": 24.4,
+    "train": 22.4,
+    "eval": 45.5,
+    "security": 0.0,
+    "society": 7.7
+   },
+   "welfare": []
+  },
+  {
+   "code": "W24",
+   "label": "冬2024",
+   "mentors": 25,
+   "stated": 23,
+   "coverage": "full",
+   "estimated": 12,
+   "center": {
+    "n": 25,
+    "x": 0.244,
+    "x_half90": 0.051,
+    "y": 0.341,
+    "y_half90": 0.045
+   },
+   "empirical": {
+    "n": 21,
+    "center": {
+     "n": 21,
+     "x": 0.235,
+     "x_half90": 0.047,
+     "y": 0.314,
+     "y_half90": 0.039
+    }
+   },
+   "share": {
+    "inside": 34.7,
+    "train": 18.7,
+    "eval": 37.3,
+    "security": 0.0,
+    "society": 9.3
+   },
+   "welfare": []
+  },
+  {
+   "code": "S24",
+   "label": "夏2024",
+   "mentors": 21,
+   "stated": 40,
+   "coverage": "partial",
+   "estimated": 0,
+   "center": {
+    "n": 21,
+    "x": 0.317,
+    "x_half90": 0.063,
+    "y": 0.376,
+    "y_half90": 0.044
+   },
+   "empirical": {
+    "n": 16,
+    "center": {
+     "n": 16,
+     "x": 0.266,
+     "x_half90": 0.042,
+     "y": 0.343,
+     "y_half90": 0.031
+    }
+   },
+   "share": {
+    "inside": 21.3,
+    "train": 23.9,
+    "eval": 34.0,
+    "security": 2.8,
+    "society": 16.4
+   },
+   "welfare": []
+  },
+  {
+   "code": "W25",
+   "label": "冬2025",
+   "mentors": 18,
+   "stated": 38,
+   "coverage": "partial",
+   "estimated": 0,
+   "center": {
+    "n": 18,
+    "x": 0.382,
+    "x_half90": 0.086,
+    "y": 0.437,
+    "y_half90": 0.076
+   },
+   "empirical": {
+    "n": 14,
+    "center": {
+     "n": 14,
+     "x": 0.293,
+     "x_half90": 0.068,
+     "y": 0.364,
+     "y_half90": 0.058
+    }
+   },
+   "share": {
+    "inside": 14.4,
+    "train": 23.6,
+    "eval": 32.9,
+    "security": 1.4,
+    "society": 27.8
+   },
+   "welfare": []
+  },
+  {
+   "code": "S25",
+   "label": "夏2025",
+   "mentors": 31,
+   "stated": 57,
+   "coverage": "partial",
+   "estimated": 0,
+   "center": {
+    "n": 31,
+    "x": 0.353,
+    "x_half90": 0.066,
+    "y": 0.412,
+    "y_half90": 0.056
+   },
+   "empirical": {
+    "n": 21,
+    "center": {
+     "n": 21,
+     "x": 0.294,
+     "x_half90": 0.045,
+     "y": 0.358,
+     "y_half90": 0.039
+    }
+   },
+   "share": {
+    "inside": 17.5,
+    "train": 22.3,
+    "eval": 28.7,
+    "security": 7.5,
+    "society": 21.6
+   },
+   "welfare": [
+    "Kyle Fish",
+    "Sam Bowman"
+   ]
+  },
+  {
+   "code": "W26",
+   "label": "冬2026",
+   "mentors": 40,
+   "stated": null,
+   "coverage": "unknown",
+   "estimated": 0,
+   "center": {
+    "n": 39,
+    "x": 0.287,
+    "x_half90": 0.045,
+    "y": 0.35,
+    "y_half90": 0.032
+   },
+   "empirical": {
+    "n": 30,
+    "center": {
+     "n": 30,
+     "x": 0.254,
+     "x_half90": 0.027,
+     "y": 0.326,
+     "y_half90": 0.02
+    }
+   },
+   "share": {
+    "inside": 20.2,
+    "train": 23.7,
+    "eval": 36.8,
+    "security": 6.5,
+    "society": 8.4
+   },
+   "welfare": [
+    "Kyle Fish",
+    "Patrick Butlin",
+    "Sam Bowman"
+   ]
+  },
+  {
+   "code": "S26",
+   "label": "夏2026",
+   "mentors": 97,
+   "stated": 100,
+   "coverage": "full",
+   "estimated": 0,
+   "center": {
+    "n": 96,
+    "x": 0.317,
+    "x_half90": 0.033,
+    "y": 0.375,
+    "y_half90": 0.025
+   },
+   "empirical": {
+    "n": 68,
+    "center": {
+     "n": 68,
+     "x": 0.277,
+     "x_half90": 0.02,
+     "y": 0.341,
+     "y_half90": 0.016
+    }
+   },
+   "share": {
+    "inside": 20.9,
+    "train": 18.8,
+    "eval": 37.6,
+    "security": 7.0,
+    "society": 14.0
+   },
+   "welfare": [
+    "Kyle Fish",
+    "Patrick Butlin",
+    "Sam Bowman"
+   ]
+  },
+  {
+   "code": "A26",
+   "label": "秋2026",
+   "mentors": 105,
+   "stated": null,
+   "coverage": "unknown",
+   "estimated": 0,
+   "center": {
+    "n": 103,
+    "x": 0.418,
+    "x_half90": 0.037,
+    "y": 0.445,
+    "y_half90": 0.029
+   },
+   "empirical": {
+    "n": 52,
+    "center": {
+     "n": 50,
+     "x": 0.262,
+     "x_half90": 0.021,
+     "y": 0.324,
+     "y_half90": 0.016
+    }
+   },
+   "share": {
+    "inside": 12.7,
+    "train": 15.7,
+    "eval": 27.7,
+    "security": 17.0,
+    "society": 17.4
+   },
+   "welfare": [
+    "Dillon Plunkett",
+    "Kyle Fish",
+    "Rosie Campbell",
+    "Sam Bowman"
+   ]
+  },
+  {
+   "code": "W27",
+   "label": "冬2027",
+   "mentors": 115,
+   "stated": null,
+   "coverage": "unknown",
+   "estimated": 0,
+   "center": {
+    "n": 113,
+    "x": 0.4,
+    "x_half90": 0.037,
+    "y": 0.439,
+    "y_half90": 0.029
+   },
+   "empirical": {
+    "n": 53,
+    "center": {
+     "n": 53,
+     "x": 0.265,
+     "x_half90": 0.018,
+     "y": 0.337,
+     "y_half90": 0.016
+    }
+   },
+   "share": {
+    "inside": 16.6,
+    "train": 15.3,
+    "eval": 29.4,
+    "security": 12.6,
+    "society": 21.1
+   },
+   "welfare": [
+    "Kyle Fish",
+    "Patrick Butlin",
+    "Sam Bowman"
+   ]
+  },
+  {
+   "code": "S27",
+   "label": "夏2027",
+   "mentors": 102,
+   "stated": null,
+   "coverage": "open",
+   "estimated": 0,
+   "center": {
+    "n": 99,
+    "x": 0.407,
+    "x_half90": 0.04,
+    "y": 0.458,
+    "y_half90": 0.032
+   },
+   "empirical": {
+    "n": 52,
+    "center": {
+     "n": 52,
+     "x": 0.293,
+     "x_half90": 0.033,
+     "y": 0.352,
+     "y_half90": 0.025
+    }
+   },
+   "share": {
+    "inside": 17.5,
+    "train": 15.0,
+    "eval": 26.0,
+    "security": 11.3,
+    "society": 26.7
+   },
+   "welfare": [
+    "Charles Beasley",
+    "Dillon Plunkett",
+    "Jeff Sebo",
+    "Patrick Butlin"
+   ]
+  }
+ ],
+ "papers": [
+  {
+   "year": 2023,
+   "n": 23,
+   "share": {
+    "inside": 60.9,
+    "train": 13.0,
+    "eval": 21.7,
+    "security": 0.0,
+    "society": 0.0
+   },
+   "interpretability": 12,
+   "multiagent": 0,
+   "values": 1
+  },
+  {
+   "year": 2024,
+   "n": 45,
+   "share": {
+    "inside": 57.8,
+    "train": 13.3,
+    "eval": 28.9,
+    "security": 0.0,
+    "society": 0.0
+   },
+   "interpretability": 21,
+   "multiagent": 3,
+   "values": 0
+  },
+  {
+   "year": 2025,
+   "n": 84,
+   "share": {
+    "inside": 32.1,
+    "train": 21.4,
+    "eval": 31.0,
+    "security": 3.6,
+    "society": 9.5
+   },
+   "interpretability": 23,
+   "multiagent": 3,
+   "values": 1
+  },
+  {
+   "year": 2026,
+   "n": 98,
+   "share": {
+    "inside": 13.3,
+    "train": 27.6,
+    "eval": 31.6,
+    "security": 3.1,
+    "society": 18.4
+   },
+   "interpretability": 12,
+   "multiagent": 8,
+   "values": 3
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+term,slug,name,track,areas,basis,source
+W23,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:andrew-critch,Andrew Critch,Theory,Structural Risk and Societal Dynamics,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:beth-barnes,Beth Barnes,Empirical,Capability and Propensity Evaluations,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:dan-hendrycks,Dan Hendrycks,Empirical,Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:evan-hubinger,Evan Hubinger,Empirical,Alignment Training Methods; Misalignment Science,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:jesse-clifton,Jesse Clifton,Theory,Agent Foundations; Structural Risk and Societal Dynamics,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:john-wentworth,John Wentworth,Theory,Agent Foundations,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:nate-soares,Nate Soares,Theory,Agent Foundations,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,neel,Neel Nanda,Empirical,AI Control and Monitoring; Interpretability,official,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,evans,Owain Evans,Empirical,Capability and Propensity Evaluations; Misalignment Science,official,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:quintin-pope,Quintin Pope,Theory,Theoretical Alignment and Formal Methods,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:rebecca-gorman,Rebecca Gorman,Theory,Theoretical Alignment and Formal Methods,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,ngo,Richard Ngo,Theory,Agent Foundations,official,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:stuart-armstrong,Stuart Armstrong,Theory,Theoretical Alignment and Formal Methods,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,old:vanessa-kosoy,Vanessa Kosoy,Theory,Agent Foundations,estimated,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,krakovna,Victoria Krakovna,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+W23,hebbar,Vivek Hebbar,Empirical,AI Control and Monitoring; Misalignment Science,official,https://alignmentforum.org/posts/iR4kGzrWEJpXJ39ZB/seri-mats-program-winter-2022-cohort
+S23,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,old:claudia-shi,Claudia Shi,Empirical,Capability and Propensity Evaluations,estimated,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,old:dan-hendrycks,Dan Hendrycks,Empirical,Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,estimated,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,megastream,Ethan Perez,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,old:evan-hubinger,Evan Hubinger,Empirical,Alignment Training Methods; Misalignment Science,estimated,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,old:janus,Janus,Empirical,,estimated,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,old:jeffrey-ladish,Jeffrey Ladish,Empirical,Capability and Propensity Evaluations,estimated,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,old:jesse-clifton,Jesse Clifton,Theory,Agent Foundations; Structural Risk and Societal Dynamics,estimated,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,old:john-wentworth,John Wentworth,Theory,Agent Foundations,estimated,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,sharkey,Lee Sharkey,Empirical,Interpretability; Technical AI Governance,official,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,neel,Neel Nanda,Empirical,AI Control and Monitoring; Interpretability,official,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,old:nicholas-kees-dupuis,Nicholas Kees Dupuis,Empirical,,estimated,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,evans,Owain Evans,Empirical,Capability and Propensity Evaluations; Misalignment Science,official,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,krakovna,Victoria Krakovna,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+S23,hebbar,Vivek Hebbar,Empirical,AI Control and Monitoring; Misalignment Science,official,https://www.lesswrong.com/posts/zwf68YaySvXhWYCdh/mats-summer-2023-retrospective
+W24,old:adria-garriga-alonso,Adrià Garriga Alonso,Empirical,Interpretability,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:andy-zou,Andy Zou,Empirical,Adversarial Robustness and Safeguards,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,cooper-stickland,Asa Cooper Stickland,Empirical,AI Control and Monitoring; Misalignment Science,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,shlegeris,Buck Shlegeris,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+W24,oesterheld,Caspar Oesterheld,Empirical,AI Control and Monitoring; Agent Foundations; Structural Risk and Societal Dynamics,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,murfet,Daniel Murfet (Dan),Empirical,Alignment Training Methods; Interpretability; Theoretical Alignment and Formal Methods,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:david-davidad-dalrymple,David 'davidad' Dalrymple,Theory,Theoretical Alignment and Formal Methods,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,lindner,David Lindner,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:david-rein,David Rein,Empirical,Capability and Propensity Evaluations,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:erik-jenner,Erik Jenner,Empirical,Interpretability,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:evan-hubinger,Evan Hubinger,Empirical,Alignment Training Methods; Misalignment Science,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,ward,Francis Rhys Ward (Rhys),Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science; Technical AI Governance,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:jeffrey-ladish,Jeffrey Ladish,Empirical,Capability and Propensity Evaluations,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:jesse-clifton,Jesse Clifton,Theory,Agent Foundations; Structural Risk and Societal Dynamics,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,hoogland,Jesse Hoogland,Empirical,Interpretability; Misalignment Science,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:jessica-rumbelow,Jessica Rumbelow,Empirical,Interpretability,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:julian-michael,Julian Michael,Empirical,AI Control and Monitoring,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:jeremy-scheurer,Jérémy Scheurer,Empirical,Capability and Propensity Evaluations,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,sharkey,Lee Sharkey,Empirical,Interpretability; Technical AI Governance,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,neel,Neel Nanda,Empirical,AI Control and Monitoring; Interpretability,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,evans,Owain Evans,Empirical,Capability and Propensity Evaluations; Misalignment Science,official,directory
+W24,feng,Shi Feng,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,casper,Stephen Casper (Cas),Policy and Governance,Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+W24,old:vanessa-kosoy,Vanessa Kosoy,Theory,Agent Foundations,estimated,https://www.lesswrong.com/posts/Z87fSrxQb4yLXKcTk/mats-winter-2023-24-retrospective
+S24,shai,Adam Shai,Theory,Interpretability,official,directory
+S24,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,directory
+S24,conmy,Arthur Conmy,Empirical,AI Control and Monitoring; Alignment Training Methods; Interpretability,official,directory
+S24,shlegeris,Buck Shlegeris,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+S24,lindner,David Lindner,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S24,megastream,Ethan Perez,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S24,roger,Fabien Roger,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S24,ward,Francis Rhys Ward (Rhys),Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science; Technical AI Governance,official,directory
+S24,mendel,Jake Mendel,Strategy and Forecasting,Forecasting and Strategy; Founding and Field-Building; Interpretability,official,directory
+S24,hoogland,Jesse Hoogland,Empirical,Interpretability; Misalignment Science,official,directory
+S24,sharkey,Lee Sharkey,Empirical,Interpretability; Technical AI Governance,official,directory
+S24,thiergart,Lisa Thiergart,Systems Security,AI Systems Security; Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
+S24,hobbhahn,Marius Hobbhahn,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Forecasting and Strategy; Misalignment Science,official,directory
+S24,baker,Mauricio Baker,Systems Security,AI Systems Security; Policy and Governance; Technical AI Governance,official,directory
+S24,carroll,Micah Carroll,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science; Structural Risk and Societal Dynamics,official,directory
+S24,neel,Neel Nanda,Empirical,AI Control and Monitoring; Interpretability,official,directory
+S24,evans,Owain Evans,Empirical,Capability and Propensity Evaluations; Misalignment Science,official,directory
+S24,emmons,Scott Emmons,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Agent Foundations; Misalignment Science,official,directory
+S24,feng,Shi Feng,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S24,casper,Stephen Casper (Cas),Policy and Governance,Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
+S24,bengio,Yoshua Bengio,Empirical,AI Control and Monitoring; Agent Foundations; Policy and Governance; Theoretical Alignment and Formal Methods,official,directory
+W25,cloud,Alex Cloud,Empirical,Alignment Training Methods; Interpretability; Misalignment Science,official,directory
+W25,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,directory
+W25,conmy,Arthur Conmy,Empirical,AI Control and Monitoring; Alignment Training Methods; Interpretability,official,directory
+W25,shlegeris,Buck Shlegeris,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+W25,kokotajlo,Daniel Kokotajlo,Strategy and Forecasting,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics; Technical AI Governance,official,directory
+W25,lindner,David Lindner,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W25,lifland,Eli Lifland,Strategy and Forecasting,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+W25,megastream,Ethan Perez,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W25,roger,Fabien Roger,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W25,ward,Francis Rhys Ward (Rhys),Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science; Technical AI Governance,official,directory
+W25,sharkey,Lee Sharkey,Empirical,Interpretability; Technical AI Governance,official,directory
+W25,thiergart,Lisa Thiergart,Systems Security,AI Systems Security; Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
+W25,hobbhahn,Marius Hobbhahn,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Forecasting and Strategy; Misalignment Science,official,directory
+W25,neel,Neel Nanda,Empirical,AI Control and Monitoring; Interpretability,official,directory
+W25,sourbut,Oliver Sourbut (Oly),Empirical,Capability and Propensity Evaluations; Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+W25,evans,Owain Evans,Empirical,Capability and Propensity Evaluations; Misalignment Science,official,directory
+W25,emmons,Scott Emmons,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Agent Foundations; Misalignment Science,official,directory
+W25,casper,Stephen Casper (Cas),Policy and Governance,Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
+S25,shai,Adam Shai,Theory,Interpretability,official,directory
+S25,cloud,Alex Cloud,Empirical,Alignment Training Methods; Interpretability; Misalignment Science,official,directory
+S25,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,mentor-page
+S25,conmy,Arthur Conmy,Empirical,AI Control and Monitoring; Alignment Training Methods; Interpretability,official,directory
+S25,shlegeris,Buck Shlegeris,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+S25,kokotajlo,Daniel Kokotajlo,Strategy and Forecasting,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics; Technical AI Governance,official,directory
+S25,lindner,David Lindner,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S25,lifland,Eli Lifland,Strategy and Forecasting,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+S25,megastream,Ethan Perez,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S25,roger,Fabien Roger,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S25,ward,Francis Rhys Ward (Rhys),Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science; Technical AI Governance,official,directory
+S25,kulp,Gabriel Kulp,Systems Security,AI Systems Security; Technical AI Governance,official,directory
+S25,benton,Joe Benton,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+S25,warr,Keri Warr,Systems Security,AI Systems Security,official,directory
+S25,fish,Kyle Fish,Empirical,AI Welfare; Misalignment Science,official,directory
+S25,sharkey,Lee Sharkey,Empirical,Interpretability; Technical AI Governance,official,directory
+S25,thiergart,Lisa Thiergart,Systems Security,AI Systems Security; Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
+S25,hobbhahn,Marius Hobbhahn,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Forecasting and Strategy; Misalignment Science,official,directory
+S25,phuong,Mary Phuong,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S25,gentzel,Matthew Gentzel,Policy and Governance,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+S25,baker,Mauricio Baker,Systems Security,AI Systems Security; Policy and Governance; Technical AI Governance,official,directory
+S25,carroll,Micah Carroll,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science; Structural Risk and Societal Dynamics,official,directory
+S25,carlini,Nicholas Carlini,Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+S25,sourbut,Oliver Sourbut (Oly),Empirical,Capability and Propensity Evaluations; Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+S25,riechers,Paul Riechers,Theory,Interpretability,official,directory
+S25,ngo,Richard Ngo,Theory,Agent Foundations,official,directory
+S25,bowman,Sam Bowman,Empirical,AI Control and Monitoring; AI Welfare; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S25,marks,Samuel Marks,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+S25,emmons,Scott Emmons,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Agent Foundations; Misalignment Science,official,directory
+S25,mcaleer,Stephen McAleer,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+S25,korbak,Tomek Korbak,Empirical,AI Control and Monitoring; Alignment Training Methods; Misalignment Science,official,directory
+W26,shai,Adam Shai,Theory,Interpretability,official,directory
+W26,cloud,Alex Cloud,Empirical,Alignment Training Methods; Interpretability; Misalignment Science,official,directory
+W26,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,mentor-page
+W26,conmy,Arthur Conmy,Empirical,AI Control and Monitoring; Alignment Training Methods; Interpretability,official,directory
+W26,cooper-stickland,Asa Cooper Stickland,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+W26,shlegeris,Buck Shlegeris,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+W26,ududec,Cozmin Ududec (Coz),Empirical,Capability and Propensity Evaluations,official,directory
+W26,kang,Daniel Kang,Systems Security,AI Systems Security; Biosecurity; Capability and Propensity Evaluations,official,directory
+W26,murfet,Daniel Murfet (Dan),Empirical,Alignment Training Methods; Interpretability; Theoretical Alignment and Formal Methods,official,directory
+W26,lindner,David Lindner,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W26,megastream,Ethan Perez,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W26,roger,Fabien Roger,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W26,ward,Francis Rhys Ward (Rhys),Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science; Technical AI Governance,official,directory
+W26,steinhardt,Jacob Steinhardt,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Forecasting and Strategy; Interpretability,official,directory
+W26,hoogland,Jesse Hoogland,Empirical,Interpretability; Misalignment Science,official,directory
+W26,benton,Joe Benton,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+W26,warr,Keri Warr,Systems Security,AI Systems Security,official,directory
+W26,fish,Kyle Fish,Empirical,AI Welfare; Misalignment Science,official,directory
+W26,righetti,Luca Righetti,Biosecurity,AI Systems Security; Adversarial Robustness and Safeguards; Biosecurity,official,directory
+W26,hobbhahn,Marius Hobbhahn,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Forecasting and Strategy; Misalignment Science,official,directory
+W26,phuong,Mary Phuong,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W26,fitzgerald,McKenna Fitzgerald,Policy and Governance,Policy and Governance,official,directory
+W26,kinniment,Megan Kinniment,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations,official,directory
+W26,carroll,Micah Carroll,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science; Structural Risk and Societal Dynamics,official,directory
+W26,chen,Michael Chen,Policy and Governance,Capability and Propensity Evaluations; Policy and Governance; Technical AI Governance,official,directory
+W26,neel,Neel Nanda,Empirical,AI Control and Monitoring; Interpretability,official,mentor-page
+W26,chowdhury,Neil Chowdhury,Empirical,Capability and Propensity Evaluations; Interpretability; Misalignment Science,official,directory
+W26,carlini,Nicholas Carlini,Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+W26,richardson,Oliver Richardson (Oli),Empirical,AI Control and Monitoring; Agent Foundations; Theoretical Alignment and Formal Methods,official,directory
+W26,butlin,Patrick Butlin,Theory,AI Welfare,official,directory
+W26,riechers,Paul Riechers,Theory,Interpretability,official,directory
+W26,ngo,Richard Ngo,Theory,Agent Foundations,official,directory
+W26,bowman,Sam Bowman,Empirical,AI Control and Monitoring; AI Welfare; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W26,marks,Samuel Marks,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+W26,schwettmann,Sarah Schwettmann,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Interpretability; Misalignment Science,official,directory
+W26,emmons,Scott Emmons,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Agent Foundations; Misalignment Science,official,directory
+W26,feng,Shi Feng,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W26,casper,Stephen Casper (Cas),Policy and Governance,Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
+W26,mcaleer,Stephen McAleer,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+W26,krakovna,Victoria Krakovna,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,demski,Abram Demski,Theory,Agent Foundations; Theoretical Alignment and Formal Methods,official,directory
+S26,kaufman,Adam Kaufman,Empirical,AI Control and Monitoring,official,directory
+S26,shai,Adam Shai,Theory,Interpretability,official,directory
+S26,cooney,Alan Cooney,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations,official,directory
+S26,westover,Alek Westover,Empirical,AI Control and Monitoring; Alignment Training Methods; Forecasting and Strategy; Misalignment Science,official,directory
+S26,cloud,Alex Cloud,Empirical,Alignment Training Methods; Interpretability; Misalignment Science,official,directory
+S26,mallen,Alex Mallen,Empirical,AI Control and Monitoring; Forecasting and Strategy; Interpretability; Misalignment Science; Theoretical Alignment and Formal Methods,official,directory
+S26,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,mentor-page
+S26,meinke,Alexander Meinke (Alex),Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,souly,Alexandra Souly (Alex),Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,carlier,Alexis Carlier,Systems Security,AI Systems Security; Capability and Propensity Evaluations; Policy and Governance,official,directory
+S26,conmy,Arthur Conmy,Empirical,AI Control and Monitoring; Alignment Training Methods; Interpretability,official,directory
+S26,bhatt,Aryan Bhatt,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+S26,cooper-stickland,Asa Cooper Stickland,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+S26,shlegeris,Buck Shlegeris,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,mentor-page
+S26,rushing,Cody Rushing,Empirical,AI Control and Monitoring; Forecasting and Strategy; Interpretability,official,directory
+S26,ududec,Cozmin Ududec (Coz),Empirical,Capability and Propensity Evaluations,official,directory
+S26,trout,Cristian Trout,Policy and Governance,Forecasting and Strategy; Policy and Governance,official,directory
+S26,fornasiere,Damiano Fornasiere,Empirical,Capability and Propensity Evaluations; Interpretability; Misalignment Science,official,directory
+S26,mossing,Dan Mossing,Empirical,Interpretability; Misalignment Science,official,directory
+S26,murfet,Daniel Murfet (Dan),Empirical,Alignment Training Methods; Interpretability; Theoretical Alignment and Formal Methods,official,directory
+S26,veiga,David Peinador Veiga,Biosecurity,Adversarial Robustness and Safeguards; Biosecurity; Capability and Propensity Evaluations,official,directory
+S26,sam,Dylan Sam,Empirical,AI Control and Monitoring; Alignment Training Methods,official,directory
+S26,neyman,Eric Neyman,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+S26,winsor,Eric Winsor,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+S26,megastream,Ethan Perez,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,mentor-page
+S26,roger,Fabien Roger,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,heide,Fynn Heide,Policy and Governance,Policy and Governance; Technical AI Governance,official,directory
+S26,kulp,Gabriel Kulp,Systems Security,AI Systems Security; Technical AI Governance,official,directory
+S26,abel,Gary Abel,Biosecurity,Adversarial Robustness and Safeguards; Biosecurity,official,directory
+S26,robinson,George Robinson,Theory,Interpretability,official,directory
+S26,giglemiani,Giorgi Giglemiani,Empirical,Adversarial Robustness and Safeguards; Interpretability,official,directory
+S26,kollmer,Greg Kollmer,Systems Security,AI Systems Security; Technical AI Governance,official,directory
+S26,he,He He,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,duan,Isabella Duan,Policy and Governance,Policy and Governance; Technical AI Governance,official,directory
+S26,lindsey,Jack Lindsey,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+S26,hilton,Jacob Hilton,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+S26,merizian,Jacob Merizian,Empirical,AI Control and Monitoring; Misalignment Science; Technical AI Governance,official,directory
+S26,steinhardt,Jacob Steinhardt,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Forecasting and Strategy; Interpretability,official,directory
+S26,lucassen,James Lucassen,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+S26,falet,Jean-Pierre Falet,Empirical,AI Control and Monitoring; Agent Foundations; Theoretical Alignment and Formal Methods,official,directory
+S26,hoogland,Jesse Hoogland,Empirical,Interpretability; Misalignment Science,official,directory
+S26,benton,Joe Benton,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+S26,stastny,Julian Stastny,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+S26,warr,Keri Warr,Systems Security,AI Systems Security,official,directory
+S26,dvijotham,Krishnamurthy Dvijotham (Dj),Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Theoretical Alignment and Formal Methods,official,directory
+S26,ronn,Kristian Rönn,Systems Security,AI Systems Security; Structural Risk and Societal Dynamics; Technical AI Governance,official,directory
+S26,fish,Kyle Fish,Empirical,AI Welfare; Misalignment Science,official,directory
+S26,righetti,Luca Righetti,Biosecurity,AI Systems Security; Adversarial Robustness and Safeguards; Biosecurity,official,directory
+S26,andriushchenko,Maksym Andriushchenko,Empirical,AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+S26,rondeau,Marc-Antoine Rondeau,Empirical,AI Control and Monitoring; Agent Foundations; Capability and Propensity Evaluations; Interpretability,official,directory
+S26,hobbhahn,Marius Hobbhahn,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Forecasting and Strategy; Misalignment Science,official,directory
+S26,phuong,Mary Phuong,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,gentzel,Matthew Gentzel,Policy and Governance,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+S26,baker,Mauricio Baker,Systems Security,AI Systems Security; Policy and Governance; Technical AI Governance,official,directory
+S26,kinniment,Megan Kinniment,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations,official,directory
+S26,carroll,Micah Carroll,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science; Structural Risk and Societal Dynamics,official,directory
+S26,chen,Michael Chen,Policy and Governance,Capability and Propensity Evaluations; Policy and Governance; Technical AI Governance,official,directory
+S26,winer,Michael Winer (Mike),Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+S26,nasr,Milad Nasr,Empirical,AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+S26,wang,Miles Wang,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Biosecurity; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,bronzi,Mirko Bronzi,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+S26,neel,Neel Nanda,Empirical,AI Control and Monitoring; Interpretability,official,mentor-page
+S26,parikh,Neev Parikh,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,carlini,Nicholas Carlini,Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+S26,richardson,Oliver Richardson (Oli),Empirical,AI Control and Monitoring; Agent Foundations; Theoretical Alignment and Formal Methods,official,directory
+S26,sourbut,Oliver Sourbut (Oly),Empirical,Capability and Propensity Evaluations; Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+S26,butlin,Patrick Butlin,Theory,AI Welfare,official,directory
+S26,riechers,Paul Riechers,Theory,Interpretability,official,directory
+S26,henderson,Peter Henderson,Empirical,Adversarial Robustness and Safeguards; Alignment Training Methods; Capability and Propensity Evaluations; Policy and Governance; Structural Risk and Societal Dynamics; Technical AI Governance,official,directory
+S26,wildeford,Peter Wildeford,Policy and Governance,Forecasting and Strategy; Policy and Governance,official,directory
+S26,st-charles,Pierre-Luc St-Charles,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+S26,ngo,Richard Ngo,Theory,Agent Foundations,official,directory
+S26,kirk,Robert Kirk,Empirical,Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,grosse,Roger Grosse,Empirical,Adversarial Robustness and Safeguards; Alignment Training Methods; Interpretability; Misalignment Science,official,directory
+S26,greenblatt,Ryan Greenblatt,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+S26,siddiqui,Saad Siddiqui,Policy and Governance,Policy and Governance; Technical AI Governance,official,directory
+S26,bowman,Sam Bowman,Empirical,AI Control and Monitoring; AI Welfare; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,marks,Samuel Marks,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+S26,price,Sara Price,Empirical,Adversarial Robustness and Safeguards; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,schwettmann,Sarah Schwettmann,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Interpretability; Misalignment Science,official,directory
+S26,emmons,Scott Emmons,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Agent Foundations; Misalignment Science,official,directory
+S26,donoughe,Seth Donoughe,Empirical,Adversarial Robustness and Safeguards; Biosecurity; Capability and Propensity Evaluations,official,directory
+S26,feng,Shi Feng,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,casper,Stephen Casper (Cas),Policy and Governance,Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
+S26,mcaleer,Stephen McAleer,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+S26,arx,Sydney Von Arx,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,korbak,Tomek Korbak,Empirical,AI Control and Monitoring; Alignment Training Methods; Misalignment Science,official,directory
+S26,bricken,Trenton Bricken,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+S26,tracy,Tyler Tracy,Empirical,AI Control and Monitoring,official,directory
+S26,lecomte,Victor Lecomte,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+S26,krakovna,Victoria Krakovna,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+S26,hebbar,Vivek Hebbar,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+S26,wilson-wu,Wilson Wu,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+S26,davies,Xander Davies,Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+S26,bengio,Yoshua Bengio,Empirical,AI Control and Monitoring; Agent Foundations; Policy and Governance; Theoretical Alignment and Formal Methods,official,directory
+S26,majid,Zainab Ali Majid (Zainab),Systems Security,AI Systems Security; Capability and Propensity Evaluations,official,directory
+A26,kaufman,Adam Kaufman,Empirical,AI Control and Monitoring,official,directory
+A26,richards,Adin Richards,Biosecurity,Biosecurity; Forecasting and Strategy; Policy and Governance,official,directory
+A26,jagadeesh,Akshay Jagadeesh,Empirical,Alignment Training Methods; Capability and Propensity Evaluations,official,directory
+A26,westover,Alek Westover,Empirical,AI Control and Monitoring; Alignment Training Methods; Forecasting and Strategy; Misalignment Science,official,directory
+A26,chan,Alex Chan,Systems Security,AI Systems Security; Capability and Propensity Evaluations,official,directory
+A26,cloud,Alex Cloud,Empirical,Alignment Training Methods; Interpretability; Misalignment Science,official,directory
+A26,mallen,Alex Mallen,Empirical,AI Control and Monitoring; Forecasting and Strategy; Interpretability; Misalignment Science; Theoretical Alignment and Formal Methods,official,directory
+A26,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,mentor-page
+A26,meinke,Alexander Meinke (Alex),Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+A26,souly,Alexandra Souly (Alex),Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+A26,patel,Aman Patel,Biosecurity,Biosecurity; Forecasting and Strategy,official,directory
+A26,friedman,Anjay Friedman,Systems Security,AI Systems Security; Policy and Governance; Technical AI Governance,official,directory
+A26,bhatt,Aryan Bhatt,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+A26,kleefeldt,Askar Kleefeldt,Biosecurity,Biosecurity; Policy and Governance,official,directory
+A26,bateman,Ben Bateman,Strategy and Forecasting,Founding and Field-Building,official,directory
+A26,varjavand,Bijan Varjavand,Empirical,Adversarial Robustness and Safeguards,official,directory
+A26,shlegeris,Buck Shlegeris,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,mentor-page
+A26,cohen,Byron Cohen,Biosecurity,Adversarial Robustness and Safeguards; Biosecurity; Capability and Propensity Evaluations; Policy and Governance,official,directory
+A26,petty,Charles Petty (Charlie),Founding and Field-Building,Biosecurity; Founding and Field-Building,official,directory
+A26,whittaker,Charles Whittaker (Charlie),Biosecurity,Biosecurity; Policy and Governance,official,directory
+A26,chris-ganje,Chris Ganje,Biosecurity,Biosecurity,official,directory
+A26,choo,Christopher Choquette Choo,Empirical,AI Systems Security; Adversarial Robustness and Safeguards; Alignment Training Methods; Capability and Propensity Evaluations,official,directory
+A26,rushing,Cody Rushing,Empirical,AI Control and Monitoring; Forecasting and Strategy; Interpretability,official,directory
+A26,fornasiere,Damiano Fornasiere,Empirical,Capability and Propensity Evaluations; Interpretability; Misalignment Science,official,directory
+A26,kang,Daniel Kang,Systems Security,AI Systems Security; Biosecurity; Capability and Propensity Evaluations,official,directory
+A26,kokotajlo,Daniel Kokotajlo,Strategy and Forecasting,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics; Technical AI Governance,official,directory
+A26,veiga,David Peinador Veiga,Biosecurity,Adversarial Robustness and Safeguards; Biosecurity; Capability and Propensity Evaluations,official,directory
+A26,erwan,Dewi Erwan,Founding and Field-Building,Founding and Field-Building,official,directory
+A26,plunkett,Dillon Plunkett,Empirical,AI Welfare; Interpretability,official,directory
+A26,sam,Dylan Sam,Empirical,AI Control and Monitoring; Alignment Training Methods,official,directory
+A26,lifland,Eli Lifland,Strategy and Forecasting,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+A26,esben-kran,Esben Kran,Founding and Field-Building,Capability and Propensity Evaluations; Founding and Field-Building,official,directory
+A26,megastream,Ethan Perez,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,mentor-page
+A26,fields,Evan Fields,Biosecurity,Biosecurity,official,directory
+A26,wu,Gabe Wu,Empirical,Adversarial Robustness and Safeguards; Alignment Training Methods; Interpretability; Misalignment Science,official,directory
+A26,abel,Gary Abel,Biosecurity,Adversarial Robustness and Safeguards; Biosecurity,official,directory
+A26,ralston,Geoff Ralston,Founding and Field-Building,Founding and Field-Building,official,directory
+A26,robinson,George Robinson,Theory,Interpretability,official,directory
+A26,mir,Hani Mir,Empirical,,official,directory
+A26,etinger,Isak Czeresnia Etinger,Empirical,,official,directory
+A26,lindsey,Jack Lindsey,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+A26,hilton,Jacob Hilton,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+A26,mendel,Jake Mendel,Strategy and Forecasting,Forecasting and Strategy; Founding and Field-Building; Interpretability,official,directory
+A26,james-campbell,James Campbell,Empirical,Alignment Training Methods; Interpretability; Misalignment Science,official,directory
+A26,lucassen,James Lucassen,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+A26,schmitt,Janika Schmitt,Biosecurity,Biosecurity; Policy and Governance,official,directory
+A26,wolfe,Jason Wolfe,Empirical,Alignment Training Methods; Misalignment Science,official,directory
+A26,gotting,Jasper Götting,Biosecurity,Biosecurity; Capability and Propensity Evaluations,official,directory
+A26,falet,Jean-Pierre Falet,Empirical,AI Control and Monitoring; Agent Foundations; Theoretical Alignment and Formal Methods,official,directory
+A26,benton,Joe Benton,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+A26,millman,Joseph Millman,Empirical,AI Systems Security,official,directory
+A26,uribe,Juan Felipe Ceron Uribe,Empirical,Adversarial Robustness and Safeguards; Alignment Training Methods,official,directory
+A26,stastny,Julian Stastny,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+A26,kaiwen-wang,Kaiwen Wang,Empirical,Adversarial Robustness and Safeguards; Alignment Training Methods,official,directory
+A26,warr,Keri Warr,Systems Security,AI Systems Security,official,directory
+A26,fish,Kyle Fish,Empirical,AI Welfare; Misalignment Science,official,directory
+A26,thiergart,Lisa Thiergart,Systems Security,AI Systems Security; Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
+A26,righetti,Luca Righetti,Biosecurity,AI Systems Security; Adversarial Robustness and Safeguards; Biosecurity,official,directory
+A26,schmuck,Lucas Le Merlus Schmuck,Strategy and Forecasting,Forecasting and Strategy; Founding and Field-Building,official,directory
+A26,cosio,Luis Cosio (Cosio),Systems Security,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Technical AI Governance,official,directory
+A26,drago,Luke Drago,Strategy and Forecasting,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+A26,trebacz,Maja Trebacz,Empirical,AI Control and Monitoring; Alignment Training Methods,official,directory
+A26,andriushchenko,Maksym Andriushchenko,Empirical,AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+A26,manu-shivakumara,Manu Shivakumara,Biosecurity,Biosecurity,official,directory
+A26,baker,Mauricio Baker,Systems Security,AI Systems Security; Policy and Governance; Technical AI Governance,official,directory
+A26,nadeau,Max Nadeau,Strategy and Forecasting,Forecasting and Strategy; Founding and Field-Building; Interpretability,official,directory
+A26,winer,Michael Winer (Mike),Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+A26,mccormick,Mike McCormick,Founding and Field-Building,AI Systems Security; Founding and Field-Building,official,directory
+A26,bronzi,Mirko Bronzi,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+A26,nelly-mak,Nelly Mak,Biosecurity,Biosecurity; Capability and Propensity Evaluations,official,directory
+A26,carlini,Nicholas Carlini,Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+A26,fitz,Nick Fitz (Nick),Founding and Field-Building,Founding and Field-Building,official,directory
+A26,ammann,Nora Ammann,Founding and Field-Building,Agent Foundations; Founding and Field-Building; Structural Risk and Societal Dynamics; Technical AI Governance; Theoretical Alignment and Formal Methods,official,directory
+A26,crook,Oliver Crook (Olly),Biosecurity,Biosecurity; Policy and Governance; Technical AI Governance,official,directory
+A26,richardson,Oliver Richardson (Oli),Empirical,AI Control and Monitoring; Agent Foundations; Theoretical Alignment and Formal Methods,official,directory
+A26,matthews,Ollie Matthews,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+A26,christiano,Paul Christiano,Theory,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Interpretability; Technical AI Governance; Theoretical Alignment and Formal Methods,official,directory
+A26,maham,Pegah Maham,Policy and Governance,AI Systems Security; Forecasting and Strategy; Policy and Governance; Technical AI Governance,official,directory
+A26,kirk,Robert Kirk,Empirical,Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+A26,dean,Romeo Dean,Strategy and Forecasting,AI Systems Security; Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics; Technical AI Governance,official,directory
+A26,campbell,Rosie Campbell,Founding and Field-Building,AI Welfare; Founding and Field-Building,official,directory
+A26,matican,Ross Matican,Founding and Field-Building,AI Systems Security; Biosecurity; Founding and Field-Building,official,directory
+A26,laine,Rudolf Laine,Strategy and Forecasting,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+A26,greenblatt,Ryan Greenblatt,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+A26,arnesen,Sam Arnesen,Empirical,AI Control and Monitoring; Alignment Training Methods,official,directory
+A26,bowman,Sam Bowman,Empirical,AI Control and Monitoring; AI Welfare; Capability and Propensity Evaluations; Misalignment Science,official,directory
+A26,marks,Samuel Marks,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+A26,price,Sara Price,Empirical,Adversarial Robustness and Safeguards; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+A26,oehm,Sebastian Oehm,Biosecurity,Biosecurity; Policy and Governance,official,directory
+A26,casper,Stephen Casper (Cas),Policy and Governance,Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,mentor-page
+A26,mcaleer,Stephen McAleer,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+A26,dev,Sunishchal Dev (Dev),Biosecurity,Biosecurity; Capability and Propensity Evaluations,official,directory
+A26,weij,Teun van der Weij,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+A26,larsen,Thomas Larsen,Strategy and Forecasting,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+A26,tour,Tom Dupre la Tour,Empirical,Interpretability; Misalignment Science,official,directory
+A26,bricken,Trenton Bricken,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+A26,tracy,Tyler Tracy,Empirical,AI Control and Monitoring,official,directory
+A26,turan,Vehbi Deger Turan (Deger),Founding and Field-Building,Forecasting and Strategy; Founding and Field-Building; Structural Risk and Societal Dynamics,official,directory
+A26,lecomte,Victor Lecomte,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+A26,krakovna,Victoria Krakovna,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+A26,hebbar,Vivek Hebbar,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+A26,wilson-wu,Wilson Wu,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+A26,qi,Xiangyu Qi,Empirical,AI Systems Security; Adversarial Robustness and Safeguards; Alignment Training Methods,official,directory
+A26,bengio,Yoshua Bengio,Empirical,AI Control and Monitoring; Agent Foundations; Policy and Governance; Theoretical Alignment and Formal Methods,official,directory
+A26,majid,Zainab Ali Majid (Zainab),Systems Security,AI Systems Security; Capability and Propensity Evaluations,official,directory
+W27,abhishek-mishra,Abhishek Mishra,Biosecurity,AI Control and Monitoring; Biosecurity; Capability and Propensity Evaluations,official,directory
+W27,kaufman,Adam Kaufman,Empirical,AI Control and Monitoring,official,directory
+W27,shai,Adam Shai,Theory,Interpretability,official,directory
+W27,richards,Adin Richards,Biosecurity,Biosecurity; Forecasting and Strategy; Policy and Governance,official,directory
+W27,westover,Alek Westover,Empirical,AI Control and Monitoring; Alignment Training Methods; Forecasting and Strategy; Misalignment Science,official,directory
+W27,cloud,Alex Cloud,Empirical,Alignment Training Methods; Interpretability; Misalignment Science,official,mentor-page
+W27,alex-holness-tofts,Alex Holness-Tofts,Founding and Field-Building,Founding and Field-Building,official,directory
+W27,kleinman,Alex Kleinman,Biosecurity,Biosecurity; Capability and Propensity Evaluations,official,directory
+W27,mallen,Alex Mallen,Empirical,AI Control and Monitoring; Forecasting and Strategy; Interpretability; Misalignment Science; Theoretical Alignment and Formal Methods,official,directory
+W27,turner,Alex Turner,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,mentor-page
+W27,meinke,Alexander Meinke (Alex),Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W27,souly,Alexandra Souly (Alex),Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W27,lamerton,Alfie Lamerton,Empirical,Structural Risk and Societal Dynamics; Technical AI Governance,official,directory
+W27,patel,Aman Patel,Biosecurity,Biosecurity; Forecasting and Strategy,official,directory
+W27,andrew-saxe,Andrew Saxe,Theory,Interpretability,official,directory
+W27,friedman,Anjay Friedman,Systems Security,AI Systems Security; Policy and Governance; Technical AI Governance,official,directory
+W27,bhatt,Aryan Bhatt,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+W27,kleefeldt,Askar Kleefeldt,Biosecurity,Biosecurity; Policy and Governance,official,directory
+W27,bryce-cai,Bryce Cai,Biosecurity,Biosecurity; Capability and Propensity Evaluations,official,directory
+W27,shlegeris,Buck Shlegeris,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,mentor-page
+W27,oesterheld,Caspar Oesterheld,Empirical,AI Control and Monitoring; Agent Foundations; Structural Risk and Societal Dynamics,official,directory
+W27,chris-ganje,Chris Ganje,Biosecurity,Biosecurity,official,directory
+W27,rushing,Cody Rushing,Empirical,AI Control and Monitoring; Forecasting and Strategy; Interpretability,official,directory
+W27,coleman-breen,Coleman Breen,Biosecurity,Biosecurity; Capability and Propensity Evaluations; Policy and Governance,official,directory
+W27,ududec,Cozmin Ududec (Coz),Empirical,Capability and Propensity Evaluations,official,directory
+W27,fornasiere,Damiano Fornasiere,Empirical,Capability and Propensity Evaluations; Interpretability; Misalignment Science,official,directory
+W27,binder,Damon Binder,Biosecurity,Biosecurity; Capability and Propensity Evaluations; Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+W27,kang,Daniel Kang,Systems Security,AI Systems Security; Biosecurity; Capability and Propensity Evaluations,official,directory
+W27,banerjee,Dave Banerjee,Policy and Governance,AI Systems Security; Policy and Governance; Structural Risk and Societal Dynamics; Technical AI Governance,official,directory
+W27,africa,David Demitri Africa,Empirical,Alignment Training Methods; Capability and Propensity Evaluations; Interpretability; Misalignment Science,official,directory
+W27,duvenaud,David Duvenaud,Strategy and Forecasting,Forecasting and Strategy; Structural Risk and Societal Dynamics,official,directory
+W27,veiga,David Peinador Veiga,Biosecurity,Adversarial Robustness and Safeguards; Biosecurity; Capability and Propensity Evaluations,official,directory
+W27,sam,Dylan Sam,Empirical,AI Control and Monitoring; Alignment Training Methods,official,directory
+W27,esben-kran,Esben Kran,Founding and Field-Building,Capability and Propensity Evaluations; Founding and Field-Building,official,directory
+W27,megastream,Ethan Perez,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,mentor-page
+W27,roger,Fabien Roger,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,mentor-page
+W27,ward,Francis Rhys Ward (Rhys),Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science; Technical AI Governance,official,mentor-page
+W27,kulp,Gabriel Kulp,Systems Security,AI Systems Security; Technical AI Governance,official,directory
+W27,abel,Gary Abel,Biosecurity,Adversarial Robustness and Safeguards; Biosecurity,official,directory
+W27,robinson,George Robinson,Theory,Interpretability,official,directory
+W27,giglemiani,Giorgi Giglemiani,Empirical,Adversarial Robustness and Safeguards; Interpretability,official,directory
+W27,bohm,Griff Bohm,Founding and Field-Building,Founding and Field-Building,official,directory
+W27,guy,Guy,Systems Security,AI Systems Security,official,directory
+W27,lindsey,Jack Lindsey,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+W27,hilton,Jacob Hilton,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+W27,jacob-kaffey,Jacob Kaffey,Biosecurity,Biosecurity,official,directory
+W27,lucassen,James Lucassen,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+W27,betley,Jan Betley,Empirical,Misalignment Science,official,directory
+W27,wehner,Jan Wehner,Policy and Governance,AI Control and Monitoring; AI Systems Security; Technical AI Governance,official,directory
+W27,falet,Jean-Pierre Falet,Empirical,AI Control and Monitoring; Agent Foundations; Theoretical Alignment and Formal Methods,official,directory
+W27,benton,Joe Benton,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+W27,torres,Joe Torres,Biosecurity,Biosecurity; Capability and Propensity Evaluations,official,directory
+W27,kwon,Joseph Kwon (Joe),Policy and Governance,Policy and Governance; Technical AI Governance,official,directory
+W27,engels,Joshua Engels (Josh),Empirical,AI Control and Monitoring; Interpretability,official,directory
+W27,stastny,Julian Stastny,Empirical,AI Control and Monitoring; Forecasting and Strategy; Misalignment Science,official,directory
+W27,fish,Kyle Fish,Empirical,AI Welfare; Misalignment Science,official,directory
+W27,koessler,Leonie Koessler,Policy and Governance,Policy and Governance; Technical AI Governance,official,directory
+W27,thiergart,Lisa Thiergart,Systems Security,AI Systems Security; Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
+W27,cosio,Luis Cosio (Cosio),Systems Security,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Technical AI Governance,official,directory
+W27,andriushchenko,Maksym Andriushchenko,Empirical,AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+W27,hobbhahn,Marius Hobbhahn,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Forecasting and Strategy; Misalignment Science,official,mentor-page
+W27,gentzel,Matthew Gentzel,Policy and Governance,Forecasting and Strategy; Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+W27,baker,Mauricio Baker,Systems Security,AI Systems Security; Policy and Governance; Technical AI Governance,official,directory
+W27,fitzgerald,McKenna Fitzgerald,Policy and Governance,Policy and Governance,official,directory
+W27,carroll,Micah Carroll,Empirical,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science; Structural Risk and Societal Dynamics,official,directory
+W27,chen,Michael Chen,Policy and Governance,Capability and Propensity Evaluations; Policy and Governance; Technical AI Governance,official,directory
+W27,winer,Michael Winer (Mike),Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+W27,brundage,Miles Brundage (Miles),Policy and Governance,Policy and Governance; Technical AI Governance,official,directory
+W27,bronzi,Mirko Bronzi,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+W27,nathan-lambert,Nathan Lambert,Empirical,Alignment Training Methods,official,directory
+W27,neel,Neel Nanda,Empirical,AI Control and Monitoring; Interpretability,official,mentor-page
+W27,chowdhury,Neil Chowdhury,Empirical,Capability and Propensity Evaluations; Interpretability; Misalignment Science,official,directory
+W27,nelly-mak,Nelly Mak,Biosecurity,Biosecurity; Capability and Propensity Evaluations,official,directory
+W27,carlini,Nicholas Carlini,Empirical,AI Control and Monitoring; AI Systems Security; Adversarial Robustness and Safeguards; Capability and Propensity Evaluations,official,directory
+W27,fitz,Nick Fitz (Nick),Founding and Field-Building,Founding and Field-Building,official,directory
+W27,nischal-mainali-nisch,Nischal Mainali (Nisch),Theory,Interpretability,official,directory
+W27,crook,Oliver Crook (Olly),Biosecurity,Biosecurity; Policy and Governance; Technical AI Governance,official,directory
+W27,oliver-habryka,Oliver Habryka,Founding and Field-Building,Forecasting and Strategy; Founding and Field-Building,official,directory
+W27,richardson,Oliver Richardson (Oli),Empirical,AI Control and Monitoring; Agent Foundations; Theoretical Alignment and Formal Methods,official,directory
+W27,aarne,Onni Aarne,Policy and Governance,Policy and Governance; Structural Risk and Societal Dynamics; Technical AI Governance,official,directory
+W27,orr-paradise-orr,Orr Paradise (Orr),Theory,,official,directory
+W27,evans,Owain Evans,Empirical,Capability and Propensity Evaluations; Misalignment Science,official,mentor-page
+W27,paskov,Patricia Paskov (Trish),Policy and Governance,Capability and Propensity Evaluations; Policy and Governance; Technical AI Governance,official,directory
+W27,butlin,Patrick Butlin,Theory,AI Welfare,official,directory
+W27,christiano,Paul Christiano,Theory,AI Control and Monitoring; Alignment Training Methods; Capability and Propensity Evaluations; Interpretability; Technical AI Governance; Theoretical Alignment and Formal Methods,official,directory
+W27,riechers,Paul Riechers,Theory,Interpretability,official,directory
+W27,peter-peneder,Peter Peneder,Biosecurity,Biosecurity; Capability and Propensity Evaluations,official,directory
+W27,wildeford,Peter Wildeford,Policy and Governance,Forecasting and Strategy; Policy and Governance,official,directory
+W27,douglas,Raymond Douglas,Strategy and Forecasting,Forecasting and Strategy; Structural Risk and Societal Dynamics,official,directory
+W27,ngo,Richard Ngo,Theory,Agent Foundations,official,directory
+W27,kirk,Robert Kirk,Empirical,Adversarial Robustness and Safeguards; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W27,bowman,Sam Bowman,Empirical,AI Control and Monitoring; AI Welfare; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W27,maheshwari,Sambhav Maheshwari,Policy and Governance,Policy and Governance; Technical AI Governance,official,directory
+W27,hammond,Samuel Hammond,Policy and Governance,Policy and Governance; Structural Risk and Societal Dynamics,official,directory
+W27,marks,Samuel Marks,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+W27,price,Sara Price,Empirical,Adversarial Robustness and Safeguards; Alignment Training Methods; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W27,oehm,Sebastian Oehm,Biosecurity,Biosecurity; Policy and Governance,official,directory
+W27,shafi-goldwasser-shafi,Shafi Goldwasser (Shafi),Theory,Theoretical Alignment and Formal Methods,official,directory
+W27,feng,Shi Feng,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W27,shoshannah-tekofsky,Shoshannah Tekofsky,Empirical,Capability and Propensity Evaluations,official,directory
+W27,casper,Stephen Casper (Cas),Policy and Governance,Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,mentor-page
+W27,mcaleer,Stephen McAleer,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
+W27,dev,Sunishchal Dev (Dev),Biosecurity,Biosecurity; Capability and Propensity Evaluations,official,directory
+W27,arx,Sydney Von Arx,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W27,weij,Teun van der Weij,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W27,webster,Toby Webster,Biosecurity,Biosecurity,official,directory
+W27,korbak,Tomek Korbak,Empirical,AI Control and Monitoring; Alignment Training Methods; Misalignment Science,official,directory
+W27,bricken,Trenton Bricken,Empirical,AI Control and Monitoring; Interpretability; Misalignment Science,official,directory
+W27,tracy,Tyler Tracy,Empirical,AI Control and Monitoring,official,directory
+W27,lecomte,Victor Lecomte,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+W27,krakovna,Victoria Krakovna,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,mentor-page
+W27,hebbar,Vivek Hebbar,Empirical,AI Control and Monitoring; Misalignment Science,official,directory
+W27,wilson-wu,Wilson Wu,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
+W27,yawen-duan,Yawen Duan,Policy and Governance,Capability and Propensity Evaluations; Policy and Governance; Technical AI Governance,official,directory
+W27,bengio,Yoshua Bengio,Empirical,AI Control and Monitoring; Agent Foundations; Policy and Governance; Theoretical Alignment and Formal Methods,official,directory

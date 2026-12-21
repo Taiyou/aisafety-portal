@@ -6,7 +6,7 @@ https://taiyou.github.io/aisafety-portal/ は、AI safety を学び、研究に�
 |---|---|---|
 | `explorer.html` 論文エクスプローラ | 手選びの論文一覧（下記）＋ arXiv新着（直近30日） | arXiv新着は毎週自動 |
 | `trends.html` 用語集 | 用語28語の解説と arXiv での四半期ごとの出現頻度 | 毎月自動 |
-| `mats.html` MATSの分析 | MATS 夏2027の全ストリームの位置（2軸の地図）、テーマ別の一覧（AI福祉・幸福／価値バイアス・多元性／マルチエージェント）、コミュニティビルダー、メンター一覧 | 手動（`data/mats_summer2027.json`） |
+| `mats.html` MATSの分析 | MATS 夏2027の全ストリームの位置（2軸の地図）、テーマ別の一覧（AI福祉・幸福／価値バイアス・多元性／マルチエージェント）、コミュニティビルダー、メンター一覧、冬2023からの話題の重心の動き | 手動（`data/mats_summer2027.json`・`data/mats_history.csv`） |
 | `explorer.html?collection=classic` 古典・重要論文 | 手選びの一覧。被引用数（Semantic Scholar）とリンク切れの確認 | 被引用数・リンクは毎週自動 |
 | `resources.html` 入門資料 | 研究会のおすすめ（手選び）＋ AISafety.com のコース・読書リスト | 毎週自動 |
 | `fellowships.html` フェローシップ | AISafety.com の研修・フェローシップ一覧（募集中・募集前・締切） | 毎週自動 |
@@ -37,11 +37,13 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 - テスト（ネットワークなし）：`python3 -m unittest discover tests`
 
 ## MATSの分析（`mats.html`）
-`data/mats_summer2027.json` だけを読みます。自動更新はなく、matsprogram.org の夏2027ページを見て手で直します（`meta.retrieved_on` も更新）。
+ストリームとメンターは `data/mats_summer2027.json`、過去の回との比較は `data/mats_history.json` を読みます。自動更新はなく、matsprogram.org の夏2027ページを見て手で直します（`meta.retrieved_on` も更新）。
 - `mentors`：公式ページの所属・肩書き・トラック・研究領域。`new_since_1217` は2026-12-17の一覧（40人）になかった人。
 - `streams`：`summary` は募集文の要約。`x`（0＝モデルの内部・理論 → 1＝社会・ガバナンス）、`y`（0＝単一のモデル → 1＝複数のエージェント・集団）は**解釈**です。`position` が `carried` なら以前メンターごとに付けた値（複数なら平均）、`estimated` なら募集文から付けた値。
 - `themes`：3テーマの割り当て（解釈）。`core`＝主題か柱の1つ、`near`＝一部で関わる。`reason` に根拠を書きます。
 - `field_building`：Founding and Field-Building に関わるメンター（秋2026・冬2027）。
+- `data/mats_history.csv`：冬2023〜冬2027のメンター（1行が1人の1回分）。`areas` は2026年12月時点の研究領域で、`basis` が `estimated` の行は公式一覧に載っていない人の推定です。`source` は、その回のメンターだった根拠（`directory`＝公式メンター一覧、`mentor-page`＝個別ページなど、URL＝公開記事）。
+- `mats_summer2027.json`・`mats_history.csv`・`papers.csv` のMATS分を変えたら `python3 scripts/mats_history.py` を実行して `data/mats_history.json` を作り直します。計算方法とそろっていない回はスクリプトの冒頭にあります。
 - 数字を変えたら `python3 -m unittest discover tests` で、ページの文章とデータが合っているか確かめられます。
 
 ## 閲覧数の計測（任意）
