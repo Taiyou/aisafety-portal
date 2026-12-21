@@ -1,0 +1,1159 @@
+{
+ "meta": {
+  "source": "AISafety.com",
+  "source_url": "https://aisafety.com/funding",
+  "api": "https://aisafety.com/api/v1/funding",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "AISafety.com",
+  "api_generated_at": "2026-12-21T21:55:34.316Z",
+  "fetched_on": "2026-12-21"
+ },
+ "items": [
+  {
+   "id": "reccf1LBDCfcKxm35",
+   "name": "BlueDot Impact: Short Timelines Orientation Fund (STOF)",
+   "description": "Funds people to step back, make a short-timelines plan for their AI safety work, and start executing on it. Covers up to three months of expenses, such as living costs and travel.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications close 31 December 2026",
+   "applicationStatus": "Applications open",
+   "deadline": "2026-12-31",
+   "grantSize": "Typically $20k – $50k",
+   "grantMinUsd": 20000,
+   "grantMaxUsd": 50000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-09",
+   "url": "https://bluedot.org/grants/stof",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recgJ8r2zWoOkmZbe",
+   "name": "Lightcone Commons",
+   "description": "Grantmaking platform coordinating large-scale philanthropy. Funding rounds will run monthly starting in 2027. Simple application process.",
+   "type": "Platform",
+   "acceptingApplications": "Applications close 7 January 2027",
+   "applicationStatus": "Applications open",
+   "deadline": "2027-01-07",
+   "grantSize": "Past grants up to $5m",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": "Best for mid- to large-scale projects",
+   "lastModified": "2026-12-16",
+   "url": "https://www.lightconecommons.com/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits",
+    "Universities"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recrkxCQQBSYQKk6M",
+   "name": "Sampura Research: Funding for New Alignment Datasets",
+   "description": "Funds teams to build datasets that test how well AI and human judges catch unsafe AI behavior. $500k total funding pool.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications close 11 January 2027",
+   "applicationStatus": "Applications open",
+   "deadline": "2027-01-11",
+   "grantSize": "Up to $100k",
+   "grantMinUsd": 0,
+   "grantMaxUsd": 100000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-16",
+   "url": "https://sampura.org/leaderboard/#build-a-new-dataset-500000-rfp",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits",
+    "Universities"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recVlvNuzDSwJUi67",
+   "name": "Oxford Martin AIGI: Technical AI Governance DPhil Studentships",
+   "description": "Fully funded doctoral places at the Oxford Martin AI Governance Initiative (AIGI) for people with technical backgrounds. Open to UK and international applicants.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications close 27 January 2027",
+   "applicationStatus": "Applications open",
+   "deadline": "2027-01-27",
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-12-04",
+   "url": "https://aigi.ox.ac.uk/technical-ai-governance-programme/",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recMjI8b5pKstyGHP",
+   "name": "Corrigibility Research Fund",
+   "description": "Awards grants and prizes for corrigibility research – aiming to ensure AI keeps humans informed and in control. Managed by Max Harms and housed at Lightcone Infrastructure.",
+   "type": "Fund",
+   "acceptingApplications": "Applications close 31 January 2027",
+   "applicationStatus": "Applications open",
+   "deadline": "2027-01-31",
+   "grantSize": "Typically $5k – $35k",
+   "grantMinUsd": 5000,
+   "grantMaxUsd": 35000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-09",
+   "url": "https://corrigibilityresearch.org/fund/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recMf7cPhEJq0LZVK",
+   "name": "AI Alignment Foundation (AIAF)",
+   "description": "Funds alignment researchers with ideas they can't pursue within their current institutional funding and experts from other fields whose perspectives could produce breakthroughs.",
+   "type": "Fund",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://www.aialignmentfoundation.org/approach/apply",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recIKHnkdUj0EL90J",
+   "name": "BlueDot Impact: Career Transition Grants",
+   "description": "Funding and support over a defined period to work full-time on transitioning into AI safety careers.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "$20k – $200k",
+   "grantMinUsd": 20000,
+   "grantMaxUsd": 200000,
+   "featuredTagline": "Best for switching career",
+   "lastModified": "2026-10-27",
+   "url": "https://bluedot.org/grants/career-transition",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recqNDsh7db83mXet",
+   "name": "BlueDot Impact: Media Grants",
+   "description": "Funds journalists, writers, and creators whose videos, podcasts, newsletters, books, or films help large audiences understand AI safety. Covers living and production costs.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "$20k – $200k",
+   "grantMinUsd": 20000,
+   "grantMaxUsd": 200000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-02",
+   "url": "https://bluedot.org/grants/media",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recwSJuaJ56O5EbI6",
+   "name": "BlueDot Impact: Rapid Grants",
+   "description": "Grants of up to $20k for work on AI safety research, field-building, talent acceleration, events etc.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "Up to $20k",
+   "grantMinUsd": 0,
+   "grantMaxUsd": 20000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://bluedot.org/grants/rapid",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recDu3i1y445KRj9w",
+   "name": "BlueDot Impact: Seed Grants",
+   "description": "Funds the first 6–12 months of a new AI safety project or organization before it is ready for larger institutional funding. Includes introductions to follow-on funders.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "$20k – $200k",
+   "grantMinUsd": 20000,
+   "grantMaxUsd": 200000,
+   "featuredTagline": null,
+   "lastModified": "2026-11-05",
+   "url": "https://bluedot.org/grants/seed",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recqwkkHMGCpjfdVO",
+   "name": "Center on Long-Term Risk (CLR) Fund",
+   "description": "Supports projects and individuals aiming to address worst-case suffering risks from the development and deployment of advanced AI systems.",
+   "type": "Fund",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "Past grants ~$1k – $250k",
+   "grantMinUsd": 1000,
+   "grantMaxUsd": 250000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://longtermrisk.org/grantmaking/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "Universities"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recMW2dOVKeEFmY8N",
+   "name": "Clarity on Artificial Superintelligence x-Risks (CASIR)",
+   "description": "Funds organizations that plainly state the extinction risk from superintelligence. Those primarily focused on it are eligible for unrestricted funding, and others for project grants.",
+   "type": "Fund",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-12-16",
+   "url": "https://casir.org/",
+   "whoCanApply": [
+    "Nonprofits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recyVsKgsXWCFI30j",
+   "name": "Coefficient Giving (CG): Capacity-Building",
+   "description": "Funds projects that support people working in AI safety, help people transition to the field, or contribute to public discourse about transformative AI.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://coefficientgiving.org/funds/navigating-transformative-ai/funding-for-work-that-builds-capacity-to-address-risks-from-transformative-ai/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "rec0SXnFiAo1AvHDY",
+   "name": "Coefficient Giving (CG): Technical AI Safety",
+   "description": "Funds research on prosaic alignment and control, more ambitious alignment approaches, and interpretability. Also funds work producing evidence about the risks posed by AI.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-12-02",
+   "url": "https://airtable.com/appQ16Ch8vqUbqIpW/pagAN03p4OVKqzZ84/form",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "Universities"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "reclUiv5mMroA1kni",
+   "name": "Effective Altruism Infrastructure Fund (EAIF)",
+   "description": "Aiming to increase the impact of effective altruism projects (including AI safety) by increasing their access to talent, capital, and knowledge.",
+   "type": "Fund",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "$1k – $500k",
+   "grantMinUsd": 1000,
+   "grantMaxUsd": 500000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://funds.effectivealtruism.org/funds/ea-community",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "receBQKAhEPUwFd7h",
+   "name": "Future of Life Institute (FLI): Digital Media Accelerator",
+   "description": "Supporting digital content from creators raising awareness and understanding about ongoing AI developments and issues.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://futureoflife.org/project/digital-media-accelerator/",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "reckM3ExOCxw1TruI",
+   "name": "Halcyon Futures",
+   "description": "Fast grants/investments of up to $5M for new technical research nonprofits/for-profits advancing AI safety.",
+   "type": "Fund",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "Up to $5m",
+   "grantMinUsd": 0,
+   "grantMaxUsd": 5000000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://halcyonfutures.org/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "receNgpdmpBua9yHd",
+   "name": "Iliad: Open Call for Research Projects",
+   "description": "Funds new research orgs and projects meeting a high standard of scientific rigor – predictive, mathematically founded theory and methodologically mature experiments.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://www.iliad.ac/opportunity/open-call-fund-your-bet",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recxhIMwGXolzWkIt",
+   "name": "ISPA Inspection Prize",
+   "description": "Offers $5M–$20M to whoever initiates and supervises peer-assisted inspections of frontier AI companies' pre-deployment security. From Survival and Flourishing Corporation (SFC).",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "$5m – $20m",
+   "grantMinUsd": 5000000,
+   "grantMaxUsd": 20000000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://survivalandflourishing.com/ispa-prize",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits",
+    "Universities"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "rectEdBn67UA2aMtS",
+   "name": "Macroscopic Ventures",
+   "description": "Swiss nonprofit focused on reducing suffering risks, including that posed by catastrophic AI misuse and AI conflict. Makes both grants to nonprofits and investments in for-profit companies.",
+   "type": "Fund",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-19",
+   "url": "https://macroscopic.org/about",
+   "whoCanApply": [
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "reclvYudiaDaLRqp5",
+   "name": "Manifund",
+   "description": "Regranting platform where individual regrantors have funding pools to direct towards publicly listed projects.",
+   "type": "Platform",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "Past grants up to $500k",
+   "grantMinUsd": 0,
+   "grantMaxUsd": 500000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://manifund.org/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recfh9GdUXGGrH038",
+   "name": "Manifund: Sunlight Fund",
+   "description": "Funds early-stage AI safety projects, with decisions within a week. All applications, grants, and reasoning are public in real time. Run by Austin Chen and Caroline Ellison.",
+   "type": "Fund",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "$1k – $50k",
+   "grantMinUsd": 1000,
+   "grantMaxUsd": 50000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-02",
+   "url": "https://manifund.org/funds/sunlight",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recC8UJWGF9CCt3Sc",
+   "name": "Mercor: AI Safety Fund Grants",
+   "description": "$5 million for AI safety research at universities, nonprofits, and small startups. Topics include misalignment, sandbox escape, evaluation awareness, and interpretability.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-10-14",
+   "url": "https://www.mercor.com/careers/1d59ce50-4207-4d95-b7fd-5a01e90b0897/",
+   "whoCanApply": [
+    "Nonprofits",
+    "For-profits",
+    "Universities"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recp7fKbXOumUKejZ",
+   "name": "Paradigm 3",
+   "description": "Funds research on AI externalities, evals science, alignment questions, and slowing AI progress.",
+   "type": "Grant program",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://www.paradigm3.org/research/fund",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recVPnPVJipbhf2dk",
+   "name": "Survival and Flourishing Fund (SFF)",
+   "description": "Provides financial support to organizations working to improve humanity’s long-term prospects for survival and flourishing. Speculation Grants are rolling; full S-Process runs annually.",
+   "type": "Fund",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "Past grants $4k – $3m",
+   "grantMinUsd": 4000,
+   "grantMaxUsd": 3000000,
+   "featuredTagline": "Best for mid- to large-scale projects",
+   "lastModified": "2026-12-09",
+   "url": "https://survivalandflourishing.fund/",
+   "whoCanApply": [
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recE2LOoRwkJphC9B",
+   "name": "Transformative AI Fund (TAIF)",
+   "description": "Funds new projects addressing transformative AI. Run by Effective Altruism Funds. Replaced the Long-Term Future Fund (LTFF).",
+   "type": "Fund",
+   "acceptingApplications": "Applications on a rolling basis",
+   "applicationStatus": "Applications open",
+   "deadline": null,
+   "grantSize": "Typically $10k – $150k",
+   "grantMinUsd": 10000,
+   "grantMaxUsd": 150000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-02",
+   "url": "https://funds.effectivealtruism.org/funds/transformative-ai",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recodMM7X19bDFNEg",
+   "name": "AI Risk Mitigation (ARM) Fund",
+   "description": "Aiming to reduce catastrophic risks from advanced AI through grants towards technical research, policy, and training programs for new researchers.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "Past grants $400 – $700k",
+   "grantMinUsd": 400,
+   "grantMaxUsd": 700000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-09",
+   "url": "https://www.airiskfund.com/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "Universities"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "recvrirwYNEw1Rwy9",
+   "name": "AI Safety Tactical Opportunities Fund (AISTOF)",
+   "description": "Pooled multi-donor fund structured to be fast and rapidly capture emerging opportunities, including in governance, technical alignment, and evaluations.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "Past grants ~$3k – $440k",
+   "grantMinUsd": 3000,
+   "grantMaxUsd": 440000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://manifund.org/JueYan",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "recV2KELuFcwxKcJq",
+   "name": "AI2050",
+   "description": "Program from Schmidt Sciences supporting exceptional people working on key opportunities and hard problems that are critical to get right for society to benefit from AI.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "Up to $300k for Early Career Fellows",
+   "grantMinUsd": 0,
+   "grantMaxUsd": 300000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://ai2050.schmidtsciences.org/",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "rec70w26SResViKMF",
+   "name": "Astera Foundation",
+   "description": "Private foundation providing grants to projects working to make the future with advanced AI go well. Also invests in for-profits in order to redeploy capital to AI safety nonprofits.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://astera.org/foundation/",
+   "whoCanApply": [
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "recbwYgCHxkm1kLPL",
+   "name": "Astralis Foundation",
+   "description": "Funding initiative backing people and ideas with the funding, strategic guidance, and networks they need to steer transformative AI toward beneficial outcomes.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-10-07",
+   "url": "https://astralisfoundation.org/",
+   "whoCanApply": [
+    "Nonprofits"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "recuCwbbiYA20ujf7",
+   "name": "FAR.AI: Grantmaking",
+   "description": "Funds AI safety research by academics and independent researchers using a $12m grant from Coefficient Giving (CG). Grantees are nominated by experts, with public RFPs planned.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-11-09",
+   "url": "https://www.far.ai/programs",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "Universities"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "recy3z90rd4th8VgO",
+   "name": "Good Ventures (GV)",
+   "description": "Foundation run by Dustin Moskovitz and Cari Tuna providing funding in a range of cause areas, including AI safety.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://www.goodventures.org/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "recyXCSVhH1CsniNy",
+   "name": "Laidir Foundation",
+   "description": "Private foundation funding AI governance: policymaker education on capabilities, policy design across a range of future scenarios, and civil society coordination on AI risk.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "Past grants ~$75k – $500k",
+   "grantMinUsd": 75000,
+   "grantMaxUsd": 500000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://laidirfoundation.org/",
+   "whoCanApply": [
+    "Nonprofits"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "reciYtRIkP4mTRkgh",
+   "name": "Metaplanet",
+   "description": "Evergreen VC and fund by Jaan Tallinn backing tech that supports humanity's long-term survival. Profits from the VC go towards funding AI safety nonprofits.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://metaplanet.com/",
+   "whoCanApply": [
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "rec00J4avO31xTWJA",
+   "name": "Nonlinear AI Safety Advocacy Grants",
+   "description": "Grant program providing funding to those raising awareness about AI risks or advocating for a pause in AI development.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://www.nonlinear.org/funding.html",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "recO8DsSvV6fr2Cph",
+   "name": "The Dreamery Foundation",
+   "description": "Private foundation of Elastic co-founder Steven Schuurman, funding various initiatives including AI safety. Plans to give out its remaining reserve of about €5M in 2026–2027.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-11-27",
+   "url": "https://dreamery.org/",
+   "whoCanApply": [
+    "Nonprofits"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "recErRJ37JfrlTQSd",
+   "name": "The Navigation Fund",
+   "description": "Jed McCaleb's fund, making grants to organizations and projects in various cause areas including AI safety.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Invite only, no applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://www.navigation.org/",
+   "whoCanApply": [
+    "Nonprofits"
+   ],
+   "status": "invite"
+  },
+  {
+   "id": "rec48dbB5i9gnQAEW",
+   "name": "Foresight Institute",
+   "description": "Foresight's 'AI for Science & Safety Nodes' program offers funding, a community hub, and local compute in either San Francisco or Berlin.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": "2026-10-31",
+   "grantSize": "Typically $30k – $100k",
+   "grantMinUsd": 30000,
+   "grantMaxUsd": 100000,
+   "featuredTagline": null,
+   "lastModified": "2026-11-02",
+   "url": "https://foresight.org/grants/ai-science-safety-nodes-rfp/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recylKjMRlE4W2mQZ",
+   "name": "Coefficient Giving (CG): Project Tailwind",
+   "description": "Backs founders launching/scaling ambitious new AI safety initiatives. Pre-seed grants of $200k–$2m, seed funding of $2m–$20m, and scale funding of $20m–$200m.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": "2026-11-15",
+   "grantSize": "$200k – $200m",
+   "grantMinUsd": 200000,
+   "grantMaxUsd": 200000000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-02",
+   "url": "https://coefficientgiving.org/tailwind/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recguxDRFMLc8WGdn",
+   "name": "Tarbell: Institutional Grants",
+   "description": "Funds outlets to build AI reporting capacity, from new investigative units to new media ventures. Covers accountability reporting on frontier AI companies and AI incidents.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": "2026-12-11",
+   "grantSize": "$50k – $500k+",
+   "grantMinUsd": 50000,
+   "grantMaxUsd": 500000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-13",
+   "url": "https://www.tarbellcenter.org/institutional-grants",
+   "whoCanApply": [
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recJNoVKr3Gu7r05V",
+   "name": "Advanced Research + Invention Agency (ARIA)",
+   "description": "UK government R&D funding agency aiming to unlock scientific and technological breakthroughs that benefit everyone. Similar to DARPA in the US.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "Opportunity seeds up to £500k",
+   "grantMinUsd": 0,
+   "grantMaxUsd": 675000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-13",
+   "url": "https://www.aria.org.uk/funding-opportunities",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits",
+    "Universities"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recPOzET1fS2gQyf6",
+   "name": "AI Forge",
+   "description": "Joint DARPA and NSF program funding US university-led research on interpretability, control, and adversarial robustness for national security applications.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "$750k – $3m+",
+   "grantMinUsd": 750000,
+   "grantMaxUsd": 3000000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://www.darpa.mil/news/2026/ai-forge-accelerating-ai-breakthroughs-national-security",
+   "whoCanApply": [
+    "Universities"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recZonrtgYxgimV6b",
+   "name": "AI Safety Fund (AISF)",
+   "description": "Initiative run by the Frontier Model Forum (i.e. frontier AI companies) to accelerate and expand the field of AI safety.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "$350k – $600k",
+   "grantMinUsd": 350000,
+   "grantMaxUsd": 600000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://www.frontiermodelforum.org/ai-safety-fund/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits",
+    "Universities"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recLhg7ZG3uvd2BcA",
+   "name": "Cooperative AI Foundation (CAIF)",
+   "description": "Charity foundation backed by a large philanthropic commitment supporting research into improving cooperative intelligence of advanced AI.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "Up to $1m",
+   "grantMinUsd": 0,
+   "grantMaxUsd": 1000000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://www.cooperativeai.com/foundation",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "Universities"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "rect5zmyCqlLsujk1",
+   "name": "Founders Pledge",
+   "description": "Helping entrepreneurs direct their charitable giving where it will do the most good, including (but not limited to) AI safety.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "Past grants ~$63k – $500k",
+   "grantMinUsd": 63000,
+   "grantMaxUsd": 500000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://www.founderspledge.com/requests-for-funding",
+   "whoCanApply": [
+    "Nonprofits"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recBNYk9ZfVsVIliR",
+   "name": "Future of Life Institute (FLI)",
+   "description": "Makes grants for studying the risks from powerful technologies and developing strategies for reducing them – through RFPs, contests, and collaborations.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "Past grants ~$15k – $2.3m",
+   "grantMinUsd": 15000,
+   "grantMaxUsd": 2300000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://futureoflife.org/our-work/grantmaking-work/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "Universities"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recpYLACIlNHPXocJ",
+   "name": "Global Technology Risk (GTR) Foundation",
+   "description": "Berlin-based foundation of tech investor Jan Beckers. Its GTR AI Safety Fund (€50M over 3–7 years) offers flexible grants and hands-on support to people and early-stage orgs.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-11-10",
+   "url": "https://www.gtr-foundation.org/gtr-ai-safety-fund",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "reciX5uMIAviNfwqg",
+   "name": "grantmaking.ai",
+   "description": "Public database of AI safety projects seeking funding. Applications are displayed to various donors and can receive rapid feedback.",
+   "type": "Platform",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "$5k – $50k",
+   "grantMinUsd": 5000,
+   "grantMaxUsd": 50000,
+   "featuredTagline": "Best for small, quick grants",
+   "lastModified": "2026-12-13",
+   "url": "https://www.grantmaking.ai/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recRSD1eOBwxRIHC6",
+   "name": "Institute for Progress (IFP): The Launch Sequence",
+   "description": "$10k honorarium plus funder matchmaking for short pitches for projects preparing for advanced AI – including in alignment, control, evals, and AI security.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "$10k",
+   "grantMinUsd": 10000,
+   "grantMaxUsd": 10000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://ifp.org/rfp-launch/",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recEmtLtwswlHcoRX",
+   "name": "Leo Gao's Experimental Microgranting Program",
+   "description": "Currently paused. $10k grants for ambitious, unusual projects to make AGI go well, via a deliberately minimal application. Open to anyone, including those new to the field.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "$10k",
+   "grantMinUsd": 10000,
+   "grantMaxUsd": 10000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://docs.google.com/document/d/10zAp2bXTkZgiPreIm4crp38TFco4KleFN14Kw5BprAs/edit",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "rectcvlmlunb9J84N",
+   "name": "Longview Philanthropy",
+   "description": "Devises and executes bespoke giving strategies for major donors. Grants focus on reducing the risks posed by AI, nuclear war, and engineered pandemics.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "Typically $100k – $2m/year",
+   "grantMinUsd": 100000,
+   "grantMaxUsd": 2000000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-09",
+   "url": "https://www.longview.org/request-for-proposals-on-extreme-power-concentration/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recQnMYvXWDAPSeAn",
+   "name": "Middle Powers and Transformative AI",
+   "description": "RFP by Astralis Foundation and Macroscopic Ventures on the role of middle powers in the AI transition. Around $10M in total, with most grants between $100k and $2M.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "Typically $100k – $2m",
+   "grantMinUsd": 100000,
+   "grantMaxUsd": 2000000,
+   "featuredTagline": null,
+   "lastModified": "2026-12-02",
+   "url": "https://middlepowers.ai/",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "Universities"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recSLgNvlJNqbcH1Q",
+   "name": "OpenAI Foundation",
+   "description": "Nonprofit that controls OpenAI which has committed $25 billion to grants in various cause areas – including AI safety.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "",
+   "grantMinUsd": null,
+   "grantMaxUsd": null,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://openaifoundation.org/",
+   "whoCanApply": [
+    "Nonprofits"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recPa13yvUanMzn1c",
+   "name": "Schmidt Sciences",
+   "description": "Funder housing the science-focused philanthropic efforts of Eric and Wendy Schmidt, which moves large amounts of funding towards AI safety via its AI institute.",
+   "type": "Fund",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "Up to $5m",
+   "grantMinUsd": 0,
+   "grantMaxUsd": 5000000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://www.schmidtsciences.org/trustworthy-ai/",
+   "whoCanApply": [
+    "Nonprofits",
+    "Universities"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recPVUBVHyMJiGWbW",
+   "name": "Tarbell: AI Reporting Grants",
+   "description": "Grants of $1k–20k to support journalism on AI and its impacts. Mainly focuses on written journalism, but also funds other formats.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "$1k – $20k",
+   "grantMinUsd": 1000,
+   "grantMaxUsd": 20000,
+   "featuredTagline": null,
+   "lastModified": "2026-10-27",
+   "url": "https://www.tarbellcenter.org/grants",
+   "whoCanApply": [
+    "Individuals"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recINoyOOOqkO7R0i",
+   "name": "UK AI Security Institute (AISI)",
+   "description": "UK government organization running large-scale grant programs funding AI safety research. Collaborates with researchers and institutions to identify promising projects to fund.",
+   "type": "Grant program",
+   "acceptingApplications": "Not accepting applications",
+   "applicationStatus": "Not currently accepting applications",
+   "deadline": null,
+   "grantSize": "Up to £1m",
+   "grantMinUsd": 0,
+   "grantMaxUsd": 1350000,
+   "featuredTagline": null,
+   "lastModified": "2026-09-22",
+   "url": "https://www.aisi.gov.uk/grants",
+   "whoCanApply": [
+    "Individuals",
+    "Nonprofits",
+    "For-profits",
+    "Universities"
+   ],
+   "status": "closed"
+  }
+ ]
+}
