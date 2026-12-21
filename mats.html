@@ -15,6 +15,42 @@
   <h1>MATSプログラムの分析</h1>
   <p class="lead">研究フェローシップ <a href="https://www.matsprogram.org/program/summer-2027">MATS の夏2027</a>（2027年6月1日〜8月20日、バークレーとロンドン）で、どのメンターがどんな研究をするのかを整理しました。応募の締切は2027年1月10日（AoE、日本時間では1月11日の20時59分）です。</p>
   <p class="lead" id="asof"></p>
+  <nav id="toc" class="toc" aria-label="このページの目次">
+    <p><a href="#h-summary">わかったこと</a></p>
+    <div>
+      <p>地図と推移</p>
+      <ul>
+        <li><a href="#h-map">ストリームの位置（回ごと）</a></li>
+        <li><a href="#trend">話題の重心の動き（冬2023〜夏2027）</a>
+          <ul>
+            <li><a href="#trend-center">重心だけを拡大</a></li>
+            <li><a href="#trend-topics">増えた話題、減った話題</a></li>
+            <li><a href="#trend-themes">3つのテーマの推移</a></li>
+          </ul></li>
+      </ul>
+    </div>
+    <div>
+      <p>テーマと研究領域</p>
+      <ul>
+        <li><a href="#h-themes">テーマ別のストリーム</a>
+          <ul>
+            <li><a href="#theme-welfare">AI福祉・幸福</a></li>
+            <li><a href="#theme-values">価値バイアス・多元性</a></li>
+            <li><a href="#theme-multiagent">マルチエージェント</a></li>
+            <li><a href="#theme-tracks">テーマとトラックの対応</a></li>
+          </ul></li>
+        <li><a href="#h-areas">メンターの研究領域</a></li>
+        <li><a href="#h-papers">MATS から出た研究での比重</a></li>
+      </ul>
+    </div>
+    <div>
+      <p>人を探す</p>
+      <ul>
+        <li><a href="#community">コミュニティビルダーのメンター</a></li>
+        <li><a href="#h-mentors">メンター一覧（年・回ごと）</a></li>
+      </ul>
+    </div>
+  </nav>
 </header>
 
 <main>
@@ -57,7 +93,7 @@
     </figure>
     <p class="legend">回の名前を押すと、重ねたり外したりできます。3回までははっきり違う3色、4回以上は古い回のオレンジから新しい回の青への移り変わりで示します。同じ人が複数の回にいるときは、回ごとに1つずつ点があります。</p>
     <p id="peopleNote" class="legend" aria-live="polite"></p>
-    <h3>重心だけを拡大して見る</h3>
+    <h3 id="trend-center">重心だけを拡大して見る</h3>
     <p>平均の位置だけを、回の順に結びました。見やすいように、上の地図の一部を拡大しています。</p>
     <figure class="mapbox">
       <div id="path"></div>
@@ -70,11 +106,11 @@
       <li>夏2026から秋2026の動きは、バイオセキュリティ、創業・分野形成、戦略・予測のメンターが増えた時期と重なります。</li>
     </ul>
 
-    <h3>どの話題が増え、減ったか</h3>
+    <h3 id="trend-topics">どの話題が増え、減ったか</h3>
     <p>上の棒がメンターの研究領域、下の棒が受講者の研究論文です。論文でも、解釈可能性は2024年の47%から2026年の12%に下がり、ガバナンス・戦略・社会は0%から18%に増えました。メンターの名簿とは別の資料でも、社会・ガバナンス側へ寄る変化が出ています。棒の色が薄い回は、名簿が一部だけか、全体の人数を確認できない回です。</p>
     <div id="panels" class="panels"></div>
 
-    <h3>3つのテーマの推移</h3>
+    <h3 id="trend-themes">3つのテーマの推移</h3>
     <ul class="findings">
       <li><strong>AI福祉・幸福</strong>は、確認できた名簿では夏2025に初めて現れ、その後は毎回3〜4人です。人数は横ばいですが、中心は Anthropic の2人から、Eleos とニューヨーク大学の4人に替わりました。</li>
       <li><strong>マルチエージェント</strong>の論文は、2024年3件、2025年3件、2026年8件です。割合では7%、4%、8%で、増えているとはまだ言えません。</li>
@@ -102,18 +138,9 @@
   <section aria-labelledby="h-themes">
     <h2 id="h-themes">テーマ別のストリーム</h2>
     <div id="themes"></div>
-    <h3>テーマとトラックの対応</h3>
+    <h3 id="theme-tracks">テーマとトラックの対応</h3>
     <p>MATS への応募は、トラックごとに求められる準備が違います。数は、テーマが主題か柱の1つであるストリームと、一部で関わるストリーム（＋の後ろ）です。2つのトラックにまたがるものは両方で数えています。</p>
     <div class="scroll"><table id="matrix"></table></div>
-  </section>
-
-  <section aria-labelledby="community" >
-    <h2 id="community">コミュニティビルダーのメンター</h2>
-    <p>MATS には、AI safety の人材育成や新しい組織づくりをする人のための「<a href="https://matsprogram.org/tracks/founding-and-field-building">Founding and Field-Building</a>」というトラックがあり、秋2026と冬2027のメンターを確認できました。夏2027のページに並ぶ6つのトラックには入っていません。ただし同じページに「今後1か月でストリームを追加する」とあるので、締切前にもう一度確かめてください。</p>
-    <h3>人材育成・場づくりをしている人</h3>
-    <ul id="ffCommunity" class="items"></ul>
-    <h3>起業・資金の側から支える人</h3>
-    <ul id="ffFounding" class="items"></ul>
   </section>
 
   <section aria-labelledby="h-areas">
@@ -133,6 +160,15 @@
       </tbody>
     </table></div>
     <p class="note-box">MATS 公式の研究リスト218件と、条件に合う論文から無作為に選んだ arXiv・会議の各300件を、題名だけから言語モデルで分類した推定です（2026年12月17日集計、対象外を除いた割合）。AI福祉は件数が少なく、比較の項目に入れていません。MATS の研究リストで福祉に分類したのは<a href="explorer.html?collection=mats&amp;mcat=WELF">1件</a>です。</p>
+  </section>
+
+  <section aria-labelledby="community" >
+    <h2 id="community">コミュニティビルダーのメンター</h2>
+    <p>MATS には、AI safety の人材育成や新しい組織づくりをする人のための「<a href="https://matsprogram.org/tracks/founding-and-field-building">Founding and Field-Building</a>」というトラックがあり、秋2026と冬2027のメンターを確認できました。夏2027のページに並ぶ6つのトラックには入っていません。ただし同じページに「今後1か月でストリームを追加する」とあるので、締切前にもう一度確かめてください。</p>
+    <h3>人材育成・場づくりをしている人</h3>
+    <ul id="ffCommunity" class="items"></ul>
+    <h3>起業・資金の側から支える人</h3>
+    <ul id="ffFounding" class="items"></ul>
   </section>
 
   <section aria-labelledby="h-mentors">
@@ -155,6 +191,7 @@
     <ul id="mentors" class="items"></ul>
   </section>
 </main>
+<a class="toTop" href="#toc">↑ 目次</a>
 
 <footer>
   <p><strong>出どころ</strong>：ストリーム、メンターの所属・研究領域、日程は matsprogram.org の公開ページによります。古い回の名簿の一部は、MATS の公開記事で補いました。取得には保存版を含むため、直近の変更が反映されていないことがあります。内容の説明は要約、テーマの割り当てと地図の位置はこのサイトの解釈です。応募の前に必ず公式ページで確かめてください。</p>
