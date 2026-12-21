@@ -84,17 +84,17 @@
 
   <section aria-labelledby="trend">
     <h2 id="trend">話題の重心の動き（冬2023〜夏2027）</h2>
-    <p>各回のメンター全員を、研究領域から上の地図と同じ2軸に置き、選んだ回を1枚に重ねました。小さい点の1つが1人、縁のある大きい丸がその回の平均（重心）、破線の楕円が点の散らばりの目安（3回まで重ねたとき）です。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団寄りです。</p>
+    <p>各回のメンター全員を、研究領域から上の地図と同じ2軸に置き、選んだ回を1枚に重ねました。小さい点の1つが1人、縁のある大きい丸がその回の平均（重心）です。色は回ごとに決まっています。右ほど社会・ガバナンス寄り、上ほど複数のエージェントや集団寄りです。</p>
     <div class="chips terms" id="overlayChips" role="group" aria-label="重ねる回（いくつでも選べます）"></div>
     <p class="overlayCtl"><button type="button" id="overlayAll">11回すべて重ねる</button> <button type="button" id="overlayDefault">冬2024・夏2026・夏2027に戻す</button></p>
     <figure class="mapbox">
       <div id="people"></div>
       <div id="peopleTip" class="tip" hidden></div>
     </figure>
-    <p class="legend">回の名前を押すと、重ねたり外したりできます。3回までははっきり違う3色、4回以上は古い回のオレンジから新しい回の青への移り変わりで示します。同じ人が複数の回にいるときは、回ごとに1つずつ点があります。</p>
+    <p class="legend">回の名前を押すと、重ねたり外したりできます。回の色は、何回重ねても、下の拡大図でも同じです。11回すべて重ねると似て見える色もあるので、点に触れて回を確かめてください。同じ人が複数の回にいるときは、回ごとに1つずつ点があります。</p>
     <p id="peopleNote" class="legend" aria-live="polite"></p>
     <h3 id="trend-center">重心だけを拡大して見る</h3>
-    <p>平均の位置だけを、回の順に結びました。見やすいように、上の地図の一部を拡大しています。</p>
+    <p>平均の位置だけを、回の順に結びました。色は上の地図と同じです。見やすいように、上の地図の一部を拡大しています。</p>
     <figure class="mapbox">
       <div id="path"></div>
       <div id="pathTip" class="tip" hidden></div>
