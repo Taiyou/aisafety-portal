@@ -1,5 +1,5 @@
 """data/mats_summer2027.json の整合性のテスト（ネットワークを使わない）。"""
-import json, sys, unittest
+import json, re, sys, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -90,6 +90,13 @@ class Mats(unittest.TestCase):
         core = [s for s in D["streams"] if s["themes"].get("multiagent", {}).get("level") == "core"]
         new = sum(not set(s["mentors"]) & seen for s in core)
         self.assertIn(f"{len(core)}つのうち{new}つは", (ROOT / "mats.html").read_text(encoding="utf-8"))
+
+    def test_toc_links(self):
+        """目次の飛び先がページにあるか（theme-* は mats.js がテーマごとに付ける）。"""
+        page = (ROOT / "mats.html").read_text(encoding="utf-8")
+        ids = re.findall(r'\bid="([^"]+)"', page) + ["theme-" + k for k in ("welfare", "values", "multiagent")]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertLessEqual(set(re.findall(r'href="#([^"]+)"', page)), set(ids))
 
 
 if __name__ == "__main__":

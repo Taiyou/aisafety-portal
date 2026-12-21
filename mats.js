@@ -175,7 +175,7 @@
 
     // ---- テーマ別 ----
     THEMES.forEach(([k, t]) => {
-      const h = el('h3', 'themeHead'); h.append(el('span', 'key k-' + k), t); $('themes').appendChild(h);
+      const h = el('h3', 'themeHead'); h.id = 'theme-' + k; h.append(el('span', 'key k-' + k), t); $('themes').appendChild(h);
       if (k === 'welfare') $('themes').appendChild(el('p', null, '冬2027まで続けてメンターだった Anthropic の Kyle Fish と Sam Bowman（どちらも研究領域に AI Welfare を挙げる）は、夏2027の一覧にはまだ載っていません。'));
       const ul = el('ul', 'items');
       streams.filter(s => s.themes[k]).sort((a, b) => (a.themes[k].level === 'core' ? 0 : 1) - (b.themes[k].level === 'core' ? 0 : 1)).forEach(s => {
@@ -286,6 +286,8 @@
   }
 
   const load = f => fetch('data/' + f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-  Promise.all(['mats_summer2027.json', 'mats_streams_past.json', 'mats_history.json'].map(load)).then(start)
+  // #… 付きのURLで開いたときは、中身が入って位置が決まってから飛び直す
+  const jump = () => { const e = location.hash && $(decodeURIComponent(location.hash.slice(1))); if (e) e.scrollIntoView(); };
+  Promise.all(['mats_summer2027.json', 'mats_streams_past.json', 'mats_history.json'].map(load)).then(start).then(() => requestAnimationFrame(jump))
     .catch(e => { console.error(e); $('asof').textContent = 'データを読み込めませんでした。時間をおいて開き直してください。'; });
 })();

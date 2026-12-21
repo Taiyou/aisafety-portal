@@ -210,6 +210,8 @@
     window.addEventListener('resize', () => { if ($('path').clientWidth !== last) { last = $('path').clientWidth; drawPath(d.terms); redraw(); } });
   }
 
-  fetch('data/mats_history.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start)
+  fetch('data/mats_history.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start).then(() => requestAnimationFrame(() => {
+    const e = location.hash && $(decodeURIComponent(location.hash.slice(1))); if (e) e.scrollIntoView();
+  }))
     .catch(e => { console.error(e); $('path').appendChild(el('p', 'empty', '推移のデータを読み込めませんでした。時間をおいて開き直してください。')); });
 })();
