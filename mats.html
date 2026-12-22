@@ -7,7 +7,7 @@
 <meta name="description" content="AI safety の研究フェローシップ MATS の夏2027について、全ストリームを研究テーマの地図に置き、AI福祉・幸福、価値バイアス・多元性、マルチエージェントの研究者がどこにいるかと、冬2023からの話題の重心の動きを示す分析の概要。">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="portal.css">
-<link rel="stylesheet" href="mats.css">
+<link rel="stylesheet" href="mats.css?v=9a2eed97">
 <script>
   // 1ページだったころの #… 付きのリンクを、分けた先のページへ送る
   (function () {
@@ -46,15 +46,17 @@
   </section>
 
   <section aria-labelledby="h-process">
-    <h2 id="h-process">選考の流れ</h2>
-    <p>選考は4段階です。1月10日の締切までに出すのは段階1の分だけで、推薦者もストリームもあとで決められます。</p>
-    <ol class="stages">
-      <li><h3>段階1：共通の応募</h3><p class="when">1月10日締切（日本時間1月11日 20:59）</p><p>経歴、希望トラック、200〜400語の短文3つ。政策・ガバナンスは文章サンプルも出します。</p></li>
-      <li><h3>段階2：録画面接</h3><p class="when">1月中旬〜下旬</p><p>質問への答えを録画し、推薦者2名を登録します。実証とシステムセキュリティは作業サンプル、実証は研究センスのテストもあります。</p></li>
-      <li><h3>段階3：ストリーム選択</h3><p class="when">1月下旬〜2月上旬</p><p>応募するストリームを選び、それぞれの質問に答えます。推薦者への連絡もこの段階です。</p></li>
-      <li><h3>段階4：メンター審査</h3><p class="when">2月中旬〜3月中旬</p><p>メンターが応募を読み、面接や課題をすることもあります。合格通知は3月中旬からです。</p></li>
+    <h2 id="h-process">選考の流れ（回ごと）</h2>
+    <div class="chips terms" id="selTerms" role="group" aria-label="回"></div>
+    <p id="selLead" aria-live="polite">選考は4段階です。1月10日の締切までに出すのは段階1の分だけで、推薦者もストリームもあとで決められます。</p>
+    <ol class="stages" id="selStages">
+      <li><h3>段階1：共通の応募</h3><p class="when">1月10日締切（日本時間1月11日 20:59）</p><p>CV（PDF）と経歴、希望トラック、200〜400語の短文3つ。政策・ガバナンスは、すでに書いた文章サンプルも1点以上出します。</p></li>
+      <li><h3>段階2：録画面接</h3><p class="when">1月14日〜24日</p><p>質問への答えを録画し、推薦者2名を登録します。実証とシステムセキュリティは作業サンプル、実証は研究センスのテストもあります。</p></li>
+      <li><h3>段階3：ストリーム選択</h3><p class="when">1月29日〜2月7日</p><p>応募するストリームを選び、それぞれの質問に答えます。推薦者への連絡もこの段階です。</p></li>
+      <li><h3>段階4：メンター審査</h3><p class="when">2月19日〜3月15日</p><p>メンターが応募を読み、面接や課題をすることもあります。合格通知は3月中旬からです。</p></li>
     </ol>
-    <p>応募書類の文章にLLMを使うことは、許可が明示されている場合を除いて<a href="https://matsprogram.org/faq">公式に禁止</a>されています。トラックごとの違いや準備の進め方は<a href="mats-slides.html#slide-17">応募書類と選考のスライド</a>に、最新の情報は<a href="https://matsprogram.org/apply">公式の応募ページ</a>にあります。</p>
+    <p id="selNote" class="legend">夏2027の内容は2026年12月22日時点の公式ページによります。くわしくは<a href="mats-slides.html#slide-17">夏2027の応募書類と選考のスライド</a>にあります。</p>
+    <p>どの回も、応募書類の文章をLLMに書かせることは、許可が明示されている場合を除いて<a href="https://matsprogram.org/faq">公式に禁止</a>されています。夏2027では、文や回答を丸ごと翻訳ツールで訳すことも認められていません（<a href="mats-slides.html#slide-26">できることとできないこと</a>）。最新の情報は<a href="https://matsprogram.org/apply">公式の応募ページ</a>で確かめてください。</p>
   </section>
 
   <section aria-labelledby="h-pages">
@@ -78,7 +80,7 @@
       </a>
       <a class="card" href="mats-slides.html">
         <h2>スライド</h2>
-        <p>「MATSの分析」16枚と「応募書類と選考」12枚。全画面でも見られます。</p>
+        <p>「MATSの分析」16枚と「応募書類と選考」14枚。全画面でも見られます。</p>
       </a>
     </div>
   </section>
@@ -88,7 +90,8 @@
   <p><strong>出どころ</strong>：ストリーム、メンターの所属・研究領域、日程は matsprogram.org の公開ページによります。古い回の名簿の一部は、MATS の公開記事で補いました。取得には保存版を含むため、直近の変更が反映されていないことがあります。内容の説明は要約、テーマの割り当てと地図の位置はこのサイトの解釈です。応募の前に必ず公式ページで確かめてください。</p>
   <p>このページは自動では更新されません。データは <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_summer2027.json">data/mats_summer2027.json</a> と <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_history.csv">data/mats_history.csv</a>（過去の回の名簿と出典）にあります。</p>
 </footer>
-<script src="mats.js"></script>
+<script src="mats.js?v=d01f2131"></script>
+<script src="mats_selection.js?v=7de6624c"></script>
 <script src="analytics.js"></script>
 </body>
 </html>
