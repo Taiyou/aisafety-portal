@@ -130,6 +130,27 @@ class Mats(unittest.TestCase):
                 self.assertIn(f'{t["label"]}　{t["center"]["x"]:.2f}<', page)
                 self.assertIn(f'>{t["empirical"]["center"]["x"]:.2f}</p>', page)
 
+    def test_selection_terms(self):
+        """選考の流れの各回がそろっているか。先頭の回は mats.html の控えと同じ文章か。"""
+        page = (ROOT / "mats.html").read_text(encoding="utf-8")
+        terms = json.loads((ROOT / "data/mats_selection.json").read_text(encoding="utf-8"))["terms"]
+        known = {t["code"]: t["label"] for t in mats_history.terms()}
+        self.assertEqual(len({t["code"] for t in terms}), len(terms))
+        for t in terms:
+            self.assertEqual(t["label"], known.get(t["code"], t["label"]))
+            self.assertRegex(t["checked_on"], r"^\d{4}-\d{2}-\d{2}$")
+            self.assertTrue(t["lead"] and t["stages"] and t["sources"], t["code"])
+            for s in t["stages"]:
+                self.assertTrue(s["name"] and s["when"] and s["text"], t["code"])
+            if "slides" in t:
+                f, anchor = t["slides"].split("#")
+                self.assertIn(f'id="{anchor}"', (ROOT / f).read_text(encoding="utf-8"))
+        first = terms[0]
+        self.assertIn(first["lead"], page)
+        self.assertEqual(re.findall(r'<li><h3>(.*?)</h3><p class="when">(.*?)</p><p>(.*?)</p></li>', page),
+                         [(s["name"], s["when"], s["text"]) for s in first["stages"]])
+        self.assertIn(f'{first["label"]}の内容は', page)
+
     def test_unverified_term(self):
         """回を確かめられていない人が、確かめた名簿と重なっていないか。"""
         known = json.loads((ROOT / "data/mats_history.json").read_text(encoding="utf-8"))
