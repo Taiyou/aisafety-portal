@@ -2,6 +2,7 @@
 (function () {
   const $ = id => document.getElementById(id);
   const viewer = $('viewer'), deck = $('deck'), frames = [...deck.children];
+  const tabs = [...$('deckTabs').children];
   let now = 0;
 
   const fit = () => {
@@ -11,7 +12,11 @@
   function show(i, record = true) {
     now = Math.max(0, Math.min(frames.length - 1, i));
     frames.forEach((f, k) => f.classList.toggle('on', k === now));
-    $('pos').textContent = `${now + 1} / ${frames.length}`;
+    // 枚数は、いま見ている種類（MATSの分析／応募書類と選考）の中で数える
+    const first = Math.max(...tabs.map(t => t.dataset.first - 1).filter(k => k <= now));
+    const end = Math.min(frames.length, ...tabs.map(t => t.dataset.first - 1).filter(k => k > now));
+    tabs.forEach(t => t.setAttribute('aria-pressed', t.dataset.first - 1 === first));
+    $('pos').textContent = `${now - first + 1} / ${end - first}`;
     $('jump').value = now + 1;
     $('prev').disabled = now === 0;
     $('next').disabled = now === frames.length - 1;
@@ -22,7 +27,8 @@
   const fromHash = () => { const m = /^#slide-(\d+)$/.exec(location.hash); return m ? m[1] - 1 : 0; };
 
   document.documentElement.classList.add('js');
-  $('deckBar').hidden = $('deckHelp').hidden = false;
+  $('deckBar').hidden = $('deckTabs').hidden = $('deckHelp').hidden = false;
+  tabs.forEach(t => { t.onclick = () => show(t.dataset.first - 1); });
   $('prev').onclick = () => show(now - 1);
   $('next').onclick = () => show(now + 1);
   $('jump').onchange = e => show(e.target.value - 1);

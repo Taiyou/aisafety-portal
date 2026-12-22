@@ -97,3 +97,12 @@ summary { cursor: pointer; }
 .onpage a { display: inline-block; padding: 3px 0; color: var(--accent); }
 h2[id], h3[id] { scroll-margin-top: 12px; }
 .toTop { position: fixed; right: 16px; bottom: 16px; z-index: 3; background: var(--card); color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font-size: 13px; text-decoration: none; }
+
+/* 選考の流れ（mats.html） */
+.stages { list-style: none; margin: 12px 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.stages li { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--fg); border-radius: 0 0 8px 8px; padding: 10px 14px; }
+.stages h3 { margin: 0; }
+.stages p { margin: 4px 0 0; font-size: 13.5px; }
+.stages .when { color: var(--muted); font-size: 12.5px; }
+@media (max-width: 960px) { .stages { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .stages { grid-template-columns: 1fr; } }

@@ -1,7 +1,8 @@
 /* MATSのスライド（mats-slides.html）。スライドの中は 1920×1080 の固定座標で、mats-slides.js が枠の幅に合わせて縮小する。
    ほかのページの部品と名前が重ならないよう、スライドの中のクラスは s- で始める。色は明暗の設定によらず一定。 */
 .deckBar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 0 0 10px; }
-.deckBar[hidden] { display: none; }
+.deckBar[hidden], .deckTabs[hidden] { display: none; }
+.deckTabs { margin: 0 0 10px; }
 .deckBar button { padding: 8px 14px; }
 .deckBar button:disabled { opacity: .4; cursor: default; }
 .deckBar button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
@@ -14,13 +15,13 @@
 .js .frame.on { display: block; }
 .big .frame { width: 960px; }
 #viewer:fullscreen { background: #171717; display: flex; flex-direction: column; justify-content: center; align-items: center; }
-#viewer:fullscreen .deckBar, #viewer:fullscreen #deckHelp { display: none; }
+#viewer:fullscreen .deckBar, #viewer:fullscreen .deckTabs, #viewer:fullscreen #deckHelp { display: none; }
 #viewer:fullscreen .deck { overflow: hidden; width: min(100vw, 177.78vh); }
 #viewer:fullscreen .frame { width: 100%; border: 0; border-radius: 0; }
 @media (max-width: 720px) { #zoom { display: inline-block; } .deckBar label { flex-basis: 100%; } #jump { max-width: calc(100vw - 80px); } }
 @media print {
   @page { size: 1920px 1080px; margin: 0; }
-  body > header, footer, .deckBar, #deckHelp { display: none !important; }
+  body > header, footer, .deckBar, .deckTabs, #deckHelp { display: none !important; }
   main { max-width: none; padding: 0; }
   .deck { overflow: visible; }
   .js .frame, .frame { display: block; width: 1920px; height: 1080px; border: 0; border-radius: 0; margin: 0; break-after: page; }
@@ -59,6 +60,12 @@
 .slide .s-msg .s-t { width:1560px }
 .slide .s-msg h4 { font-size:32px; font-weight:700; line-height:1.4 }
 .slide .s-msg p { font-size:26px; line-height:1.5 }
+.slide .s-box .s-k, .slide .s-dark .s-k { font-size:24px; line-height:1.5; font-weight:700 }
+.slide .s-row .s-box h4, .slide .s-row .s-dark h4 { margin-top:4px }
+.slide .s-box .s-r, .slide .s-dark .s-r { border-top:1px solid #B9B9B5; padding-top:14px; margin-top:18px }
+.slide .s-row { position:absolute; left:128px; width:1664px; display:flex; gap:32px }
+.slide .s-row .s-box, .slide .s-row .s-dark { position:relative; flex:1 }
+.slide .s-box .s-num, .slide .s-note .s-num { font-size:72px; font-weight:700; line-height:1.2 }
 .slide hr { margin: 0; border: 0; }
 .slide table { border-collapse: collapse; table-layout: fixed; min-width: 0; border: 1px solid #e2e2de; }
 .slide th, .slide td { padding: .35em .6em; border-bottom: 1px solid #e2e2de; text-align: left; font-weight: 400; vertical-align: top; }
