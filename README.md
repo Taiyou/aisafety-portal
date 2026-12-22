@@ -37,7 +37,7 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 - テスト（ネットワークなし）：`python3 -m unittest discover tests`
 
 ## MATSの分析（`mats.html`、`mats-*.html`）
-概要（`mats.html`）から、ストリームの位置（`mats-map.html`）、話題の重心の動き（`mats-trend.html`）、テーマと研究領域（`mats-themes.html`）、メンター一覧とコミュニティビルダー（`mats-mentors.html`）、発表用のスライド（`mats-slides.html`。「MATSの分析」16枚と「応募書類と選考」12枚）に分かれています。`mats.js` は、開いたページにある節だけを描きます。
+概要（`mats.html`）から、ストリームの位置（`mats-map.html`）、話題の重心の動き（`mats-trend.html`）、テーマと研究領域（`mats-themes.html`）、メンター一覧とコミュニティビルダー（`mats-mentors.html`）、発表用のスライド（`mats-slides.html`。「MATSの分析」16枚と「応募書類と選考」14枚）に分かれています。`mats.js` は、開いたページにある節だけを描きます。
 
 ストリームとメンターは `data/mats_summer2027.json`、過去の回との比較は `data/mats_history.json` を読みます。自動更新はなく、matsprogram.org の夏2027ページを見て手で直します（`meta.retrieved_on` も更新）。
 - `mentors`：公式ページの所属・肩書き・トラック・研究領域。`new_since_1217` は2026-12-17の一覧（40人）になかった人。
@@ -48,9 +48,10 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 - `data/mats_history.csv`：冬2023〜冬2027のメンター（1行が1人の1回分）。`affiliation` と `areas` は2026年12月時点の所属と研究領域で、`basis` が `estimated` の行は公式一覧に載っていない人の推定です。`source` は、その回のメンターだった根拠（`directory`＝公式メンター一覧、`mentor-page`＝個別ページなど、URL＝公開記事）。
 - `data/mats_term_unverified.json`：公式のメンターページはあるが、参加した回を確かめられていない人。一覧には「回は未確認」と付けて出し、人数や重心には入れません。
 - `mats_summer2027.json`・`mats_history.csv`・`papers.csv` のMATS分を変えたら `python3 scripts/mats_history.py` を実行して `data/mats_history.json` を作り直します。計算方法とそろっていない回はスクリプトの冒頭にあります。
+- `mats*.css` か `mats*.js` を変えたら `python3 scripts/mats_version.py` を実行します。読み込むURLの番号（`?v=…`）が変わり、ブラウザに残った古いファイルと新しいページが混ざってボタンなどが動かなくなるのを防ぎます。忘れるとテストが知らせます。
 - 数字を変えたら `python3 -m unittest discover tests` で、ページの文章とデータが合っているか確かめられます。
 - `data/mats_selection.json`：概要ページの「選考の流れ」。1つの要素が1つの回で、`mats_selection.js` が切り替えボタンを作ります。新しい回が出たら `terms` の先頭に足し、過去の回は残します。先頭の回は、読み込めないときの控えとして `mats.html` にも同じ文章を書きます（テストがずれを知らせます）。`checked_on` は公式ページを見た日です。
-- 「応募書類と選考」のスライドは夏2027のもので、2026-12-21時点の公式ページ（/apply、/faq、/tracks）を手でまとめています。日程や書類が変わったら `data/mats_selection.json` と両方を直します。
+- 「応募書類と選考」のスライドは夏2027のもので、公式ページ（/apply、/faq、/tracks、2026-12-21の保存版）と設問一覧（Notion、2026-12-22）を手でまとめています。設問は要約で、原文は載せません。日程や書類が変わったら `data/mats_selection.json` と両方を直します。
 - スライドは2026-12-21時点の数字を手で書いたもので、データを直しても変わりません。テストが数字のずれを知らせたら、スライドの数字と日付を直します。
 
 ## 閲覧数の計測（任意）

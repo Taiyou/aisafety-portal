@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-import mats_history
+import mats_history, mats_version
 
 D = json.loads((ROOT / "data/mats_summer2027.json").read_text(encoding="utf-8"))
 TRACKS = {"Empirical", "Theory", "Strategy and Forecasting", "Policy and Governance", "Systems Security", "Biosecurity"}
@@ -150,6 +150,13 @@ class Mats(unittest.TestCase):
         self.assertEqual(re.findall(r'<li><h3>(.*?)</h3><p class="when">(.*?)</p><p>(.*?)</p></li>', page),
                          [(s["name"], s["when"], s["text"]) for s in first["stages"]])
         self.assertIn(f'{first["label"]}の内容は', page)
+
+    def test_asset_versions(self):
+        """CSSとJSのURLの番号が、今の中身と合っているか（合わなければ scripts/mats_version.py を実行）。"""
+        for p in ROOT.glob("mats*.html"):
+            page = p.read_text(encoding="utf-8")
+            self.assertIn("?v=", page, p.name)
+            self.assertEqual(mats_version.stamp(page), page, p.name)
 
     def test_unverified_term(self):
         """回を確かめられていない人が、確かめた名簿と重なっていないか。"""
