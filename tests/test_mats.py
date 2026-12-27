@@ -89,7 +89,7 @@ class Mats(unittest.TestCase):
         seen = {m["slug"] for t, people in mats_history.rosters().items() if t != "S27" for m in people}
         core = [s for s in D["streams"] if s["themes"].get("multiagent", {}).get("level") == "core"]
         new = sum(not set(s["mentors"]) & seen for s in core)
-        self.assertIn(f"{len(core)}つのうち{new}つは", (ROOT / "mats.html").read_text(encoding="utf-8"))
+        self.assertIn(f"{len(core)}ストリームのうち{new}つは", (ROOT / "mats.html").read_text(encoding="utf-8"))
 
     def test_links_between_pages(self):
         """分けたページどうしのリンクと、以前の #… の転送先があるか（theme-* は mats.js が付ける）。"""
