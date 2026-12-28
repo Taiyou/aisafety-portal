@@ -3,7 +3,11 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const NS = 'http://www.w3.org/2000/svg';
-  const THEMES = [['welfare', 'AI福祉・幸福'], ['values', '価値バイアス・多元性'], ['multiagent', 'マルチエージェント']];
+  const THEMES = [['welfare', 'AI福祉・幸福'], ['values', '価値バイアス・多元性'], ['multiagent', 'マルチエージェント'], ['reward', '報酬・選好']];
+  // 「報酬・選好」の内訳。themes.reward.kinds に入る
+  const KINDS = [['human', '人の選好・価値', '人が何を望むかを引き出し、まとめ、AIに学ばせる研究と、AIが人の選好に与える影響の研究です。'],
+    ['reward', '報酬の設計と抜け穴', '訓練の目標になる報酬や報酬モデルの作り方、報酬ハッキングの検出と予防です。'],
+    ['model', 'モデル自身の選好・目標', '訓練の結果、モデルにどんな選好、価値、目標が宿るかを調べる研究です。']];
   const TRACK = { 'Empirical': '実証', 'Theory': '理論', 'Strategy and Forecasting': '戦略・予測', 'Policy and Governance': '政策・ガバナンス',
     'Systems Security': 'システムセキュリティ', 'Biosecurity': 'バイオセキュリティ' };
   const TRACK_ALL = Object.assign({ 'Founding and Field-Building': '創業・分野形成' }, TRACK);
@@ -58,6 +62,10 @@
     };
     const counts = Object.keys(AREA).map(a => [a, mentors.filter(m => m.areas.includes(a)).length]).sort((a, b) => b[1] - a[1]);   // 研究領域ごとの人数（多い順）
 
+    const kindNames = s => KINDS.filter(([k]) => s.themes.reward.kinds.includes(k)).map(([, t]) => t).join('、');
+    const coreFirst = k => (a, b) => (a.themes[k].level === 'core' ? 0 : 1) - (b.themes[k].level === 'core' ? 0 : 1);
+    const levelBadge = t => el('span', 'badge' + (t.level === 'core' ? ' core' : ''), t.level === 'core' ? '主題・柱' : '一部で関わる');
+
     // ページは分かれているので、そのページに置き場所がある節だけを描く
     if ($('map')) mapSection();
     if ($('themes')) themeSection();
@@ -71,19 +79,21 @@
       const carried = streams.filter(s => s.position === 'carried').length;
       $('posnote').textContent = `${carried} ストリームはメンターごとに付けた12月17日の値を引き継ぎ、残る ${streams.length - carried} は募集文を読んで今回付けました。`;
       const chips = $('themeChips');
-      [['', '3テーマすべて']].concat(THEMES).forEach(([k, t]) => {
+      const press = (box, i) => box.querySelectorAll('button').forEach((x, n) => x.setAttribute('aria-pressed', String(n === i)));
+      [['', `${THEMES.length}テーマすべて`]].concat(THEMES).forEach(([k, t]) => {
         const b = el('button'); b.type = 'button'; b.setAttribute('aria-pressed', String(k === theme));
         if (k) b.appendChild(el('span', 'key k-' + k));
         b.append(t);
-        b.addEventListener('click', () => { theme = k; chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); draw(); });
+        b.addEventListener('click', () => { setTheme(k); draw(); });
         chips.appendChild(b);
       });
       terms.forEach(t => {
         const b = el('button', null, t.label); b.type = 'button'; b.setAttribute('aria-pressed', String(t === term));
-        b.addEventListener('click', () => { term = t; selected = null; $('detail').textContent = '';
-          $('termChips').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); setTerm(); draw(); });
+        b.addEventListener('click', () => { pickTerm(t); draw(); });
         $('termChips').appendChild(b);
       });
+      function setTheme(k) { theme = k; press(chips, THEMES.findIndex(([x]) => x === k) + 1); }
+      function pickTerm(t) { term = t; selected = null; $('detail').textContent = ''; press($('termChips'), terms.indexOf(t)); setTerm(); }
       function setTerm() {
         const sel = $('mapTrack'), used = Object.keys(TRACK_ALL).filter(k => term.points.some(p => p.tracks.includes(k)));
         const keep = used.includes(sel.value) ? sel.value : '';
@@ -91,7 +101,7 @@
         const n = k => term.points.filter(p => p.themes[k] && p.themes[k].level === 'core').length;
         $('termNote').textContent = term.byMentor
           ? `${term.label}：この回はストリームの一覧が公式ページに残っていないので、メンター${term.points.length}人を1人1点で示しています${term.stated ? `（公式の人数は${term.stated}人）` : ''}。${term.missing ? `研究領域が分からない${term.missing}人は載せていません。` : ''}`
-          : `${term.label}：${term.points.length}ストリーム。主題か柱の1つにしているのは、AI福祉・幸福が${n('welfare')}、価値バイアス・多元性が${n('values')}、マルチエージェントが${n('multiagent')}です。`;
+          : `${term.label}：${term.points.length}ストリーム。主題か柱の1つにしているのは、AI福祉・幸福が${n('welfare')}、価値バイアス・多元性が${n('values')}、マルチエージェントが${n('multiagent')}、報酬・選好が${n('reward')}です。`;
       }
       setTerm();
       $('mapTrack').addEventListener('change', draw);
@@ -146,7 +156,7 @@
         });
         pts.sort((a, b) => (a.k ? 1 : 0) - (b.k ? 1 : 0)).forEach(p => {
           const g = svg('g', { class: 'pt' + (p.dim ? ' dim' : '') + (selected === p.s ? ' sel' : ''), tabindex: p.dim ? -1 : 0, role: 'button',
-            'aria-label': `${p.s.name}。${themeOf(p.s).map(([, t]) => t).join('、') || '3テーマ以外'}` });
+            'aria-label': `${p.s.name}。${themeOf(p.s).map(([, t]) => t).join('、') || 'どのテーマにも入らない'}` });
           const core = p.k && p.s.themes[p.k].level === 'core', c = p.k ? `var(--t-${p.k})` : 'var(--dot)';
           g.appendChild(svg('circle', { cx: p.x, cy: p.y, r: 12, class: 'hit' }));
           const dot = svg('circle', { cx: p.x, cy: p.y, r: p.k && !core ? r - 1 : p.k ? r : r - 2 });
@@ -177,8 +187,26 @@
         const h = el('p'); const b = el('strong'); b.append(s.isMentor ? s.name : link(s.name, `${BASE}stream/${s.slug}`)); h.appendChild(b); d.appendChild(h);
         d.appendChild(el('p', null, s.summary));
         const m = el('p', 'meta', s.tracks.length ? s.tracks.map(t => TRACK_ALL[t]).join('・') + (s.mentors.length ? '｜' : '') : ''); m.appendChild(mentorLine(s)); d.appendChild(m);
-        themeOf(s).forEach(([k, t]) => { const p = el('p'); p.append(el('span', 'key k-' + k), ` ${t}：${s.themes[k].reason}`); d.appendChild(p); });
+        themeOf(s).forEach(([k, t]) => { const p = el('p'); p.append(el('span', 'key k-' + k), ` ${t}${k === 'reward' ? `（${kindNames(s)}）` : ''}：${s.themes[k].reason}`); d.appendChild(p); });
       }
+
+      // 報酬・選好の内訳ごとの一覧（夏2027）。「地図で見る」で上の地図のその点を選ぶ
+      KINDS.forEach(([kind, title, about]) => {
+        const list = streams.filter(s => s.themes.reward && s.themes.reward.kinds.includes(kind)).sort(coreFirst('reward')), ul = el('ul', 'items');
+        $('rewardKinds').append(el('h3', null, `${title}（${list.length}）`), el('p', null, about), ul);
+        list.forEach(s => {
+          const li = el('li', 'item'), h = el('h3'), m = el('div', 'meta'), b = el('button', 'onMap', '地図で見る'); b.type = 'button';
+          b.setAttribute('aria-label', `${s.name}を地図で見る`);
+          b.addEventListener('click', () => {
+            const last = terms[terms.length - 1]; pickTerm(last); setTheme('reward'); $('mapTrack').value = '';
+            selected = last.points.find(p => p.slug === s.slug); draw(); detail(selected); $('themeChips').scrollIntoView();
+          });
+          h.append(link(s.name, `${BASE}stream/${s.slug}`)); m.append(levelBadge(s.themes.reward), mentorLine(s));
+          const also = THEMES.filter(([k]) => k !== 'reward' && s.themes[k]).map(([, t]) => t);
+          li.append(h, m, el('p', 'why', s.themes.reward.reason + '。')); if (also.length) li.appendChild(el('div', 'meta', 'ほかのテーマ：' + also.join('、')));
+          li.appendChild(b); ul.appendChild(li);
+        });
+      });
 
       draw();
       let last = $('map').clientWidth;
@@ -190,11 +218,16 @@
       THEMES.forEach(([k, t]) => {
         const h = el('h3', 'themeHead'); h.id = 'theme-' + k; h.append(el('span', 'key k-' + k), t); $('themes').appendChild(h);
         if (k === 'welfare') $('themes').appendChild(el('p', null, '冬2027まで続けてメンターだった Anthropic の Kyle Fish と Sam Bowman（どちらも研究領域に AI Welfare を挙げる）は、夏2027の一覧にはまだ載っていません。'));
+        if (k === 'reward') {
+          const p = el('p', null, '報酬モデル、報酬ハッキング、人やモデルの選好など、価値システムを扱うストリームです。内訳ごとの一覧は、'), a = el('a', null, 'ストリームの位置のページ');
+          a.href = 'mats-map.html#h-reward'; p.append(a, 'にあります。'); $('themes').appendChild(p);
+        }
         const ul = el('ul', 'items');
-        streams.filter(s => s.themes[k]).sort((a, b) => (a.themes[k].level === 'core' ? 0 : 1) - (b.themes[k].level === 'core' ? 0 : 1)).forEach(s => {
-          const li = el('li', 'item'), core = s.themes[k].level === 'core';
+        streams.filter(s => s.themes[k]).sort(coreFirst(k)).forEach(s => {
+          const li = el('li', 'item');
           const h3 = el('h3'); h3.appendChild(link(s.name, `${BASE}stream/${s.slug}`)); li.appendChild(h3);
-          const m = el('div', 'meta'); m.append(el('span', 'badge' + (core ? ' core' : ''), core ? '主題・柱' : '一部で関わる'), s.tracks.map(x => TRACK[x]).join('・') + '｜', mentorLine(s)); li.appendChild(m);
+          const m = el('div', 'meta'); m.append(levelBadge(s.themes[k]), s.tracks.map(x => TRACK[x]).join('・') + '｜', mentorLine(s)); li.appendChild(m);
+          if (k === 'reward') li.appendChild(el('div', 'meta', '内訳：' + kindNames(s)));
           li.appendChild(el('p', 'why', s.themes[k].reason + '。'));
           ul.appendChild(li);
         });

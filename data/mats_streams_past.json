@@ -183,7 +183,16 @@
    "x": 0.13,
    "y": 0.23,
    "position": "mentors",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "reward",
+      "model"
+     ],
+     "reason": "目標の内部表現と、報酬の与え方で強化学習の汎化がどう変わるかを扱う"
+    }
+   }
   },
   {
    "term": "S26",
@@ -286,7 +295,15 @@
    "x": 0.3,
    "y": 0.32,
    "position": "mentors",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "core",
+     "kinds": [
+      "reward"
+     ],
+     "reason": "報酬ハッキングが主題の1つ"
+    }
+   }
   },
   {
    "term": "S26",
@@ -664,7 +681,15 @@
    "x": 0.6,
    "y": 0.55,
    "position": "mentors",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "reward"
+     ],
+     "reason": "エージェントへの報酬の指定と、指定の誤りの危険を扱う"
+    }
+   }
   },
   {
    "term": "S26",
@@ -713,6 +738,13 @@
     "multiagent": {
      "level": "core",
      "reason": "複数の主体の相互作用や連合の理論"
+    },
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "model"
+     ],
+     "reason": "主体が自分の価値をどう変えるかの理論を含む"
     }
    }
   },
@@ -1135,6 +1167,13 @@
     "values": {
      "level": "near",
      "reason": "モデルの選好を扱う"
+    },
+    "reward": {
+     "level": "core",
+     "kinds": [
+      "model"
+     ],
+     "reason": "LLMの選好と価値が研究項目の1つ。自己申告の選好と、選択に表れる選好のずれを問う"
     }
    }
   },
@@ -1738,7 +1777,15 @@
    "x": 0.05,
    "y": 0.05,
    "position": "mentors",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "reward"
+     ],
+     "reason": "報酬ハッキングの理論を、企画の1つで扱う"
+    }
+   }
   },
   {
    "term": "W27",
@@ -1871,6 +1918,13 @@
     "values": {
      "level": "near",
      "reason": "モデルの動機と性格を扱う"
+    },
+    "reward": {
+     "level": "core",
+     "kinds": [
+      "model"
+     ],
+     "reason": "モデルの動機と性格が主題。モデルの現実的な選好の測定や、強化学習による報酬ハッキング傾向の漏れも扱う"
     }
    }
   },
@@ -1977,7 +2031,15 @@
    "x": 0.2,
    "y": 0.25,
    "position": "mentors",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "model"
+     ],
+     "reason": "価値や信念をモデルに頑健に持たせる方法を扱う"
+    }
+   }
   },
   {
    "term": "W27",
@@ -2650,11 +2712,25 @@
    "values": {
     "level": "near",
     "reason": "言語モデルに表れる道徳的信念の研究"
+   },
+   "reward": {
+    "level": "near",
+    "kinds": [
+     "model"
+    ],
+    "reason": "言語モデルに表れる道徳的信念の研究"
    }
   },
   "old:stuart-armstrong": {
    "values": {
     "level": "near",
+    "reason": "人間の価値の学習と外挿の研究"
+   },
+   "reward": {
+    "level": "near",
+    "kinds": [
+     "human"
+    ],
     "reason": "人間の価値の学習と外挿の研究"
    }
   },
@@ -2662,12 +2738,35 @@
    "values": {
     "level": "near",
     "reason": "人間の価値の学習と外挿の研究"
+   },
+   "reward": {
+    "level": "near",
+    "kinds": [
+     "human"
+    ],
+    "reason": "人間の価値の学習と外挿の研究"
    }
   },
   "carroll": {
    "values": {
     "level": "near",
     "reason": "AIが人の選好を変える問題の研究"
+   },
+   "reward": {
+    "level": "near",
+    "kinds": [
+     "human"
+    ],
+    "reason": "AIが人の選好を変える問題の研究"
+   }
+  },
+  "turner": {
+   "reward": {
+    "level": "near",
+    "kinds": [
+     "model"
+    ],
+    "reason": "人の価値の形成についての shard theory の共同提案者"
    }
   }
  }

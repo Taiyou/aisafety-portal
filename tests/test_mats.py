@@ -24,8 +24,10 @@ class Mats(unittest.TestCase):
             self.assertTrue(s["tracks"] and set(s["tracks"]) <= TRACKS, s["slug"])
             self.assertIn(s["position"], ("carried", "estimated"))
             for k, t in s["themes"].items():
-                self.assertIn(k, ("welfare", "values", "multiagent"))
+                self.assertIn(k, ("welfare", "values", "multiagent", "reward"))
                 self.assertIn(t["level"], ("core", "near"))
+                self.assertEqual(k == "reward", bool(t.get("kinds")), s["slug"])
+                self.assertLessEqual(set(t.get("kinds", [])), {"human", "reward", "model"}, s["slug"])
                 self.assertTrue(t["reason"])
 
     def test_page_text_matches_data(self):
@@ -37,6 +39,17 @@ class Mats(unittest.TestCase):
         self.assertIn(f'だけで{len(core("multiagent"))}ストリーム', page)
         self.assertEqual({m["slug"] for m in D["mentors"] if "AI Welfare" in m["areas"]}, {m for s in w for m in s["mentors"]})
         self.assertIn(f'{len(D["streams"])}ストリーム・メンター{len(D["mentors"])}人', (ROOT / "index.html").read_text(encoding="utf-8"))
+
+    def test_reward_text_matches_data(self):
+        """「報酬・選好など価値システム」の文章に書いた数字がデータと合っているか。"""
+        r = [s for s in D["streams"] if "reward" in s["themes"]]
+        core = sum(s["themes"]["reward"]["level"] == "core" for s in r)
+        page = (ROOT / "mats-map.html").read_text(encoding="utf-8")
+        self.assertIn(f"ストリームは{len(r)}あり、そのうち{core}つが主題", page)
+        self.assertIn(f'{len(r)}のうち{sum(s["x"] < .5 for s in r)}が左半分', page)
+        self.assertIn(f'両方に入るストリームは{sum("values" in s["themes"] for s in r)}つ', page)
+        self.assertEqual([s["name"] for s in r if "reward" in s["themes"]["reward"]["kinds"] and not (s["x"] < .5 and s["y"] < .5)], ["Peter Henderson"])
+        self.assertIn(f"扱うのは{len(r)}ストリームで、主題か柱の1つにしているのは{core}つ", (ROOT / "mats.html").read_text(encoding="utf-8"))
 
     def test_history_is_up_to_date(self):
         """mats_history.json を作り直し忘れていないか。"""
@@ -80,8 +93,10 @@ class Mats(unittest.TestCase):
             self.assertLessEqual(set(s["tracks"]), TRACKS | {"Founding and Field-Building"}, s["slug"])
             self.assertTrue(s["summary"], s["slug"])
             for k, t in s["themes"].items():
-                self.assertIn(k, ("welfare", "values", "multiagent"))
+                self.assertIn(k, ("welfare", "values", "multiagent", "reward"))
                 self.assertIn(t["level"], ("core", "near"))
+                self.assertEqual(k == "reward", bool(t.get("kinds")), s["slug"])
+                self.assertLessEqual(set(t.get("kinds", [])), {"human", "reward", "model"}, s["slug"])
         self.assertEqual(counts, past["meta"]["counts"])
         self.assertEqual(len({s["slug"] for s in past["streams"]}), len(past["streams"]))
         multi = lambda t: sum(s["term"] == t and s["themes"].get("multiagent", {}).get("level") == "core" for s in past["streams"])
@@ -96,7 +111,7 @@ class Mats(unittest.TestCase):
         pages = {p.name: p.read_text(encoding="utf-8") for p in ROOT.glob("mats*.html")}
         self.assertEqual(len(pages), 6)
         ids = {n: re.findall(r'\bid="([^"]+)"', s) for n, s in pages.items()}
-        ids["mats-themes.html"] += ["theme-" + k for k in ("welfare", "values", "multiagent")]
+        ids["mats-themes.html"] += ["theme-" + k for k in ("welfare", "values", "multiagent", "reward")]
         for n, s in pages.items():
             self.assertEqual(len(ids[n]), len(set(ids[n])), n)
             self.assertEqual(s.count('aria-current="page"'), 1, n)

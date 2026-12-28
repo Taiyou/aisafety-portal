@@ -42,7 +42,8 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 ストリームとメンターは `data/mats_summer2027.json`、過去の回との比較は `data/mats_history.json` を読みます。自動更新はなく、matsprogram.org の夏2027ページを見て手で直します（`meta.retrieved_on` も更新）。
 - `mentors`：公式ページの所属・肩書き・トラック・研究領域。`new_since_1217` は2026-12-17の一覧（40人）に、`added_since_1221` は2026-12-21の一覧（102人）になかった人。研究領域が公式ページに載っていない人は `areas` を空にし、募集文と経歴からの推定を `areas_estimated` に書きます（重心と地図の点にだけ使い、ページでは「推定」と付きます）。公式に載ったら `areas` に移します。
 - `streams`：`summary` は募集文の要約。`x`（0＝モデルの内部・理論 → 1＝社会・ガバナンス）、`y`（0＝単一のモデル → 1＝複数のエージェント・集団）は**解釈**です。`position` が `carried` なら以前メンターごとに付けた値（複数なら平均）、`estimated` なら募集文から付けた値。
-- `themes`：3テーマの割り当て（解釈）。`core`＝主題か柱の1つ、`near`＝一部で関わる。`reason` に根拠を書きます。
+- `themes`：4テーマの割り当て（解釈）。`core`＝主題か柱の1つ、`near`＝一部で関わる。`reason` に根拠を書きます。
+- `themes.reward`（報酬・選好）：募集文が報酬、選好、価値、目標のどれかを研究の対象に挙げるもの。参考文献、応募条件、略歴だけの言及は入れません。`kinds` は内訳で、`human`＝人の選好・価値、`reward`＝報酬の設計と抜け穴、`model`＝モデル自身の選好・目標（複数可）。`values`（誰の価値か、どう偏るか）と重なってかまいません。
 - `field_building`：Founding and Field-Building に関わるメンター（秋2026・冬2027）。
 - `data/mats_streams_past.json`：夏2026・秋2026・冬2027のストリーム（公式の各回のページにある47・38・53件）。位置は `position` が `mentors` ならメンターの位置の平均、`estimated` なら付け直した値（`position_reason` に理由）。`tracks_from` が `mentors` のものは、メンターのトラックから補いました。`mentor_themes` は、ストリームの一覧が残っていない冬2026以前のメンターに付けたテーマです。
 - `data/mats_history.csv`：冬2023〜冬2027のメンター（1行が1人の1回分）。`affiliation` と `areas` は2026年12月時点の所属と研究領域で、`basis` が `estimated` の行は公式一覧に載っていない人の推定です。`source` は、その回のメンターだった根拠（`directory`＝公式メンター一覧、`mentor-page`＝個別ページなど、URL＝公開記事）。

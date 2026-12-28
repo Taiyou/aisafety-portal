@@ -39,6 +39,13 @@
     "values": {
      "level": "near",
      "reason": "モデル自身の価値観が、利用者に知らせずに回答を左右する問題（value leakage）を扱う"
+    },
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "model"
+     ],
+     "reason": "モデル自身の価値観が、利用者に知らせずに回答を左右する問題（value leakage）を扱う"
     }
    }
   },
@@ -56,7 +63,15 @@
    "x": 0.15,
    "y": 0.2,
    "position": "carried",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "reward"
+     ],
+     "reason": "研究範囲の1つに、仕様の抜け穴を突く行動（specification gaming）の緩和を挙げる"
+    }
+   }
   },
   {
    "slug": "duvenaud-13",
@@ -81,6 +96,13 @@
     "multiagent": {
      "level": "near",
      "reason": "文明規模での主体性と権力をモデル化する"
+    },
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "human"
+     ],
+     "reason": "どんな条件なら道徳的な価値が収束するかを、文明の規模で問う"
     }
    }
   },
@@ -135,7 +157,16 @@
    "x": 0.25,
    "y": 0.3,
    "position": "estimated",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "reward",
+      "model"
+     ],
+     "reason": "訓練の目標が報酬ハッキングや動機づけられた推論を生む仕組みと、自分の目標を持たずに予測を学ぶAI（Scientist AI）を扱う"
+    }
+   }
   },
   {
    "slug": "paskov-13",
@@ -170,6 +201,13 @@
     "multiagent": {
      "level": "core",
      "reason": "マルチエージェント知能の理論が主題"
+    },
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "model"
+     ],
+     "reason": "期待効用の最大化に代わる、主体の目標の理論を探す。人やモデルの選好を測る研究ではない"
     }
    }
   },
@@ -283,6 +321,14 @@
     "values": {
      "level": "near",
      "reason": "報酬モデルのバイアスと、人の選好の引き出し方が研究項目。選好の多元性は募集文になく、メンターの Rachel Freedman の研究で扱われている"
+    },
+    "reward": {
+     "level": "core",
+     "kinds": [
+      "human",
+      "reward"
+     ],
+     "reason": "人の選好から報酬モデルを作り、言語モデルの振る舞いを導くまでの全体が主題。言葉にしにくい選好の引き出し方、報酬モデルのバイアス、報酬ハッキングの検出と予防"
     }
    },
    "added_since_1221": true
@@ -329,6 +375,13 @@
     "multiagent": {
      "level": "core",
      "reason": "3つの企画のうち2つが、エージェントの群れとマルチエージェント強化学習"
+    },
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "model"
+     ],
+     "reason": "目標や欲求の違う多数の教師役から、モデルの性格や価値がどう決まるかを扱う"
     }
    },
    "added_since_1221": true
@@ -400,6 +453,13 @@
     "multiagent": {
      "level": "near",
      "reason": "3つの企画の1つが、エージェントの群れの大きさと報酬ハッキングの関係"
+    },
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "reward"
+     ],
+     "reason": "エージェントの群れの大きさで報酬ハッキングがどう変わるかを、企画の1つで扱う"
     }
    },
    "added_since_1221": true
@@ -694,6 +754,13 @@
     "values": {
      "level": "near",
      "reason": "LLMの選好と価値が研究項目。自己申告の選好と実際の選好のずれを問う"
+    },
+    "reward": {
+     "level": "core",
+     "kinds": [
+      "model"
+     ],
+     "reason": "LLMの選好と価値が研究項目の1つ。自己申告の選好と、選択に表れる選好がいつ、なぜずれるかを問う"
     }
    }
   },
@@ -994,7 +1061,15 @@
    "x": 0.6,
    "y": 0.55,
    "position": "carried",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "reward"
+     ],
+     "reason": "エージェントへの報酬の指定をゲーム理論も使って補うことと、長期の探索で報酬の指定の誤りが大きくなる危険を扱う"
+    }
+   }
   },
   {
    "slug": "stein-13",
@@ -1030,6 +1105,13 @@
     "multiagent": {
      "level": "near",
      "reason": "複数のAIが似た誤りをする依存関係と、集団の意思決定への影響を扱う"
+    },
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "human"
+     ],
+     "reason": "AIの利用が人の信念と選好をどう変えるかを、実験の1つで扱う"
     }
    }
   },
@@ -1126,7 +1208,15 @@
    "x": 0.17,
    "y": 0.4,
    "position": "carried",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "reward"
+     ],
+     "reason": "モデル内部の活性の監視が、報酬ハッキングにどれだけ効くかを問う"
+    }
+   }
   },
   {
    "slug": "sam-13",
@@ -1157,7 +1247,15 @@
    "x": 0.35,
    "y": 0.35,
    "position": "estimated",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "human"
+     ],
+     "reason": "人の目的を推し量りながら助ける「アシスタンスゲーム」で訓練したエージェントが、監督しやすくなるかを試す"
+    }
+   }
   },
   {
    "slug": "arike-13",
@@ -1234,7 +1332,15 @@
    "x": 0.35,
    "y": 0.4,
    "position": "estimated",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "core",
+     "kinds": [
+      "reward"
+     ],
+     "reason": "強化学習に使っても報酬ハッキングを減らせるジャッジを作る。報酬ハッキングを安く測る方法と、訓練の途中に人の評価を入れる方法が例題"
+    }
+   }
   },
   {
    "slug": "conitzer-13",
@@ -1258,6 +1364,13 @@
     "multiagent": {
      "level": "core",
      "reason": "協調AIの基礎。ゲーム理論でマルチエージェント系を扱う"
+    },
+    "reward": {
+     "level": "core",
+     "kinds": [
+      "human"
+     ],
+     "reason": "選好の異なる人々の集まりに仕えるAIを、社会選択理論で作り評価する。RLHFの評価者を一部だけ抽出したときの影響も例題"
     }
    }
   },
@@ -1274,7 +1387,15 @@
    "x": 0.35,
    "y": 0.35,
    "position": "estimated",
-   "themes": {}
+   "themes": {
+    "reward": {
+     "level": "near",
+     "kinds": [
+      "human"
+     ],
+     "reason": "選好のモデル化を、訓練時の監督手法の1つとして使う。人の難しい価値判断をよく再現する採点器づくりも例題"
+    }
+   }
   },
   {
    "slug": "cosio-13",
