@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ストリームの位置｜MATSの分析</title>
-<meta name="description" content="MATS の各回のストリームを、研究テーマの2軸の地図に置いたページ。AI福祉・幸福、価値バイアス・多元性、マルチエージェントのストリームを強調できる。">
+<meta name="description" content="MATS の各回のストリームを、研究テーマの2軸の地図に置いたページ。AI福祉・幸福、価値バイアス・多元性、マルチエージェント、報酬・選好のストリームを強調できる。">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="portal.css">
-<link rel="stylesheet" href="mats.css?v=9a2eed97">
+<link rel="stylesheet" href="mats.css?v=bfc8b220">
 </head>
 <body>
 <header id="top">
@@ -22,6 +22,7 @@
     <a href="mats-slides.html">スライド</a>
   </nav>
   <p class="lead" id="asof"></p>
+  <p class="onpage" id="toc">このページの内容：<a href="#h-map">地図</a>　<a href="#h-reward">報酬・選好など価値システム</a></p>
 </header>
 
 <main>
@@ -41,13 +42,25 @@
     <div id="detail" class="detail" aria-live="polite"></div>
     <p class="note-box">位置は解釈で、MATS が公表しているものではありません。夏2027は、<span id="posnote"></span>夏2026〜冬2027の3回は、各ストリームのメンターの位置を平均したものです（募集文と合わない一部だけ付け直しました）。この3回のテーマは短い紹介文を中心に付けたので、夏2027より見落としが多い可能性があります。点が重なるところは、読めるように少しずらしています。</p>
   </section>
+
+  <section aria-labelledby="h-reward">
+    <h2 id="h-reward">報酬・選好など価値システム（夏2027）</h2>
+    <p>報酬（reward）、選好（preference）、価値を研究対象にするストリームは16あり、そのうち4つが主題か柱の1つにしています。中心は CHAI Rewards &amp; Preferences で、人の選好から報酬モデルを作り、モデルの振る舞いを導くまでを通して扱います。上の地図では「報酬・選好」を押すと強調されます。</p>
+    <ul class="findings">
+      <li><strong>地図での位置</strong>：16のうち13が左半分（モデルの内部・理論寄り）です。報酬の設計と抜け穴を扱うものは、Peter Henderson を除いて左下（単一のモデル寄り）に集まります。人の選好・価値を扱うものは、集団の選好をまとめる FOCAL から個人の選好を引き出す CHAI まで上下に広がります。</li>
+      <li><strong>「価値バイアス・多元性」との違い</strong>：あちらは、誰の価値を反映し、どう偏るかを見ます。こちらは、価値をどう取り出して訓練の目標にし、モデルに何が宿るかを見ます。両方に入るストリームは6つです。</li>
+    </ul>
+    <div id="rewardKinds"></div>
+    <p class="note-box">2026年12月28日に、夏2027の83件のうち技術系を中心に58件の募集文を読み（生物、機器のセキュリティ、政策や戦略が中心のものは、要約だけで除きました）、報酬、選好、価値、目標のどれかを研究の対象として挙げているものを選びました。参考文献、応募条件、メンターの略歴にだけ出てくるものは入れていません。強化学習やモデルの性格の訓練だけで、報酬や価値に触れていないものも除きました。過去の回は、一部の募集文しか確かめていないので、見落としが多い可能性があります。内訳は重なることがあります。</p>
+  </section>
 </main>
+<a class="toTop" href="#top">↑ 上へ</a>
 
 <footer>
   <p><strong>出どころ</strong>：ストリーム、メンターの所属・研究領域、日程は matsprogram.org の公開ページによります。古い回の名簿の一部は、MATS の公開記事で補いました。取得には保存版を含むため、直近の変更が反映されていないことがあります。内容の説明は要約、テーマの割り当てと地図の位置はこのサイトの解釈です。応募の前に必ず公式ページで確かめてください。</p>
   <p>このページは自動では更新されません。データは <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_summer2027.json">data/mats_summer2027.json</a> と <a href="https://github.com/Taiyou/aisafety-portal/blob/main/data/mats_history.csv">data/mats_history.csv</a>（過去の回の名簿と出典）にあります。</p>
 </footer>
-<script src="mats.js?v=27a4c576"></script>
+<script src="mats.js?v=8af3a5a9"></script>
 <script src="analytics.js"></script>
 </body>
 </html>
