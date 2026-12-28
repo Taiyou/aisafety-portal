@@ -1,5 +1,5 @@
 {
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-28",
  "explorer": {
   "curated": 1353,
   "by_collection": {
@@ -8,9 +8,9 @@
    "conference": 1066,
    "mats": 250
   },
-  "arxiv_recent": 403,
+  "arxiv_recent": 420,
   "arxiv_window_days": 30,
-  "arxiv_updated": "2026-12-21"
+  "arxiv_updated": "2026-12-28"
  },
  "glossary": {
   "terms": 28,
@@ -18,7 +18,7 @@
  },
  "classic": {
   "count": 32,
-  "citations_updated": "2026-12-21",
+  "citations_updated": "2026-12-28",
   "links": {
    "ok": 37,
    "suspect": 0,
@@ -26,33 +26,33 @@
    "unknown": 0,
    "error": 0
   },
-  "links_checked": "2026-12-21"
+  "links_checked": "2026-12-28"
  },
  "intro": {
   "curated": 5,
   "courses": 34,
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
  },
  "fellowships": {
-  "count": 135,
-  "open": 21,
+  "count": 149,
+  "open": 32,
   "upcoming": 1,
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
  },
  "grants": {
-  "count": 57,
+  "count": 56,
   "open": 26,
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
  },
  "events": {
-  "count": 21,
-  "updated": "2026-12-21"
+  "count": 41,
+  "updated": "2026-12-28"
  },
  "organizations": {
   "count": 387,
   "with_x": 122,
   "active": 356,
-  "updated": "2026-12-21"
+  "updated": "2026-12-28"
  },
  "errors": []
 }

@@ -6,8 +6,8 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AISafety.com",
-  "api_generated_at": "2026-12-21T21:54:24.798Z",
-  "fetched_on": "2026-12-21"
+  "api_generated_at": "2026-12-28T04:05:16.645Z",
+  "fetched_on": "2026-12-28"
  },
  "items": [
   {
@@ -362,7 +362,7 @@
    "status": "Active",
    "scale": "Large",
    "url": "https://www.iliad.ac/fellowship",
-   "lastModified": "2026-09-11"
+   "lastModified": "2026-12-22"
   },
   {
    "id": "rec7sw6GcExBIQGFt",
@@ -375,7 +375,7 @@
    "status": "Active",
    "scale": "Large",
    "url": "https://www.iliad.ac/intensive",
-   "lastModified": "2026-09-11"
+   "lastModified": "2026-12-22"
   },
   {
    "id": "recBIKJPodWWqAduf",
@@ -591,7 +591,7 @@
   },
   {
    "id": "recvev5vXHAstrobr",
-   "name": "Robert Miles",
+   "name": "Robert Miles AI Safety",
    "shortName": "Rob Miles",
    "description": "The most popular AI safety education channel, explaining technical alignment concepts to general audiences through accessible explainer videos.",
    "category": [
@@ -600,7 +600,7 @@
    "status": "Active",
    "scale": "Large",
    "url": "https://www.youtube.com/@RobertMilesAI",
-   "lastModified": "2026-07-30"
+   "lastModified": "2026-12-26"
   },
   {
    "id": "rec0VdTvyeKGxLlPI",
@@ -1524,7 +1524,7 @@
    "status": "Active",
    "scale": "Medium",
    "url": "https://www.ashgro.org/",
-   "lastModified": "2026-12-09"
+   "lastModified": "2026-12-22"
   },
   {
    "id": "recM3mRLDG5QCo6PL",
@@ -1533,12 +1533,13 @@
    "description": "Israeli academic research and advocacy nonprofit working to investigate, demonstrate, and foster useful ways to safeguard and improve the future of humanity.",
    "category": [
     "Conceptual research",
-    "Governance"
+    "Governance",
+    "Advocacy"
    ],
    "status": "Active",
    "scale": "Medium",
    "url": "https://alter.org.il/",
-   "lastModified": "2026-08-26"
+   "lastModified": "2026-12-24"
   },
   {
    "id": "recFe1QU0xutRgOJ2",
@@ -1582,7 +1583,7 @@
   },
   {
    "id": "recKHnxjnGKAPvCHU",
-   "name": "Athena Mentorship Program for Women",
+   "name": "Athena",
    "shortName": "Athena",
    "description": "10-week remote mentorship program for women looking to strengthen their research skills and network in technical AI alignment research.",
    "category": [
@@ -1591,7 +1592,7 @@
    "status": "Active",
    "scale": "Small",
    "url": "https://researchathena.org/",
-   "lastModified": "2026-10-07"
+   "lastModified": "2026-12-26"
   },
   {
    "id": "recqYAk07YJRrrtkG",
@@ -1727,19 +1728,6 @@
    "scale": "Medium",
    "url": "https://www.cbai.ai/",
    "lastModified": "2026-09-16"
-  },
-  {
-   "id": "recR2Gi9LlMLbLHYz",
-   "name": "Cambridge ERA:AI Fellowship",
-   "shortName": "ERA:AI Fellowship",
-   "description": "10-week, paid research fellowship at the University of Cambridge for researchers and entrepreneurs working on AI safety.",
-   "category": [
-    "Training and education"
-   ],
-   "status": "Active",
-   "scale": "Medium",
-   "url": "https://erafellowship.org/",
-   "lastModified": "2026-09-06"
   },
   {
    "id": "recVJaUgeQnWYVchc",
@@ -2037,7 +2025,7 @@
    "status": "Active",
    "scale": "Small",
    "url": "https://www.chinatalk.media/",
-   "lastModified": "2026-06-01"
+   "lastModified": "2026-12-23"
   },
   {
    "id": "recNHO70g14Ay0aFg",
@@ -2051,7 +2039,7 @@
    "status": "Active",
    "scale": "Medium",
    "url": "https://civai.org/",
-   "lastModified": "2026-12-15"
+   "lastModified": "2026-12-23"
   },
   {
    "id": "recbRp7HJvtMC0aPu",
@@ -2212,7 +2200,7 @@
    "status": "Active",
    "scale": "Medium",
    "url": "https://www.cooperativeai.com/foundation",
-   "lastModified": "2026-08-18"
+   "lastModified": "2026-12-23"
   },
   {
    "id": "recbypfQVkaqhWbKY",
@@ -2225,7 +2213,7 @@
    "status": "Active",
    "scale": "Small",
    "url": "https://www.cooperativeai.com/summer-school/summer-school-2026",
-   "lastModified": "2026-08-18"
+   "lastModified": "2026-12-23"
   },
   {
    "id": "recuJqaxNbFi27GPV",
@@ -2316,7 +2304,7 @@
    "status": "Active",
    "scale": "Small",
    "url": "https://www.romanyampolskiy.com/",
-   "lastModified": "2026-08-26"
+   "lastModified": "2026-12-27"
   },
   {
    "id": "recgOt3QWFOS44WSn",
@@ -2338,25 +2326,13 @@
    "description": "Associate professor at MIT working on agent alignment. Runs the Algorithmic Alignment Group.",
    "category": [
     "Conceptual research",
-    "Empirical research"
+    "Empirical research",
+    "Governance"
    ],
    "status": "Active",
    "scale": "Small",
    "url": "https://people.csail.mit.edu/dhm/",
-   "lastModified": "2026-12-08"
-  },
-  {
-   "id": "reckxlVepHPldv2rU",
-   "name": "EA Infrastructure Fund (EAIF)",
-   "shortName": "EAIF",
-   "description": "Aims to increase the impact of effective altruism projects (including AI safety) by increasing their access to talent, capital, and knowledge. Run by Effective Altruism Funds.",
-   "category": [
-    "Funding"
-   ],
-   "status": "Active",
-   "scale": "Medium",
-   "url": "https://funds.effectivealtruism.org/funds/ea-community",
-   "lastModified": "2026-08-18"
+   "lastModified": "2026-12-27"
   },
   {
    "id": "recxQWdArhKtHO9UR",
@@ -2370,6 +2346,19 @@
    "scale": "Small",
    "url": "https://ea.domains/",
    "lastModified": "2025-11-13"
+  },
+  {
+   "id": "reckxlVepHPldv2rU",
+   "name": "Effective Altruism Infrastructure Fund (EAIF)",
+   "shortName": "EAIF",
+   "description": "Aims to increase the impact of effective altruism projects (including AI safety) by increasing their access to talent, capital, and knowledge. Run by Effective Altruism Funds.",
+   "category": [
+    "Funding"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://funds.effectivealtruism.org/funds/ea-community",
+   "lastModified": "2026-12-22"
   },
   {
    "id": "recTrldT9pjC3m3Up",
@@ -2466,6 +2455,19 @@
    "scale": "Small",
    "url": "https://eq-network.org/",
    "lastModified": "2026-08-26"
+  },
+  {
+   "id": "recR2Gi9LlMLbLHYz",
+   "name": "ERA:AI Fellowship",
+   "shortName": "ERA:AI Fellowship",
+   "description": "10-week, paid research fellowship at the University of Cambridge for researchers and entrepreneurs working on AI safety.",
+   "category": [
+    "Training and education"
+   ],
+   "status": "Active",
+   "scale": "Medium",
+   "url": "https://erafellowship.org/",
+   "lastModified": "2026-12-26"
   },
   {
    "id": "rec18eGp6WwRCHgzw",
@@ -3054,7 +3056,7 @@
    "status": "Active",
    "scale": "Small",
    "url": "https://humansincontrol.org/",
-   "lastModified": "2026-05-30"
+   "lastModified": "2026-12-23"
   },
   {
    "id": "rec1Sd9dKL0Qa2fzT",
@@ -3082,7 +3084,7 @@
    "status": "Active",
    "scale": "Medium",
    "url": "https://www.iliad.ac/",
-   "lastModified": "2026-11-17"
+   "lastModified": "2026-12-22"
   },
   {
    "id": "recU4oNiBihJxdGGj",
@@ -3118,12 +3120,13 @@
    "description": "Research and field-building organization focusing on policy and standards, compute governance, and international governance and China.",
    "category": [
     "Governance",
-    "Strategy"
+    "Strategy",
+    "Training and education"
    ],
    "status": "Active",
    "scale": "Small",
    "url": "https://www.iaps.ai/",
-   "lastModified": "2025-10-19"
+   "lastModified": "2026-12-23"
   },
   {
    "id": "recgdFA0myFAYzupZ",
@@ -3270,9 +3273,9 @@
     "Conceptual research"
    ],
    "status": "Active",
-   "scale": "Medium",
+   "scale": "Small",
    "url": "https://www.lesswrong.com/posts/gQY6LrTWJNkTv8YJR/the-pointers-problem-human-values-are-a-function-of-humans",
-   "lastModified": "2026-08-26"
+   "lastModified": "2026-12-28"
   },
   {
    "id": "recqthx7GF6Z4q9X8",
@@ -3509,9 +3512,9 @@
     "Conceptual research"
    ],
    "status": "Active",
-   "scale": "Small",
+   "scale": "Medium",
    "url": "https://maisi.org/",
-   "lastModified": "2026-09-15"
+   "lastModified": "2026-12-27"
   },
   {
    "id": "recceAAvrwt8jbN92",
@@ -4198,12 +4201,13 @@
    "description": "Project from the Existential Risk Lab at the University of Chicago (XLab). Produces open source replications of load-bearing empirical results in AI safety.",
    "category": [
     "Empirical research",
-    "Research support"
+    "Research support",
+    "Training and education"
    ],
    "status": "Active",
    "scale": "Small",
    "url": "https://secondlookresearch.com/",
-   "lastModified": "2026-12-18"
+   "lastModified": "2026-12-22"
   },
   {
    "id": "rec6bI8chEMXNImj8",
@@ -4226,12 +4230,13 @@
    "shortName": "Secure AI Project",
    "description": "Nonprofit developing and advocating for AI safety principles to be put into practice in US state and federal legislatures.",
    "category": [
-    "Governance"
+    "Governance",
+    "Advocacy"
    ],
    "status": "Active",
    "scale": "Small",
    "url": "https://secureaiproject.org/",
-   "lastModified": "2026-01-20"
+   "lastModified": "2026-12-23"
   },
   {
    "id": "recPKVB9UfaRne6mj",

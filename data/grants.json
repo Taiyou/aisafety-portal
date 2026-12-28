@@ -6,8 +6,8 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AISafety.com",
-  "api_generated_at": "2026-12-21T21:55:34.316Z",
-  "fetched_on": "2026-12-21"
+  "api_generated_at": "2026-12-28T03:14:54.860Z",
+  "fetched_on": "2026-12-28"
  },
  "items": [
   {
@@ -259,7 +259,7 @@
    "grantMinUsd": null,
    "grantMaxUsd": null,
    "featuredTagline": null,
-   "lastModified": "2026-09-22",
+   "lastModified": "2026-12-27",
    "url": "https://coefficientgiving.org/funds/navigating-transformative-ai/funding-for-work-that-builds-capacity-to-address-risks-from-transformative-ai/",
    "whoCanApply": [
     "Individuals",
@@ -275,11 +275,11 @@
    "acceptingApplications": "Applications on a rolling basis",
    "applicationStatus": "Applications open",
    "deadline": null,
-   "grantSize": "",
-   "grantMinUsd": null,
+   "grantSize": "Typically $100k+",
+   "grantMinUsd": 100000,
    "grantMaxUsd": null,
    "featuredTagline": null,
-   "lastModified": "2026-12-02",
+   "lastModified": "2026-12-27",
    "url": "https://airtable.com/appQ16Ch8vqUbqIpW/pagAN03p4OVKqzZ84/form",
    "whoCanApply": [
     "Individuals",
@@ -360,7 +360,7 @@
    "grantMinUsd": null,
    "grantMaxUsd": null,
    "featuredTagline": null,
-   "lastModified": "2026-09-22",
+   "lastModified": "2026-12-27",
    "url": "https://www.iliad.ac/opportunity/open-call-fund-your-bet",
    "whoCanApply": [
     "Individuals",
@@ -380,7 +380,7 @@
    "grantMinUsd": 5000000,
    "grantMaxUsd": 20000000,
    "featuredTagline": null,
-   "lastModified": "2026-10-27",
+   "lastModified": "2026-12-27",
    "url": "https://survivalandflourishing.com/ispa-prize",
    "whoCanApply": [
     "Individuals",
@@ -402,9 +402,10 @@
    "grantMinUsd": null,
    "grantMaxUsd": null,
    "featuredTagline": null,
-   "lastModified": "2026-09-19",
+   "lastModified": "2026-12-22",
    "url": "https://macroscopic.org/about",
    "whoCanApply": [
+    "Individuals",
     "Nonprofits",
     "For-profits"
    ],
@@ -462,7 +463,7 @@
    "grantMinUsd": null,
    "grantMaxUsd": null,
    "featuredTagline": null,
-   "lastModified": "2026-10-14",
+   "lastModified": "2026-12-27",
    "url": "https://www.mercor.com/careers/1d59ce50-4207-4d95-b7fd-5a01e90b0897/",
    "whoCanApply": [
     "Nonprofits",
@@ -523,7 +524,7 @@
    "grantMinUsd": 10000,
    "grantMaxUsd": 150000,
    "featuredTagline": null,
-   "lastModified": "2026-12-02",
+   "lastModified": "2026-12-27",
    "url": "https://funds.effectivealtruism.org/funds/transformative-ai",
    "whoCanApply": [
     "Individuals",
@@ -712,7 +713,7 @@
   },
   {
    "id": "rec00J4avO31xTWJA",
-   "name": "Nonlinear AI Safety Advocacy Grants",
+   "name": "Nonlinear AI Safety Advocacy Funding",
    "description": "Grant program providing funding to those raising awareness about AI risks or advocating for a pause in AI development.",
    "type": "Fund",
    "acceptingApplications": "Not accepting applications",
@@ -722,7 +723,7 @@
    "grantMinUsd": null,
    "grantMaxUsd": null,
    "featuredTagline": null,
-   "lastModified": "2026-09-22",
+   "lastModified": "2026-12-26",
    "url": "https://www.nonlinear.org/funding.html",
    "whoCanApply": [
     "Individuals",
@@ -872,28 +873,6 @@
    "status": "closed"
   },
   {
-   "id": "recZonrtgYxgimV6b",
-   "name": "AI Safety Fund (AISF)",
-   "description": "Initiative run by the Frontier Model Forum (i.e. frontier AI companies) to accelerate and expand the field of AI safety.",
-   "type": "Fund",
-   "acceptingApplications": "Not accepting applications",
-   "applicationStatus": "Not currently accepting applications",
-   "deadline": null,
-   "grantSize": "$350k – $600k",
-   "grantMinUsd": 350000,
-   "grantMaxUsd": 600000,
-   "featuredTagline": null,
-   "lastModified": "2026-10-27",
-   "url": "https://www.frontiermodelforum.org/ai-safety-fund/",
-   "whoCanApply": [
-    "Individuals",
-    "Nonprofits",
-    "For-profits",
-    "Universities"
-   ],
-   "status": "closed"
-  },
-  {
    "id": "recLhg7ZG3uvd2BcA",
    "name": "Cooperative AI Foundation (CAIF)",
    "description": "Charity foundation backed by a large philanthropic commitment supporting research into improving cooperative intelligence of advanced AI.",
@@ -905,7 +884,7 @@
    "grantMinUsd": 0,
    "grantMaxUsd": 1000000,
    "featuredTagline": null,
-   "lastModified": "2026-10-27",
+   "lastModified": "2026-12-23",
    "url": "https://www.cooperativeai.com/foundation",
    "whoCanApply": [
     "Individuals",
@@ -1045,8 +1024,8 @@
    "grantMinUsd": 100000,
    "grantMaxUsd": 2000000,
    "featuredTagline": null,
-   "lastModified": "2026-12-09",
-   "url": "https://www.longview.org/request-for-proposals-on-extreme-power-concentration/",
+   "lastModified": "2026-12-27",
+   "url": "https://www.longview.org/",
    "whoCanApply": [
     "Individuals",
     "Nonprofits",

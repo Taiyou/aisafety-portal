@@ -6,36 +6,10 @@
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "AISafety.com",
-  "api_generated_at": "2026-12-21T21:53:43.145Z",
-  "fetched_on": "2026-12-21"
+  "api_generated_at": "2026-12-28T03:31:46.355Z",
+  "fetched_on": "2026-12-28"
  },
  "items": [
-  {
-   "id": "recmwcy1OZZDzS0RK",
-   "name": "Heron AI Security Research Fellowship: Spring 2027",
-   "description": "Collaborative projects at the intersection of cybersecurity and frontier AI. Teams of 2–4 cybersecurity professionals join an expert advisor to work on a project aiming to secure transformative AI systems.",
-   "url": "https://www.heronsec.ai/researchfellowship",
-   "location": "",
-   "mode": "Online",
-   "entryBar": "High",
-   "timeCommitment": "Part-time",
-   "stipend": "Expenses covered",
-   "lengthBucket": "1–3 months",
-   "startDate": "2027-03-01",
-   "startDateApprox": null,
-   "endDate": "2027-05-24",
-   "applicationsClose": "2026-12-21",
-   "recurring": false,
-   "dateAdded": "2026-12-02",
-   "lastModified": "2026-12-04",
-   "type": [
-    "Fellowship"
-   ],
-   "focus": [
-    "Technical"
-   ],
-   "status": "open"
-  },
   {
    "id": "rec6KCIMyxFr8joUq",
    "name": "Compute Governance Career Accelerator: 2027",
@@ -86,6 +60,32 @@
    "focus": [
     "Technical",
     "Governance"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "rec2F2Y6Ko010Jdtx",
+   "name": "Non-Trivial Fellowship: 2027",
+   "description": "Helps people ages 14–20 launch research projects tackling the world's most pressing problems – including AI safety. Participants learn the basics of impactful research, then selected fellows get facilitator mentorship.",
+   "url": "https://www.non-trivial.org/",
+   "location": "",
+   "mode": "Online",
+   "entryBar": "Mid",
+   "timeCommitment": "Part-time",
+   "stipend": "No stipend",
+   "lengthBucket": "3+ months",
+   "startDate": "2027-01-25",
+   "startDateApprox": null,
+   "endDate": "2027-08-13",
+   "applicationsClose": "2027-01-04",
+   "recurring": false,
+   "dateAdded": "2026-12-19",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "General"
    ],
    "status": "open"
   },
@@ -170,11 +170,37 @@
    "status": "open"
   },
   {
+   "id": "recqQfVZjY4wFeCSl",
+   "name": "AI, Power and Cooperation: A Winter Residency at Hostačov",
+   "description": "For people working on how AI is changing power, policy, and society. Residents mix their own research or writing with talks and shared projects on themes from AI power concentration to forecasting for policy.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS3pqan0ppbe-OS3OY4PzyRKkv5rxv6_xX_QS7C3xDAJ-Mvw/viewform",
+   "location": "Hostačov, Czech Republic",
+   "mode": "In person",
+   "entryBar": "Low",
+   "timeCommitment": "Full-time",
+   "stipend": "No stipend",
+   "lengthBucket": "Under 1 month",
+   "startDate": "2027-01-31",
+   "startDateApprox": null,
+   "endDate": "2027-02-07",
+   "applicationsClose": "2027-01-10",
+   "recurring": false,
+   "dateAdded": "2026-11-20",
+   "lastModified": "2026-12-26",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
    "id": "rec9DsR1Gm5vvzfKD",
    "name": "MATS: Summer 2027",
    "description": "Research program connecting fellows with mentors across empirical, theory, strategy and forecasting, policy and governance, and systems security tracks. Includes workshops, talks, and office hours.",
    "url": "https://www.matsprogram.org/program/summer-2027",
-   "location": "Online & Berkeley, USA & London, UK",
+   "location": "Online & Berkeley, USA & London, UK & Washington D.C., USA",
    "mode": "Online or in person",
    "entryBar": "High",
    "timeCommitment": "Full-time",
@@ -186,7 +212,7 @@
    "applicationsClose": "2027-01-10",
    "recurring": false,
    "dateAdded": "2026-12-17",
-   "lastModified": "2026-12-18",
+   "lastModified": "2026-12-23",
    "type": [
     "Fellowship"
    ],
@@ -302,8 +328,8 @@
   },
   {
    "id": "recPZF469nawQ3jp7",
-   "name": "Supervised Program for Alignment Research (SPAR): Spring 2027",
-   "description": "Program by Kairos where students and professionals work with mentors. Projects span technical AI safety, AI policy and strategy, and communications and fieldbuilding – ending with a demo day of posters and talks.",
+   "name": "SPAR: Spring 2027",
+   "description": "Supervised Program for Alignment Research (SPAR) by Kairos, where students and professionals work with mentors. Projects span technical AI safety, AI policy and strategy, and communications and fieldbuilding.",
    "url": "https://sparai.org/",
    "location": "",
    "mode": "Online",
@@ -317,7 +343,34 @@
    "applicationsClose": "2027-01-13",
    "recurring": false,
    "dateAdded": "2026-11-13",
-   "lastModified": "2026-12-17",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical",
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recISJAr7yaBpsGdf",
+   "name": "Mediterranean AI Multi-Agent Security Fellowship (MedMAS)",
+   "description": "Program by EuroMedAI for early-career researchers from or based in a Mediterranean country. Small mentored groups study how AI agents collude, deceive each other, and fail together, then produce public research.",
+   "url": "https://euromedai.org/en/medmas/",
+   "location": "",
+   "mode": "Online",
+   "entryBar": "Mid",
+   "timeCommitment": "Part-time",
+   "stipend": "No stipend",
+   "lengthBucket": "3+ months",
+   "startDate": "2027-01-22",
+   "startDateApprox": "late January or early February 2027",
+   "endDate": "2027-05-14",
+   "applicationsClose": "2027-01-15",
+   "recurring": false,
+   "dateAdded": "2026-12-18",
+   "lastModified": "2026-12-24",
    "type": [
     "Fellowship"
    ],
@@ -350,6 +403,190 @@
    ],
    "focus": [
     "Technical"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "rec123SsTblHNGeb1",
+   "name": "TARA: Round 1 2027",
+   "description": "Technical Alignment Research Accelerator (TARA), based on the ARENA curriculum, building technical AI safety skills. Saturday sessions cover transformers, interpretability, RL, and evaluations, then a research project.",
+   "url": "https://www.taraprogram.org/",
+   "location": "Australia & Asia",
+   "mode": "Hybrid",
+   "entryBar": "Low",
+   "timeCommitment": "Part-time",
+   "stipend": "Expenses covered",
+   "lengthBucket": "3+ months",
+   "startDate": "2027-02-27",
+   "startDateApprox": null,
+   "endDate": "2027-06-05",
+   "applicationsClose": "2027-01-17",
+   "recurring": false,
+   "dateAdded": "2026-12-18",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Course"
+   ],
+   "focus": [
+    "Technical"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recdaHm2CtYEivaeO",
+   "name": "AI Security Bootcamp (AISB): San Francisco, March 2027",
+   "description": "For security professionals looking to secure frontier AI systems. Covers threat modeling, LLM and infrastructure security, weight security, and AI control through demos, lectures, and hands-on red/blue team exercises.",
+   "url": "https://aisb.dev/2027/mar/san-francisco/",
+   "location": "San Francisco, USA",
+   "mode": "In person",
+   "entryBar": "Mid",
+   "timeCommitment": "Full-time",
+   "stipend": "Expenses covered",
+   "lengthBucket": "Under 1 month",
+   "startDate": "2027-03-21",
+   "startDateApprox": null,
+   "endDate": "2027-03-27",
+   "applicationsClose": "2027-01-17",
+   "recurring": false,
+   "dateAdded": "2026-12-20",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Bootcamp"
+   ],
+   "focus": [
+    "Technical"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recZ82b3q2yNTvdbo",
+   "name": "AI Safety Launchpad",
+   "description": "Course by AI Safety Montréal (AISM) using BlueDot Impact's AGI Strategy curriculum. Covers AI progress, pathways to harm, and strategies for the AGI transition. Monday or Wednesday groups, in English or French.",
+   "url": "https://aisafetymontreal.org/courses/launchpad/",
+   "location": "Montréal, Canada",
+   "mode": "In person",
+   "entryBar": "Low",
+   "timeCommitment": "Part-time",
+   "stipend": "No stipend",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-01-25",
+   "startDateApprox": null,
+   "endDate": "2027-02-24",
+   "applicationsClose": "2027-01-18",
+   "recurring": false,
+   "dateAdded": "2026-12-22",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Course"
+   ],
+   "focus": [
+    "General"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recGcaj8OH7aM0qFJ",
+   "name": "European Summer Program on Rationality (ESPR): 2027",
+   "description": "Teaches mathematically talented students aged 16–19 how to think clearly and make good decisions. Covers game theory, cryptography, and AI evaluation. Run by FABRIC, a nonprofit led by an AI alignment researcher.",
+   "url": "https://espr.camp/",
+   "location": "Somerset, UK",
+   "mode": "In person",
+   "entryBar": "Low",
+   "timeCommitment": "Full-time",
+   "stipend": "Expenses covered",
+   "lengthBucket": "Under 1 month",
+   "startDate": "2027-08-07",
+   "startDateApprox": null,
+   "endDate": "2027-08-17",
+   "applicationsClose": "2027-01-18",
+   "recurring": false,
+   "dateAdded": "2026-12-24",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Immersive workshop"
+   ],
+   "focus": [
+    "General"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "reconMa0vAQWKtr7i",
+   "name": "LAISH AI Safety Fellowship: Winter 2027",
+   "description": "Program by the Lisbon AI Safety Hub (LAISH) for people familiar with the basics of AI safety. Fellows build their own project, like a research write-up or policy brief, with weekly lectures and mentor feedback.",
+   "url": "https://www.lisbonaisafetyhub.org/fellowship",
+   "location": "Lisbon, Portugal",
+   "mode": "In person",
+   "entryBar": "Low",
+   "timeCommitment": "Part-time",
+   "stipend": "No stipend",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-02-02",
+   "startDateApprox": null,
+   "endDate": "2027-03-15",
+   "applicationsClose": "2027-01-25",
+   "recurring": false,
+   "dateAdded": "2026-12-21",
+   "lastModified": "2026-12-24",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical",
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recf4WH61TBLsSzFW",
+   "name": "AI Governance Taskforce: Spring 2027",
+   "description": "Research program by Arcadia Impact helping experienced professionals transition into AI governance careers. Small teams work on policy research focused on reducing catastrophic risks from advanced AI.",
+   "url": "https://www.arcadiaimpact.org/aigt",
+   "location": "",
+   "mode": "Online",
+   "entryBar": "Mid",
+   "timeCommitment": "Part-time",
+   "stipend": "No stipend",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-03-29",
+   "startDateApprox": null,
+   "endDate": "2027-06-18",
+   "applicationsClose": "2027-01-25",
+   "recurring": false,
+   "dateAdded": "2026-12-19",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "reccZlVWUDxqw4l8J",
+   "name": "Pivotal AI Safety Fellowship: 2027 Q2",
+   "description": "Program by Pivotal Research pairing fellows with mentors for projects in technical AI safety, technical AI governance, and policy. Includes weekly 1-1s, research managers, workshops, and expert Q&As.",
+   "url": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
+   "location": "London, UK",
+   "mode": "In person",
+   "entryBar": "Mid",
+   "timeCommitment": "Full-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "3+ months",
+   "startDate": "2027-05-17",
+   "startDateApprox": null,
+   "endDate": "2027-08-27",
+   "applicationsClose": "2027-01-25",
+   "recurring": false,
+   "dateAdded": "2026-12-24",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical",
+    "Governance"
    ],
    "status": "open"
   },
@@ -432,6 +669,113 @@
    "status": "open"
   },
   {
+   "id": "recxd7xvx6VSqASSf",
+   "name": "PIBBSS Fellowship: Summer 2027",
+   "description": "Research program connecting PhD and postdoctoral researchers from fields like mathematics, neuroscience, physics, and philosophy with mentors to work on projects at the intersection of their field and AI safety.",
+   "url": "https://princint.ai/programs/fellowship/",
+   "location": "London, UK & Singapore",
+   "mode": "In person",
+   "entryBar": "High",
+   "timeCommitment": "Full-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "3+ months",
+   "startDate": "2027-06-01",
+   "startDateApprox": "early June 2027",
+   "endDate": "2027-09-01",
+   "applicationsClose": "2027-01-31",
+   "recurring": false,
+   "dateAdded": "2026-12-18",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical",
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recDfjW9XbyVBlSjn",
+   "name": "AIxNuclear Research Fellowship: 2027",
+   "description": "Program by the Berkeley Risk and Security Lab (BRSL) and the Council on Strategic Risks (CSR) for US citizens. Teams of AI, nuclear, and government fellows research the risks of military AI use in nuclear-armed states.",
+   "url": "https://councilonstrategicrisks.org/2026/12/17/call-for-applications-aixnuclear-research-fellowship-2/",
+   "location": "Online & San Francisco Bay Area, USA & Washington D.C., USA",
+   "mode": "Hybrid",
+   "entryBar": "High",
+   "timeCommitment": "Part-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "3+ months",
+   "startDate": "2027-04-01",
+   "startDateApprox": "in April 2027",
+   "endDate": "2028-01-31",
+   "applicationsClose": "2027-02-01",
+   "recurring": false,
+   "dateAdded": "2026-12-24",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recKcrTrnLBN0Jb4s",
+   "name": "Beijing AI Safety Residency: Summer 2027",
+   "description": "Program at Tsinghua University's Beijing AI Safety Hub (BASH) for researchers working on alignment, evaluations, scalable oversight, or control. Residents bring their own agenda and work with counterparts in China.",
+   "url": "https://docs.google.com/document/d/1kaFK9uppD3ST_oaDIepRYQHUtbyA91MP1kqgLfr-1bc/edit",
+   "location": "Beijing, China",
+   "mode": "In person",
+   "entryBar": "High",
+   "timeCommitment": "Full-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-06-28",
+   "startDateApprox": null,
+   "endDate": "2027-09-17",
+   "applicationsClose": "2027-02-05",
+   "recurring": false,
+   "dateAdded": "2026-12-20",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical",
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "recdynvx8yLX5R5sc",
+   "name": "Beijing AI Safety Residency: Fall 2027",
+   "description": "Program at Tsinghua University's Beijing AI Safety Hub (BASH) for researchers working on alignment, evaluations, scalable oversight, or control. Residents bring their own agenda and work with counterparts in China.",
+   "url": "https://docs.google.com/document/d/1kaFK9uppD3ST_oaDIepRYQHUtbyA91MP1kqgLfr-1bc/edit",
+   "location": "Beijing, China",
+   "mode": "In person",
+   "entryBar": "High",
+   "timeCommitment": "Full-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-09-20",
+   "startDateApprox": null,
+   "endDate": "2027-12-10",
+   "applicationsClose": "2027-04-30",
+   "recurring": false,
+   "dateAdded": "2026-12-18",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical",
+    "Governance"
+   ],
+   "status": "open"
+  },
+  {
    "id": "reczVCvb1kKciPJ7r",
    "name": "Foresight Fellowship: 2028",
    "description": "Program by the Foresight Institute helping early-career scientists, engineers, and innovators advance AI safety and other areas. Fellows get networking, platforms to share their work, and knowledge exchange with experts.",
@@ -449,84 +793,6 @@
    "recurring": false,
    "dateAdded": "2026-09-15",
    "lastModified": "2026-10-09",
-   "type": [
-    "Fellowship"
-   ],
-   "focus": [
-    "Technical"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "recdZzsAexEjklKju",
-   "name": "Pretext: upskill through writing",
-   "description": "Writing sprint run by Max Blackbourn. Participants set weekly goals for public posts on AI safety, check in daily, and swap feedback in pods of four.",
-   "url": "https://www.pretextwriting.com/",
-   "location": "",
-   "mode": "Online",
-   "entryBar": "Low",
-   "timeCommitment": "Part-time",
-   "stipend": "No stipend",
-   "lengthBucket": "Under 1 month",
-   "startDate": "2026-12-21",
-   "startDateApprox": null,
-   "endDate": "2027-01-17",
-   "applicationsClose": null,
-   "recurring": false,
-   "dateAdded": "2026-12-08",
-   "lastModified": "2026-12-10",
-   "type": [
-    "Other"
-   ],
-   "focus": [
-    "General"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "recqQfVZjY4wFeCSl",
-   "name": "AI, Power and Cooperation: A Winter Residency at Hostačov",
-   "description": "For people working on how AI is changing power, policy, and society. Residents mix their own research or writing with talks and shared projects on themes from AI power concentration to forecasting for policy.",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS3pqan0ppbe-OS3OY4PzyRKkv5rxv6_xX_QS7C3xDAJ-Mvw/viewform",
-   "location": "Hostačov, Czech Republic",
-   "mode": "In person",
-   "entryBar": "Low",
-   "timeCommitment": "Full-time",
-   "stipend": "No stipend",
-   "lengthBucket": "1–3 months",
-   "startDate": "2027-01-04",
-   "startDateApprox": null,
-   "endDate": "2027-02-07",
-   "applicationsClose": null,
-   "recurring": false,
-   "dateAdded": "2026-11-20",
-   "lastModified": "2026-12-16",
-   "type": [
-    "Fellowship"
-   ],
-   "focus": [
-    "Governance"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "recetN1Bc6xKBcZAO",
-   "name": "Evaluation Auditor – Training and Certification Programme",
-   "description": "Program by Generality Labs training specialists to verify empirical claims in risk assessments for frontier AI. Trainees advise an evaluation organization in pairs, then run a trial audit and take a certification exam.",
-   "url": "https://generality.org/careers/evaluation-auditor/",
-   "location": "Online & London, UK",
-   "mode": "Online or in person",
-   "entryBar": "Mid",
-   "timeCommitment": "Full-time",
-   "stipend": "Stipend included",
-   "lengthBucket": "3+ months",
-   "startDate": "2027-01-18",
-   "startDateApprox": null,
-   "endDate": "2027-04-24",
-   "applicationsClose": null,
-   "recurring": false,
-   "dateAdded": "2026-12-09",
-   "lastModified": "2026-12-11",
    "type": [
     "Fellowship"
    ],
@@ -562,9 +828,35 @@
    "status": "open"
   },
   {
+   "id": "reccVuI8zNXcs5Lwa",
+   "name": "Iliad Fellowship: March 2027",
+   "description": "Mentored research in applied mathematics for alignment, preceded by a course covering the field. For PhD students, postdocs, and researchers of equivalent experience. About half of fellows go on to a research extension.",
+   "url": "https://www.iliad.ac/fellowship",
+   "location": "Bay Area, USA & London, UK",
+   "mode": "In person",
+   "entryBar": "High",
+   "timeCommitment": "Full-time",
+   "stipend": "Expenses covered",
+   "lengthBucket": "3+ months",
+   "startDate": "2027-03-01",
+   "startDateApprox": "early March 2027",
+   "endDate": "2027-07-01",
+   "applicationsClose": null,
+   "recurring": false,
+   "dateAdded": "2026-12-18",
+   "lastModified": "2026-12-25",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical"
+   ],
+   "status": "open"
+  },
+  {
    "id": "recasd40e7gOSeWL0",
-   "name": "London AI Safety Research (LASR) Labs: Summer 2027",
-   "description": "Technical AI safety research program. Teams of three to four, supervised by an experienced researcher, take a project from proposal to publication.",
+   "name": "LASR Labs: Summer 2027",
+   "description": "Technical AI safety research program by London AI Safety Research (LASR) Labs. Teams of three to four, supervised by an experienced researcher, take a project from proposal to publication.",
    "url": "https://www.arcadiaimpact.org/lasr",
    "location": "London, UK",
    "mode": "In person",
@@ -578,7 +870,7 @@
    "applicationsClose": null,
    "recurring": false,
    "dateAdded": "2026-10-19",
-   "lastModified": "2026-11-22",
+   "lastModified": "2026-12-25",
    "type": [
     "Fellowship"
    ],
@@ -799,8 +1091,8 @@
   },
   {
    "id": "recCZvh8vhqrHGE52",
-   "name": "Institute for AI Policy and Strategy (IAPS) AI Policy Fellowship: Spring 2027",
-   "description": "Equips professionals from varied technical and policy backgrounds with practical policy skills for securing a positive future with powerful AI. Fellows work with a mentor on research or applied policy projects.",
+   "name": "IAPS AI Policy Fellowship: Spring 2027",
+   "description": "Program by the Institute for AI Policy and Strategy (IAPS) equipping professionals from technical and policy backgrounds with practical policy skills. Fellows work with a mentor on research or applied policy projects.",
    "url": "https://www.iaps.ai/fellowship",
    "location": "Online & Washington D.C., USA & London, UK",
    "mode": "Hybrid",
@@ -814,7 +1106,7 @@
    "applicationsClose": "2026-09-27",
    "recurring": false,
    "dateAdded": "2026-09-08",
-   "lastModified": "2026-09-29",
+   "lastModified": "2026-12-25",
    "type": [
     "Fellowship"
    ],
@@ -956,7 +1248,7 @@
   },
   {
    "id": "recnaKTdZ4PnnNYoL",
-   "name": "Pivotal Research Fellowship: 2027 Q1",
+   "name": "Pivotal AI Safety Fellowship: 2027 Q1",
    "description": "AI safety research program pairing fellows with mentors from Anthropic, Google DeepMind, the UK AI Security Institute (AISI), and Apollo Research for weekly 1-1s. Includes research managers, workshops, and expert Q&As.",
    "url": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
    "location": "London, UK",
@@ -971,7 +1263,7 @@
    "applicationsClose": "2026-11-01",
    "recurring": false,
    "dateAdded": "2026-10-09",
-   "lastModified": "2026-10-16",
+   "lastModified": "2026-12-24",
    "type": [
     "Fellowship"
    ],
@@ -1010,7 +1302,7 @@
   },
   {
    "id": "recQ5pIn2gTZxAoFt",
-   "name": "AI Security Bootcamp (AISB): San Francisco 2027",
+   "name": "AI Security Bootcamp (AISB): San Francisco, January 2027",
    "description": "For security professionals looking to secure frontier AI systems. Covers threat modeling, LLM and infrastructure security, weight security, and AI control through demos, lectures, and hands-on red/blue team exercises.",
    "url": "https://aisb.dev/2027/jan/san-francisco/",
    "location": "San Francisco, USA",
@@ -1025,7 +1317,7 @@
    "applicationsClose": "2026-11-07",
    "recurring": false,
    "dateAdded": "2026-10-17",
-   "lastModified": "2026-11-02",
+   "lastModified": "2026-12-23",
    "type": [
     "Bootcamp"
    ],
@@ -1062,7 +1354,7 @@
   },
   {
    "id": "recou3Ia7BYOSMxfd",
-   "name": "Anthropic AI Safety Fellows Program: January 2027",
+   "name": "Anthropic Fellows Program: January 2027",
    "description": "Funding and mentorship for technical talent entering empirical AI safety research. Fellows work on a project in scalable oversight, adversarial robustness, interpretability, or model organisms.",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
    "location": "Online & Berkeley, USA & London, UK",
@@ -1077,7 +1369,7 @@
    "applicationsClose": "2026-11-09",
    "recurring": false,
    "dateAdded": "2026-08-14",
-   "lastModified": "2026-12-10",
+   "lastModified": "2026-12-24",
    "type": [
     "Fellowship"
    ],
@@ -1129,7 +1421,7 @@
    "applicationsClose": "2026-11-16",
    "recurring": false,
    "dateAdded": "2026-10-05",
-   "lastModified": "2026-11-17",
+   "lastModified": "2026-12-22",
    "type": [
     "Fellowship"
    ],
@@ -1155,7 +1447,7 @@
    "applicationsClose": "2026-11-16",
    "recurring": false,
    "dateAdded": "2026-10-05",
-   "lastModified": "2026-10-23",
+   "lastModified": "2026-12-22",
    "type": [
     "Bootcamp"
    ],
@@ -1678,7 +1970,33 @@
    "applicationsClose": "2026-12-16",
    "recurring": false,
    "dateAdded": "2026-11-06",
-   "lastModified": "2026-12-17",
+   "lastModified": "2026-12-22",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recetN1Bc6xKBcZAO",
+   "name": "Evaluation Auditor – Training and Certification Programme",
+   "description": "Program by Generality Labs training specialists to verify empirical claims in risk assessments for frontier AI. Trainees advise an evaluation organization in pairs, then run a trial audit and take a certification exam.",
+   "url": "https://generality.org/careers/evaluation-auditor/",
+   "location": "Online & London, UK",
+   "mode": "Online or in person",
+   "entryBar": "Mid",
+   "timeCommitment": "Full-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "3+ months",
+   "startDate": "2027-01-18",
+   "startDateApprox": null,
+   "endDate": "2027-04-24",
+   "applicationsClose": "2026-12-17",
+   "recurring": false,
+   "dateAdded": "2026-12-09",
+   "lastModified": "2026-12-22",
    "type": [
     "Fellowship"
    ],
@@ -1740,32 +2058,6 @@
    "status": "closed"
   },
   {
-   "id": "recxNZRJHLWDV8otH",
-   "name": "ASI Takeoff Facilitation Fellowship",
-   "description": "Program by Intelligence Rising for people grounded in AI governance, policy, or strategy. Fellows learn to facilitate a simulation where senior decision-makers explore how a takeoff to superintelligence could unfold.",
-   "url": "https://www.intelligencerising.org/opportunities",
-   "location": "Online & Bay Area, USA & Europe",
-   "mode": "Hybrid",
-   "entryBar": "High",
-   "timeCommitment": "Part-time",
-   "stipend": "Stipend included",
-   "lengthBucket": "1–3 months",
-   "startDate": "2027-01-01",
-   "startDateApprox": "in January 2027",
-   "endDate": "2027-02-01",
-   "applicationsClose": "2026-12-20",
-   "recurring": false,
-   "dateAdded": "2026-12-02",
-   "lastModified": "2026-12-07",
-   "type": [
-    "Fellowship"
-   ],
-   "focus": [
-    "Governance"
-   ],
-   "status": "closed"
-  },
-  {
    "id": "recNFR7QhJvQX26br",
    "name": "M3 Fellowship: Winter 2027",
    "description": "Program by AI Security Bootcamp (AISB) for senior security professionals moving into AI security. Fellows scope a project with peers and guests from AI security organizations, then build it – ending with a demo day.",
@@ -1788,6 +2080,58 @@
    ],
    "focus": [
     "Technical"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recmwcy1OZZDzS0RK",
+   "name": "Heron AI Security Research Fellowship: Spring 2027",
+   "description": "Collaborative projects at the intersection of cybersecurity and frontier AI. Teams of 2–4 cybersecurity professionals join an expert advisor to work on a project aiming to secure transformative AI systems.",
+   "url": "https://www.heronsec.ai/researchfellowship",
+   "location": "",
+   "mode": "Online",
+   "entryBar": "High",
+   "timeCommitment": "Part-time",
+   "stipend": "Expenses covered",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-03-01",
+   "startDateApprox": null,
+   "endDate": "2027-05-24",
+   "applicationsClose": "2026-12-21",
+   "recurring": false,
+   "dateAdded": "2026-12-02",
+   "lastModified": "2026-12-04",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Technical"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recxNZRJHLWDV8otH",
+   "name": "ASI Takeoff Facilitation Fellowship",
+   "description": "Program by Intelligence Rising for people grounded in AI governance, policy, or strategy. Fellows learn to facilitate a simulation where senior decision-makers explore how a takeoff to superintelligence could unfold.",
+   "url": "https://www.intelligencerising.org/opportunities",
+   "location": "Online & Bay Area, USA & Europe",
+   "mode": "Hybrid",
+   "entryBar": "High",
+   "timeCommitment": "Part-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "1–3 months",
+   "startDate": "2027-01-01",
+   "startDateApprox": "in January 2027",
+   "endDate": "2027-02-01",
+   "applicationsClose": "2026-12-22",
+   "recurring": false,
+   "dateAdded": "2026-12-02",
+   "lastModified": "2026-12-24",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Governance"
    ],
    "status": "closed"
   },
@@ -1840,6 +2184,32 @@
    ],
    "focus": [
     "Governance"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "rec2ReBzSHnFEQG8L",
+   "name": "AI Evaluation Programme",
+   "description": "Program by the Valencian Graduate School and Research Network of Artificial Intelligence (ValgrAI) for graduate students, early-career researchers, and professionals. Modules include misuse and extreme risk.",
+   "url": "https://ai-evaluation.org/",
+   "location": "",
+   "mode": "Online",
+   "entryBar": "Mid",
+   "timeCommitment": "Part-time",
+   "stipend": "No stipend",
+   "lengthBucket": "3+ months",
+   "startDate": null,
+   "startDateApprox": null,
+   "endDate": null,
+   "applicationsClose": null,
+   "recurring": true,
+   "dateAdded": "2026-11-10",
+   "lastModified": "2026-12-24",
+   "type": [
+    "Course"
+   ],
+   "focus": [
+    "Technical"
    ],
    "status": "closed"
   },
@@ -1945,6 +2315,32 @@
    ],
    "focus": [
     "Technical"
+   ],
+   "status": "closed"
+  },
+  {
+   "id": "recmbdAXc5GfA4GAd",
+   "name": "AIxNuclear Research Fellowship",
+   "description": "Program by the Berkeley Risk and Security Lab (BRSL) and the Council on Strategic Risks (CSR) for US citizens. Teams of AI, nuclear, and government fellows research the risks of military AI use in nuclear-armed states.",
+   "url": "https://brsl.berkeley.edu/programs/fellowship/aixnuclear-research-fellowship/",
+   "location": "Online & San Francisco Bay Area, USA & Washington D.C., USA",
+   "mode": "Hybrid",
+   "entryBar": "High",
+   "timeCommitment": "Part-time",
+   "stipend": "Stipend included",
+   "lengthBucket": "3+ months",
+   "startDate": null,
+   "startDateApprox": null,
+   "endDate": null,
+   "applicationsClose": null,
+   "recurring": true,
+   "dateAdded": "2026-12-24",
+   "lastModified": "2026-12-26",
+   "type": [
+    "Fellowship"
+   ],
+   "focus": [
+    "Governance"
    ],
    "status": "closed"
   },
@@ -2107,7 +2503,7 @@
   },
   {
    "id": "recUOQCM2x0v8jwqs",
-   "name": "Athena Mentorship Program",
+   "name": "Athena",
    "description": "Program for women strengthening their research skills and network in technical and policy-focused AI safety research. Participants join weekly research talks and gather midway for a retreat with established researchers.",
    "url": "https://researchathena.org/",
    "location": "Online & Various",
@@ -2122,7 +2518,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-07-18",
-   "lastModified": "2026-10-07",
+   "lastModified": "2026-12-26",
    "type": [
     "Other"
    ],
@@ -2389,7 +2785,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-07-18",
-   "lastModified": "2026-09-01",
+   "lastModified": "2026-12-23",
    "type": [
     "Course"
    ],
@@ -2564,7 +2960,7 @@
    "mode": "Online",
    "entryBar": "Low",
    "timeCommitment": "Part-time",
-   "stipend": "No stipend",
+   "stipend": "Stipend included",
    "lengthBucket": "1–3 months",
    "startDate": null,
    "startDateApprox": null,
@@ -2572,7 +2968,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-07-18",
-   "lastModified": "2026-08-17",
+   "lastModified": "2026-12-22",
    "type": [
     "Fellowship"
    ],
@@ -2793,7 +3189,7 @@
   {
    "id": "rechE62zg7HFr2wv7",
    "name": "IAPS AI Policy Fellowship",
-   "description": "Strengthens practical policy skills for a world with powerful AI. Professionals from varied backgrounds pursue independent projects with expert mentorship, joining in Washington D.C. or remotely after an in-person residency.",
+   "description": "Program by the Institute for AI Policy and Strategy (IAPS) strengthening practical policy skills for a world with powerful AI. Professionals from varied backgrounds pursue independent projects with expert mentorship.",
    "url": "https://www.iaps.ai/fellowship",
    "location": "Online & Washington D.C., USA & London, UK",
    "mode": "Hybrid",
@@ -2807,7 +3203,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-07-18",
-   "lastModified": "2026-09-08",
+   "lastModified": "2026-12-24",
    "type": [
     "Fellowship"
    ],
@@ -2860,7 +3256,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-08-21",
-   "lastModified": "2026-09-11",
+   "lastModified": "2026-12-22",
    "type": [
     "Fellowship"
    ],
@@ -2886,7 +3282,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-07-18",
-   "lastModified": "2026-11-14",
+   "lastModified": "2026-12-22",
    "type": [
     "Bootcamp"
    ],
@@ -2923,32 +3319,6 @@
    "status": "closed"
   },
   {
-   "id": "rec2ReBzSHnFEQG8L",
-   "name": "International Programme on AI Evaluation: Capabilities & Safety",
-   "description": "Program by the Valencian Graduate School and Research Network of Artificial Intelligence (ValgrAI) for graduate students, early-career researchers, and professionals. Modules include misuse and extreme risk.",
-   "url": "https://ai-evaluation.org/",
-   "location": "",
-   "mode": "Online",
-   "entryBar": "Mid",
-   "timeCommitment": "Part-time",
-   "stipend": "No stipend",
-   "lengthBucket": "3+ months",
-   "startDate": null,
-   "startDateApprox": null,
-   "endDate": null,
-   "applicationsClose": null,
-   "recurring": true,
-   "dateAdded": "2026-11-10",
-   "lastModified": "2026-11-23",
-   "type": [
-    "Course"
-   ],
-   "focus": [
-    "Technical"
-   ],
-   "status": "closed"
-  },
-  {
    "id": "rectetscTK7TA4HWb",
    "name": "Introduction to Cooperative AI",
    "description": "Aims to deepen participants' understanding of the field of cooperative AI and help them prepare to contribute. Includes weekly exercises, group discussions facilitated by field practitioners, and a dedicated community. Run by Cooperative AI Foundation (CAIF).",
@@ -2965,7 +3335,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-09-01",
-   "lastModified": "2026-09-01",
+   "lastModified": "2026-12-23",
    "type": [
     "Course"
    ],
@@ -2977,7 +3347,7 @@
   {
    "id": "recBZC37c1HgT9gzJ",
    "name": "LASR Labs",
-   "description": "Research program focused on reducing the risk of loss of control to advanced AI, tackling action-relevant questions on concrete threat models. Participants work in teams of 3–4 with an experienced supervisor to write an academic-style paper.",
+   "description": "Research program by London AI Safety Research (LASR) Labs, tackling action-relevant questions on concrete threat models. Teams of 3–4 work with an experienced supervisor to write an academic-style paper.",
    "url": "https://www.arcadiaimpact.org/lasr",
    "location": "London, UK",
    "mode": "In person",
@@ -2991,7 +3361,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-07-18",
-   "lastModified": "2026-11-22",
+   "lastModified": "2026-12-24",
    "type": [
     "Fellowship"
    ],
@@ -3107,7 +3477,7 @@
   },
   {
    "id": "reczLfFotU3eOa2OJ",
-   "name": "MARS (Mentorship for Alignment Research Students)",
+   "name": "MARS (Mentorship for Alignment Researchers)",
    "description": "Research program from the Cambridge AI Safety Hub (CAISH), pairing teams of 2–4 with mentors on technical alignment and governance research. A one-week in-person kickoff leads into 8–10 weeks of remote work.",
    "url": "https://caish.org/mars",
    "location": "Online & UK",
@@ -3122,7 +3492,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-07-18",
-   "lastModified": "2026-08-17",
+   "lastModified": "2026-12-25",
    "type": [
     "Fellowship"
    ],
@@ -3322,7 +3692,7 @@
    "name": "PIBBSS Fellowship",
    "description": "Interdisciplinary research program connecting PhD and postdoctoral researchers from fields like mathematics, neuroscience, physics, and philosophy with AI safety mentors. Projects bridge the participant's field and AI safety.",
    "url": "https://princint.ai/programs/fellowship/",
-   "location": "Cape Town, South Africa",
+   "location": "London, UK & Singapore",
    "mode": "In person",
    "entryBar": "High",
    "timeCommitment": "Full-time",
@@ -3334,7 +3704,7 @@
    "applicationsClose": null,
    "recurring": true,
    "dateAdded": "2026-07-18",
-   "lastModified": "2026-08-11",
+   "lastModified": "2026-12-22",
    "type": [
     "Fellowship"
    ],
