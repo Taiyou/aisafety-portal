@@ -1,7 +1,7 @@
 {
  "meta": {
   "program": "MATS Summer 2027",
-  "retrieved_on": "2026-12-21",
+  "retrieved_on": "2026-12-28",
   "previous_snapshot": {
    "date": "2026-12-17",
    "mentors": 40,
@@ -13,7 +13,12 @@
    ]
   },
   "deadline": "2027-01-10",
-  "source": "https://www.matsprogram.org/program/summer-2027"
+  "source": "https://www.matsprogram.org/program/summer-2027",
+  "update_from": {
+   "date": "2026-12-21",
+   "streams": 69,
+   "mentors": 102
+  }
  },
  "streams": [
   {
@@ -188,6 +193,271 @@
      "reason": "協調AIとマルチエージェント安全性が主題。共謀とその抑え方など"
     }
    }
+  },
+  {
+   "slug": "ecoffet-13",
+   "name": "Adrien Ecoffet",
+   "tracks": [
+    "Empirical",
+    "Strategy and Forecasting"
+   ],
+   "mentors": [
+    "adrien-ecoffet"
+   ],
+   "summary": "思考過程（CoT）を監視できる状態がなぜ弱まるか、解釈しやすいアーキテクチャ、開発ペースを抑える政策の影響",
+   "x": 0.45,
+   "y": 0.35,
+   "position": "estimated",
+   "themes": {},
+   "added_since_1221": true
+  },
+  {
+   "slug": "aifp-13",
+   "name": "AI Futures Project",
+   "tracks": [
+    "Strategy and Forecasting"
+   ],
+   "mentors": [
+    "kokotajlo",
+    "lifland",
+    "larsen",
+    "dean"
+   ],
+   "summary": "AIの予測・ガバナンス・戦略。今は、最先端の開発を遅らせる・止める方法（pacing）が中心",
+   "x": 0.8,
+   "y": 0.7,
+   "position": "estimated",
+   "themes": {},
+   "added_since_1221": true
+  },
+  {
+   "slug": "manheim-13",
+   "name": "AI Standards Building",
+   "tracks": [
+    "Policy and Governance"
+   ],
+   "mentors": [
+    "david-manheim"
+   ],
+   "summary": "NIST や ISO のAI標準づくりに長く関われる技術者を育てる。評価・リスク管理・監査の標準への貢献",
+   "x": 0.85,
+   "y": 0.6,
+   "position": "estimated",
+   "themes": {},
+   "added_since_1221": true
+  },
+  {
+   "slug": "bowkis-13",
+   "name": "Aleksandr Bowkis, UK AISI",
+   "tracks": [
+    "Empirical"
+   ],
+   "mentors": [
+    "aleksandr-bowkis"
+   ],
+   "summary": "再帰的な自己改善の測定と、アライメント研究の自動化。自動化された研究の監督と失敗の実証",
+   "x": 0.4,
+   "y": 0.35,
+   "position": "estimated",
+   "themes": {},
+   "added_since_1221": true
+  },
+  {
+   "slug": "allen-13",
+   "name": "CHAI Rewards & Preferences",
+   "tracks": [
+    "Empirical",
+    "Theory"
+   ],
+   "mentors": [
+    "cameron-allen-cam",
+    "knox",
+    "rachel-freedman",
+    "brian-christian"
+   ],
+   "summary": "人の選好から報酬モデルを作り、言語モデルの振る舞いを導くまでの改善。報酬モデルのバイアス、報酬ハッキング、うまく言葉にできない選好の引き出し方",
+   "x": 0.3,
+   "y": 0.4,
+   "position": "estimated",
+   "themes": {
+    "values": {
+     "level": "near",
+     "reason": "報酬モデルのバイアスと、人の選好の引き出し方が研究項目。選好の多元性は募集文になく、メンターの Rachel Freedman の研究で扱われている"
+    }
+   },
+   "added_since_1221": true
+  },
+  {
+   "slug": "schroeder-de-witt-13",
+   "name": "Christian Schroeder de Witt: Multi-Agent Security",
+   "tracks": [
+    "Empirical"
+   ],
+   "mentors": [
+    "sdewitt"
+   ],
+   "summary": "AIエージェント同士が関わるときの脅威と防御。共謀の検出と責任の特定、監視の限界、設計から安全なエージェント系",
+   "x": 0.45,
+   "y": 0.85,
+   "position": "estimated",
+   "themes": {
+    "multiagent": {
+     "level": "core",
+     "reason": "エージェント間の共謀や隠れた通信など、マルチエージェントのセキュリティが主題"
+    }
+   },
+   "added_since_1221": true
+  },
+  {
+   "slug": "africa-13",
+   "name": "David Africa",
+   "tracks": [
+    "Empirical"
+   ],
+   "mentors": [
+    "africa"
+   ],
+   "summary": "エージェントの群れがキャラクター訓練に与える影響、蒸留の働き、アライメント研究用の開かれたマルチエージェント強化学習の環境",
+   "x": 0.4,
+   "y": 0.75,
+   "position": "carried",
+   "themes": {
+    "values": {
+     "level": "near",
+     "reason": "目標の違う多数の教師役から、モデルの性格や価値がどう決まるかを扱う"
+    },
+    "multiagent": {
+     "level": "core",
+     "reason": "3つの企画のうち2つが、エージェントの群れとマルチエージェント強化学習"
+    }
+   },
+   "added_since_1221": true
+  },
+  {
+   "slug": "obrien-13",
+   "name": "Geodesic Research, Science of Base Model Misalignment",
+   "tracks": [
+    "Empirical"
+   ],
+   "mentors": [
+    "kyle-o-brien"
+   ],
+   "summary": "事前学習を終えたモデルの性質が、後のミスアライメントをどう左右するか。学習データへの帰属と、データの選別",
+   "x": 0.2,
+   "y": 0.2,
+   "position": "estimated",
+   "themes": {},
+   "added_since_1221": true
+  },
+  {
+   "slug": "banerjee-13",
+   "name": "Institutional Resilience",
+   "tracks": [
+    "Policy and Governance",
+    "Strategy and Forecasting"
+   ],
+   "mentors": [
+    "banerjee",
+    "aarne"
+   ],
+   "summary": "政府が強力なAIを使うときの抑制と均衡。議会による監督、極端な権力集中を防ぐ提案",
+   "x": 0.75,
+   "y": 0.75,
+   "position": "carried",
+   "themes": {},
+   "added_since_1221": true
+  },
+  {
+   "slug": "geiping-13",
+   "name": "Jonas Geiping",
+   "tracks": [
+    "Empirical"
+   ],
+   "mentors": [
+    "jonas-geiping"
+   ],
+   "summary": "アライメントのための新しい訓練方法と、振る舞いの変化。変わった人格の訓練、プローブを使う訓練、事前学習データへの印付け",
+   "x": 0.2,
+   "y": 0.2,
+   "position": "estimated",
+   "themes": {},
+   "added_since_1221": true
+  },
+  {
+   "slug": "dziemian-13",
+   "name": "Mateusz Dziemian (Gray Swan)",
+   "tracks": [
+    "Empirical"
+   ],
+   "mentors": [
+    "mateusz-dziemian"
+   ],
+   "summary": "評価の科学と、安全性研究の自動化。評価されていることへの気づき、エージェントの群れでの報酬ハッキング",
+   "x": 0.4,
+   "y": 0.45,
+   "position": "estimated",
+   "themes": {
+    "multiagent": {
+     "level": "near",
+     "reason": "3つの企画の1つが、エージェントの群れの大きさと報酬ハッキングの関係"
+    }
+   },
+   "added_since_1221": true
+  },
+  {
+   "slug": "sauers-13",
+   "name": "Model Minds (Sauers & Josh)",
+   "tracks": [
+    "Empirical"
+   ],
+   "mentors": [
+    "scott-sauers",
+    "joshua-fonseca-rivera"
+   ],
+   "summary": "LLMの「心」を理解し、形づくる方法。心理・幸福・アライメントを良くする訓練、内省やメタ認知的制御の解釈、福祉に関わる状態の研究",
+   "x": 0.15,
+   "y": 0.15,
+   "position": "estimated",
+   "themes": {
+    "welfare": {
+     "level": "near",
+     "reason": "モデルの心理が主題で、幸福（wellbeing）を良くする訓練と、福祉に関わる状態の研究を企画の例に挙げる"
+    }
+   },
+   "added_since_1221": true
+  },
+  {
+   "slug": "kolt-13",
+   "name": "Noam Kolt - Legal Alignment",
+   "tracks": [
+    "Empirical"
+   ],
+   "mentors": [
+    "kolt"
+   ],
+   "summary": "AIエージェントが法を守るかの測定、法に従うエージェントの設計、AIが法の支配に与える影響",
+   "x": 0.6,
+   "y": 0.45,
+   "position": "estimated",
+   "themes": {},
+   "added_since_1221": true
+  },
+  {
+   "slug": "rahman-13",
+   "name": "Technical Governance: Robi Rahman",
+   "tracks": [
+    "Policy and Governance",
+    "Systems Security"
+   ],
+   "mentors": [
+    "robi-rahman"
+   ],
+   "summary": "計算の用途の分類、推論の検証、ステガノグラフィ能力の評価",
+   "x": 0.65,
+   "y": 0.5,
+   "position": "estimated",
+   "themes": {},
+   "added_since_1221": true
   },
   {
    "slug": "whittaker-13",
@@ -1242,6 +1512,21 @@
    "new_since_1217": true
   },
   {
+   "slug": "adrien-ecoffet",
+   "name": "Adrien Ecoffet",
+   "affiliation": "OpenAI",
+   "role": "Member of Technical Staff (Research Scientist)",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "AI Control and Monitoring",
+    "Interpretability",
+    "Forecasting and Strategy"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
    "slug": "cooney",
    "name": "Alan Cooney",
    "affiliation": "UK AISI",
@@ -1252,6 +1537,20 @@
     "Capability and Propensity Evaluations"
    ],
    "new_since_1217": false
+  },
+  {
+   "slug": "aleksandr-bowkis",
+   "name": "Aleksandr Bowkis",
+   "affiliation": "UK AISI",
+   "role": "Research Scientist",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "AI Control and Monitoring",
+    "Capability and Propensity Evaluations"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
   },
   {
    "slug": "souly",
@@ -1357,6 +1656,33 @@
    "new_since_1217": true
   },
   {
+   "slug": "knox",
+   "name": "Brad Knox",
+   "affiliation": "CHAI, UC Berkeley; UT Austin",
+   "role": "Visiting Scholar / Research Associate Professor",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Alignment Training Methods"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
+   "slug": "brian-christian",
+   "name": "Brian Christian",
+   "affiliation": "CHAI, UC Berkeley",
+   "role": "Research Fellow",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Alignment Training Methods",
+    "Structural Risk and Societal Dynamics"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
    "slug": "cohen",
    "name": "Byron Cohen",
    "affiliation": "RAND",
@@ -1369,6 +1695,19 @@
     "Technical AI Governance"
    ],
    "new_since_1217": true
+  },
+  {
+   "slug": "cameron-allen-cam",
+   "name": "Cameron Allen",
+   "affiliation": "CHAI, UC Berkeley",
+   "role": "Research Scientist",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Alignment Training Methods"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
   },
   {
    "slug": "cameron-holmes",
@@ -1433,6 +1772,20 @@
    "new_since_1217": true
   },
   {
+   "slug": "sdewitt",
+   "name": "Christian Schroeder de Witt",
+   "affiliation": "University College London",
+   "role": "Associate Professor of AI and Information Security",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "AI Control and Monitoring",
+    "AI Systems Security"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
    "slug": "ududec",
    "name": "Cozmin Ududec",
    "affiliation": "UK AISI",
@@ -1473,6 +1826,36 @@
    "new_since_1217": true
   },
   {
+   "slug": "banerjee",
+   "name": "Dave Banerjee",
+   "affiliation": "IAPS",
+   "role": "Research Associate",
+   "track": "Policy and Governance",
+   "areas": [
+    "AI Systems Security",
+    "Policy and Governance",
+    "Structural Risk and Societal Dynamics",
+    "Technical AI Governance"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
+   "slug": "africa",
+   "name": "David Demitri Africa",
+   "affiliation": "Resolution",
+   "role": "Research Scientist",
+   "track": "Empirical",
+   "areas": [
+    "Alignment Training Methods",
+    "Capability and Propensity Evaluations",
+    "Interpretability",
+    "Misalignment Science"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
    "slug": "duvenaud",
    "name": "David Duvenaud",
    "affiliation": "University of Toronto",
@@ -1497,6 +1880,20 @@
     "Capability and Propensity Evaluations"
    ],
    "new_since_1217": true
+  },
+  {
+   "slug": "david-manheim",
+   "name": "David Manheim",
+   "affiliation": "ALTER",
+   "role": "Director of Research and Policy",
+   "track": "Policy and Governance",
+   "areas": [],
+   "areas_estimated": [
+    "Policy and Governance",
+    "Technical AI Governance"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
   },
   {
    "slug": "plunkett",
@@ -1729,6 +2126,19 @@
    "new_since_1217": true
   },
   {
+   "slug": "jonas-geiping",
+   "name": "Jonas Geiping",
+   "affiliation": "ELLIS Institute Tübingen; Max Planck Institute for Intelligent Systems",
+   "role": "Research Group Leader",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Alignment Training Methods"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
    "slug": "kwon",
    "name": "Joseph Kwon",
    "affiliation": "Guidelight AI Standards",
@@ -1739,6 +2149,20 @@
     "Technical AI Governance"
    ],
    "new_since_1217": false
+  },
+  {
+   "slug": "joshua-fonseca-rivera",
+   "name": "Joshua Fonseca Rivera",
+   "affiliation": "Anthropic",
+   "role": "Member of Technical Staff",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Alignment Training Methods",
+    "Interpretability"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
   },
   {
    "slug": "kaiwen-zhou",
@@ -1791,6 +2215,20 @@
     "Capability and Propensity Evaluations"
    ],
    "new_since_1217": true
+  },
+  {
+   "slug": "kyle-o-brien",
+   "name": "Kyle O'Brien",
+   "affiliation": "Geodesic Research",
+   "role": "Member of the Technical Staff, Pretraining Lead",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Alignment Training Methods",
+    "Misalignment Science"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
   },
   {
    "slug": "lauren-sukin",
@@ -1909,6 +2347,20 @@
    "new_since_1217": false
   },
   {
+   "slug": "mateusz-dziemian",
+   "name": "Mateusz Dziemian",
+   "affiliation": "Gray Swan",
+   "role": "Machine Learning Engineering Manager",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Adversarial Robustness and Safeguards",
+    "Capability and Propensity Evaluations"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
    "slug": "matt-schultz",
    "name": "Matt Schultz",
    "affiliation": "Intelligence Security Laboratories (ISL)",
@@ -1992,6 +2444,20 @@
    "new_since_1217": true
   },
   {
+   "slug": "kolt",
+   "name": "Noam Kolt",
+   "affiliation": "Hebrew University",
+   "role": "Assistant Professor",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Capability and Propensity Evaluations",
+    "Policy and Governance"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
    "slug": "crook",
    "name": "Oliver Crook",
    "affiliation": "University of Oxford",
@@ -2041,6 +2507,20 @@
     "Theoretical Alignment and Formal Methods"
    ],
    "new_since_1217": true
+  },
+  {
+   "slug": "aarne",
+   "name": "Onni Aarne",
+   "affiliation": "IAPS",
+   "role": "Research Manager",
+   "track": "Policy and Governance",
+   "areas": [
+    "Policy and Governance",
+    "Structural Risk and Societal Dynamics",
+    "Technical AI Governance"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
   },
   {
    "slug": "orazio-angelini",
@@ -2144,6 +2624,19 @@
    "new_since_1217": true
   },
   {
+   "slug": "rachel-freedman",
+   "name": "Rachel Freedman",
+   "affiliation": "CHAI, UC Berkeley",
+   "role": "PhD Student",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Alignment Training Methods"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
    "slug": "ratip-emin-berker",
    "name": "Ratip Emin Berker",
    "affiliation": "Carnegie Mellon University",
@@ -2233,6 +2726,20 @@
    "new_since_1217": false
   },
   {
+   "slug": "robi-rahman",
+   "name": "Robi Rahman",
+   "affiliation": "MIRI",
+   "role": "Senior Data Scientist",
+   "track": "Policy and Governance",
+   "areas": [],
+   "areas_estimated": [
+    "AI Systems Security",
+    "Technical AI Governance"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
+  },
+  {
    "slug": "dean",
    "name": "Romeo Dean",
    "affiliation": "AI Futures Project",
@@ -2257,6 +2764,20 @@
     "Agent Foundations"
    ],
    "new_since_1217": true
+  },
+  {
+   "slug": "scott-sauers",
+   "name": "Scott Sauers",
+   "affiliation": "Anima Labs",
+   "role": "Head of ML Research",
+   "track": "Empirical",
+   "areas": [],
+   "areas_estimated": [
+    "Interpretability",
+    "Misalignment Science"
+   ],
+   "new_since_1217": true,
+   "added_since_1221": true
   },
   {
    "slug": "feng",

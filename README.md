@@ -40,7 +40,7 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 概要（`mats.html`）から、ストリームの位置（`mats-map.html`）、話題の重心の動き（`mats-trend.html`）、テーマと研究領域（`mats-themes.html`）、メンター一覧とコミュニティビルダー（`mats-mentors.html`）、発表用のスライド（`mats-slides.html`。「MATSの分析」16枚と「応募書類と選考」14枚）に分かれています。`mats.js` は、開いたページにある節だけを描きます。
 
 ストリームとメンターは `data/mats_summer2027.json`、過去の回との比較は `data/mats_history.json` を読みます。自動更新はなく、matsprogram.org の夏2027ページを見て手で直します（`meta.retrieved_on` も更新）。
-- `mentors`：公式ページの所属・肩書き・トラック・研究領域。`new_since_1217` は2026-12-17の一覧（40人）になかった人。
+- `mentors`：公式ページの所属・肩書き・トラック・研究領域。`new_since_1217` は2026-12-17の一覧（40人）に、`added_since_1221` は2026-12-21の一覧（102人）になかった人。研究領域が公式ページに載っていない人は `areas` を空にし、募集文と経歴からの推定を `areas_estimated` に書きます（重心と地図の点にだけ使い、ページでは「推定」と付きます）。公式に載ったら `areas` に移します。
 - `streams`：`summary` は募集文の要約。`x`（0＝モデルの内部・理論 → 1＝社会・ガバナンス）、`y`（0＝単一のモデル → 1＝複数のエージェント・集団）は**解釈**です。`position` が `carried` なら以前メンターごとに付けた値（複数なら平均）、`estimated` なら募集文から付けた値。
 - `themes`：3テーマの割り当て（解釈）。`core`＝主題か柱の1つ、`near`＝一部で関わる。`reason` に根拠を書きます。
 - `field_building`：Founding and Field-Building に関わるメンター（秋2026・冬2027）。
@@ -52,7 +52,7 @@ GitHub Actions（`.github/workflows/collect.yml`）が毎週月曜 09:00（日�
 - 数字を変えたら `python3 -m unittest discover tests` で、ページの文章とデータが合っているか確かめられます。
 - `data/mats_selection.json`：概要ページの「選考の流れ」。1つの要素が1つの回で、`mats_selection.js` が切り替えボタンを作ります。新しい回が出たら `terms` の先頭に足し、過去の回は残します。先頭の回は、読み込めないときの控えとして `mats.html` にも同じ文章を書きます（テストがずれを知らせます）。`checked_on` は公式ページを見た日です。
 - 「応募書類と選考」のスライドは夏2027のもので、公式ページ（/apply、/faq、/tracks、2026-12-21の保存版）と設問一覧（Notion、2026-12-22）を手でまとめています。設問は要約で、原文は載せません。日程や書類が変わったら `data/mats_selection.json` と両方を直します。
-- スライドは2026-12-21時点の数字を手で書いたもので、データを直しても変わりません。テストが数字のずれを知らせたら、スライドの数字と日付を直します。
+- スライドは2026-12-28時点の数字を手で書いたもので、データを直しても変わりません。テストが数字のずれを知らせたら、スライドの数字と日付を直します。
 
 ## 閲覧数の計測（任意）
 GitHub Pages には閲覧数を数える機能がありません。[GoatCounter](https://www.goatcounter.com/)（無料、Cookieなし）でサイトを作り、`analytics.js` の `CODE` にサイトコードを入れると全ページで数えられます。空のままなら何もしません。

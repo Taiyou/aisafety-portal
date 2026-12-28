@@ -77,6 +77,8 @@ S24,emmons,Scott Emmons,Anthropic,Empirical,AI Control and Monitoring; Adversari
 S24,feng,Shi Feng,George Washington University,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
 S24,casper,Stephen Casper (Cas),Harvard,Policy and Governance,Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
 S24,bengio,Yoshua Bengio,LawZero,Empirical,AI Control and Monitoring; Agent Foundations; Policy and Governance; Theoretical Alignment and Formal Methods,official,directory
+S24,knox,Brad Knox,"CHAI, UC Berkeley; UT Austin",Empirical,Alignment Training Methods,estimated,directory
+S24,sdewitt,Christian Schroeder de Witt,University College London,Empirical,AI Control and Monitoring; AI Systems Security,estimated,directory
 W25,cloud,Alex Cloud,Anthropic,Empirical,Alignment Training Methods; Interpretability; Misalignment Science,official,directory
 W25,turner,Alex Turner,Independent,Empirical,Agent Foundations; Alignment Training Methods; Interpretability,official,directory
 W25,conmy,Arthur Conmy,Anthropic,Empirical,AI Control and Monitoring; Alignment Training Methods; Interpretability,official,directory
@@ -166,6 +168,8 @@ W26,feng,Shi Feng,George Washington University,Empirical,AI Control and Monitori
 W26,casper,Stephen Casper (Cas),Harvard,Policy and Governance,Adversarial Robustness and Safeguards; Policy and Governance; Technical AI Governance,official,directory
 W26,mcaleer,Stephen McAleer,Anthropic,Empirical,AI Control and Monitoring; Adversarial Robustness and Safeguards; Misalignment Science,official,directory
 W26,krakovna,Victoria Krakovna,Google DeepMind,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations; Misalignment Science,official,directory
+W26,sdewitt,Christian Schroeder de Witt,University College London,Empirical,AI Control and Monitoring; AI Systems Security,estimated,directory
+W26,kolt,Noam Kolt,Hebrew University,Empirical,Capability and Propensity Evaluations; Policy and Governance,estimated,directory
 S26,demski,Abram Demski,AFFINE,Theory,Agent Foundations; Theoretical Alignment and Formal Methods,official,directory
 S26,kaufman,Adam Kaufman,Redwood Research,Empirical,AI Control and Monitoring,official,directory
 S26,shai,Adam Shai,Simplex,Theory,Interpretability,official,directory
@@ -483,3 +487,5 @@ W27,hebbar,Vivek Hebbar,Redwood Research,Empirical,AI Control and Monitoring; Mi
 W27,wilson-wu,Wilson Wu,ARC,Theory,Interpretability; Theoretical Alignment and Formal Methods,official,directory
 W27,yawen-duan,Yawen Duan,Concordia AI,Policy and Governance,Capability and Propensity Evaluations; Policy and Governance; Technical AI Governance,official,directory
 W27,bengio,Yoshua Bengio,LawZero,Empirical,AI Control and Monitoring; Agent Foundations; Policy and Governance; Theoretical Alignment and Formal Methods,official,directory
+W27,aleksandr-bowkis,Aleksandr Bowkis,UK AISI,Empirical,AI Control and Monitoring; Capability and Propensity Evaluations,estimated,directory
+W27,kyle-o-brien,Kyle O'Brien,Geodesic Research,Empirical,Alignment Training Methods; Misalignment Science,estimated,directory

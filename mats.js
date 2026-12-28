@@ -240,8 +240,8 @@
 
     // ---- メンター一覧 ----
     function mentorSection() {
-      const added = mentors.filter(m => m.new_since_1217).length;
-      $('diff').textContent = `夏2027は、前回の一覧（${date(meta.previous_snapshot.date)}、${meta.previous_snapshot.mentors}人）から${added}人が増え、${meta.previous_snapshot.removed.map(r => r.name).join('、')}は見当たらなくなりました。`;
+      const added = mentors.filter(m => m.new_since_1217).length, late = mentors.filter(m => m.added_since_1221).length;
+      $('diff').textContent = `夏2027は、前回の一覧（${date(meta.previous_snapshot.date)}、${meta.previous_snapshot.mentors}人）から${added}人が増え、${meta.previous_snapshot.removed.map(r => r.name).join('、')}は見当たらなくなりました。${late ? `このうち${late}人は、${date(meta.update_from.date)}より後に加わった人です。` : ''}`;
       Object.keys(TRACK_ALL).forEach(t => option($('fTrack'), t, TRACK_ALL[t]));
       counts.forEach(([a]) => option($('fArea'), a, AREA[a]));
       THEMES.forEach(([k, t]) => option($('fTheme'), k, t));
@@ -308,8 +308,8 @@
         const groups = period().map(term => {
           const pool = sorted.filter(m => m.entries.some(e => e.term === term)).map(m => {
             const points = m.entries.find(e => e.term === term).points.filter(Boolean);
-            // AI福祉は本人の研究領域で分かる。ほかの2つは領域に項目がないので、担当するストリームのテーマで見る
-            return { m, points, fresh: m.entries[0].term === term, themes: THEMES.filter(([k]) => k === 'welfare' ? m.areas.includes('AI Welfare') : points.some(p => p.themes[k])) };
+            // 担当するストリームのテーマで見る。AI福祉は本人の研究領域にも項目があるので、それも使う
+            return { m, points, fresh: m.entries[0].term === term, themes: THEMES.filter(([k]) => (k === 'welfare' && m.areas.includes('AI Welfare')) || points.some(p => p.themes[k])) };
           });
           const shown = pool.filter(({ m, points, themes, fresh }) => {
             const hay = [m.name, m.affiliation, roles.get(m.slug) || '', m.areas.join(' '), m.areas.map(areaName).join(' '), ...points.filter(p => !p.isMentor).map(p => p.name + ' ' + p.summary)].join(' ').toLowerCase();

@@ -55,13 +55,15 @@ def center(people):
 def rosters():
     """回 → メンターの一覧。研究領域は1人1組で、夏2027にもいる人は夏2027のページの値を全部の回に使う。"""
     now = json.loads((DATA / "mats_summer2027.json").read_text(encoding="utf-8"))["mentors"]
-    latest = {m["slug"]: m["areas"] for m in now}
+    # 公式ページに研究領域が載っていない人は、募集文と経歴から推定した areas_estimated を使う
+    latest = {m["slug"]: m["areas"] or m.get("areas_estimated", []) for m in now}
     out = {t[0]: [] for t in TERMS}
     with open(DATA / "mats_history.csv", encoding="utf-8", newline="") as f:
         for r in csv.DictReader(f):
             areas = latest.get(r["slug"]) or [a for a in r["areas"].split("; ") if a]
             out[r["term"]].append({"slug": r["slug"], "name": r["name"], "affiliation": r["affiliation"], "track": r["track"], "areas": areas, "basis": r["basis"]})
-    out["S27"] = [{"slug": m["slug"], "name": m["name"], "affiliation": m["affiliation"], "track": m["track"], "areas": m["areas"], "basis": "official"} for m in now]
+    out["S27"] = [{"slug": m["slug"], "name": m["name"], "affiliation": m["affiliation"], "track": m["track"], "areas": latest[m["slug"]],
+                   "basis": "estimated" if m.get("areas_estimated") else "official"} for m in now]
     return out
 
 
